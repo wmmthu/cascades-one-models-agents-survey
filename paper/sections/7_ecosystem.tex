@@ -1,0 +1,49 @@
+\section{The US--China Ecosystem}
+\label{sec:ecosystem}
+
+\subsection{Publication volume}
+We pulled 11{,}154 records from OpenAlex~\cite{openalex} for KDD, WWW, SIGIR, CIKM, RecSys and WSDM from 2024 to 2026, classified recommendation and advertising papers by title, and matched company affiliations by string (Appendix~\ref{app:method}; the records, filters and counts are released). A Tri-Decoupled figure shows the overall growth of generative-recommendation publications in OpenAlex~\cite{li2025tridecoupled}; we break the venue records down by company and country. Figure~\ref{fig:counts} shows the result. Chinese big-tech companies appear on 198, 209 and 259 recommendation and advertising papers in the three years (26--28\% of the total), and US big-tech companies on 99, 110 and 134 (14\%), about half as many. When titles about search, retrieval, ranking and queries are added, the ratio falls to 1.4--1.8. The generative, LLM and agent subset grew from 92 to 307 papers; the Chinese share stayed at about 30\% while the US share fell from 24\% to about 20\%. Pooled over the three years, RecSys is the only venue where US companies appear on more of these papers (106 against 70; 47 against 29 in 2026). In single years WSDM 2026 (13 against 11) and the incompletely indexed WWW 2026 companion volume (7 against 3) also tip toward US companies, and RecSys 2024 does so only because we count Spotify as a US company. Within China, Alibaba and Ant (51, 47, 76) and Kuaishou (38, 44, 61) lead, ByteDance rose from 4 to 24, and Huawei fell from 38 to 24; within the US, Meta more than doubled from 16 to 38 while Google stayed flat (27, 22, 24). For July to November 2026 alone, our arXiv scan counted about 150 industrial search/ads/rec papers from Chinese companies, about 40 from Kuaishou and about 50 from Alibaba's units, and none from Pinduoduo or Temu; the 87 of them that we read are listed in Appendix~\ref{app:index}, but the scan's full list is not part of the released data.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\linewidth]{figures/fig_counts.pdf}
+\caption{Recommendation and advertising papers with at least one Chinese or US big-tech author at KDD, WWW, SIGIR, CIKM, RecSys and WSDM (OpenAlex records pulled on 23 November 2026; title-based topic filter of Appendix~\ref{app:method}). SIGIR 2024 and the WWW 2026 companion volume are incompletely indexed, so the figure shows trends rather than exact shares.}
+\label{fig:counts}
+\end{figure}
+
+\subsection{Awards}
+Volume and recognition point in different directions. The highest industry awards we checked (we did not check RecSys 2024 and 2025) went to measurement, experimentation and retrieval infrastructure from US companies: KDD's applied data science best paper went to LinkedIn (LiGNN, 2024), Netflix (decision rules across weak experiments, 2025) and Meta (MCGrad multicalibration, 2026)~\cite{kdd2024awards,kdd2025awards,kdd2026awards}, and RecSys 2026's best industry paper to Google's value-alignment and experimentation framework~\cite{recsys2026awards}. Generative recommendation itself won none of these top prizes. Its recognition came at CIKM 2025, where NetEase's Climber won the best applied paper and Snap's SID handbook the best resource paper~\cite{cikm2025awards}, and as honourable mentions and student awards at KDD 2026 and RecSys 2026. Chinese companies collected runner-up, honourable-mention and student awards (Ant and Kuaishou at KDD 2025; two Kuaishou runner-ups at WSDM 2026~\cite{wsdm2026awards}). Kuaishou's OneRec papers and Alibaba's RecGPT technical report do not appear in any of the six venues' 2024--2026 proceedings; only scenario-specific descendants (OneLoc, OneLive, OneMall, RecGPT-Mobile) were published there.
+
+Chinese companies are nonetheless shaping the agenda. Kuaishou taught the KDD 2026 tutorial on generative recommendation, an Alibaba executive gave a KDD 2026 keynote~\cite{kdd2026keynotes}, Tencent set the KDD Cup 2026 task, and several 2025--2026 generative-recommendation surveys come from Chinese institutions and companies~\cite{li2025tridecoupled,ax2510_27157,zhou2026ulbm}. Industry tracks are getting more competitive: RecSys's industry track reportedly doubled its submissions in 2025 (second-hand)~\cite{wantedly_recsys2025}.
+
+\subsection{Four differences and one absence}
+
+\begin{table}[t]
+\caption{US and Chinese industrial search/ads/rec, 2023--2026, as seen in our corpus. The rows describe the systems and sources we collected, which were not sampled at random; they are observations, not estimates for each country.}
+\label{tab:uscn}
+\footnotesize
+\begin{tabular}{@{}L{2.0cm}L{5.3cm}L{5.3cm}@{}}
+\toprule
+Dimension & United States & China \\
+\midrule
+Published systems & early prototypes (HSTU, TIGER, Wukong); page-level stage merging (GenPage); the top industry awards we checked & most full replacements on main traffic (OneRec, OneSearch, GPR); about twice as many rec/ads papers at six venues \\
+Architecture & offline giant model, efficient online model, representation transfer; generative retrieval for fresh content & more full replacements and stage merging; from 2026, one ranker across business lines \\
+Late-2026 focus & causal and long-term objectives, LLM judges, R\&D agents & latent reasoning, value-aligned SIDs, generative retrieval in search, meta-controller agents \\
+Disclosure & relative multiples in blogs; conversion lifts on earnings calls (Meta); no AI-ads numbers from Google or Microsoft & MFU, OPEX and QPS share in papers; revenue attribution in results (Kuaishou, Tencent) \\
+Base models & Gemini, Muse, Llama and other open weights & Qwen as the most common open base, plus in-house MoE (TBStars, LongCat) \\
+Agent entry & open protocols (ACP, AP2, UCP, MCP) and cross-company distribution & super-app skills (Qwen with Taobao and Alipay), Tencent as connector, subsidized standalone apps \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:uscn} summarizes the comparison; the late-2026 research focus in its third row is discussed in Section~\ref{sec:paradigms}. Four differences and one absence stand out.
+
+\paragraph{Who published replacements.} HSTU, TIGER and Wukong came from US companies in 2023--2024, and the three published systems in our corpus that fully replaced a cascade on main traffic came from Chinese companies (OneRec, OneSearch and GPR in 2025); the closest US system, Netflix's GenPage (2026), generates the whole homepage but over the production pipeline's candidates. This describes what was published, not what each country can build: US companies in our corpus disclose less (Section~\ref{sec:ledger}), and an unpublished replacement cannot be counted. With that caveat, the published architectures differ. Chinese papers more often describe full replacement or stage merging; US companies more often describe an offline giant model, an efficient online model and representation transfer between them (Meta's SUM, LLaTTE and LoopFM; YouTube's batch-served LLM recommender; Netflix's foundation model consumed as embeddings). The two converged in 2026: Alibaba's LUM, RecGPT and Meituan's MTGR are hybrids, while Netflix's GenPage and Meta's Generative Recommender move toward LLM-native and generative retrieval on main traffic.
+
+\paragraph{Disclosure style.} Chinese papers in our corpus often publish engineering figures (MFU, OPEX, QPS share), and Kuaishou and Tencent attribute revenue to models in their results. Chinese companies appear on about twice as many recommendation and advertising papers at the six venues (Figure~\ref{fig:counts}), and many US figures reach us through engineering blogs and product posts instead: 63 of the 69 official non-filing sources in the corpus are American, and their figures are often relative multiples. Meta's quarterly conversion lifts are the densest US business attribution, Amazon reports users and interactions, and Google and Microsoft give no numbers for ads in AI answers or Copilot. The disclosure coding in Section~\ref{sec:ledger} shows the same pattern within the 78 deep-read systems; because that sample was chosen to represent companies rather than drawn at random, it describes our corpus, not each country's practice.
+
+\paragraph{Base models.} US companies build on their own frontier models (Gemini at YouTube, Muse at Meta) or open weights (Llama at LinkedIn and eBay). In China, Qwen is the most common open base in the papers we read: Taobao's RecGPT, Kuaishou's OpenOneRec and Pailitao's multimodal search all build on it, and so does Uber Eats' multilingual retriever. Large in-house LLMs are usually kept away from the ranking path: Meituan's trillion-parameter LongCat serves agent products, while search and recommendation use 0.5B--8B models.
+
+\paragraph{Agent entry points.} Chinese platforms with a catalogue, fulfilment and payment turn their super-apps into agent skills; Tencent, without its own catalogue, acts as a connector between its assistant and JD or Meituan. US companies distribute through open protocols (OpenAI and Stripe's Agentic Commerce Protocol, Google's AP2 and UCP, MCP servers for ads), and merchants both build their own agents and open themselves to external ones.
+
+\paragraph{An absence: Pinduoduo and Temu.} The most striking absence is Pinduoduo. We found no paper with a Pinduoduo or Temu affiliation on arXiv and no relevant patents; management rarely discusses AI on earnings calls; job postings mention generative recommendation and AI search; and a natural-language search feature entered grey release in May 2026~\cite{pdd_aisearch2026}. One of the most algorithm-driven commerce platforms is almost silent in public, which limits any survey of the field.

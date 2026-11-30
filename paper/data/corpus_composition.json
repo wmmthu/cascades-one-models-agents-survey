@@ -1,0 +1,28 @@
+{
+ "unique": 515,
+ "occurrences": 737,
+ "by_category_unique": {
+  "Official company sources": 69,
+  "Media & secondary commentary": 134,
+  "arXiv preprints": 257,
+  "Code, data & indexes": 9,
+  "Venue & award pages": 19,
+  "Proceedings / other preprint servers": 6,
+  "Earnings & filings": 21
+ },
+ "by_category_occ": {
+  "Official company sources": 90,
+  "Media & secondary commentary": 165,
+  "arXiv preprints": 388,
+  "Code, data & indexes": 10,
+  "Venue & award pages": 30,
+  "Proceedings / other preprint servers": 7,
+  "Earnings & filings": 47
+ },
+ "by_grade_unique": {
+  "E2": 90,
+  "E4": 134,
+  "E1": 263,
+  "E3": 28
+ }
+}

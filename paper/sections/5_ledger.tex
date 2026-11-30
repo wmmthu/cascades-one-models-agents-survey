@@ -1,0 +1,85 @@
+\section{The Deployment Ledger and a Claims Audit}
+\label{sec:ledger}
+
+Most of the argument about generative recommendation rests on numbers that only the reporting company can measure. This section puts the main numbers side by side, codes how completely their experiments are disclosed, and catalogues the problems we found while tracing them.
+
+\subsection{Ledger}
+Table~\ref{tab:ledger} lists the systems whose numbers define the period. Three patterns hold across companies.
+
+\begin{table}[tp]
+\caption{Deployment ledger of representative systems (company-reported). ``n/s'' = not stated in the source. Grades follow Table~\ref{tab:grades}. OneTrans-V2's affiliation is inferred (Section~\ref{sec:attribution}).}
+\label{tab:ledger}
+\footnotesize
+\begin{tabular}{@{}L{2.0cm}L{1.7cm}L{3.3cm}L{1.9cm}L{2.4cm}c@{}}
+\toprule
+System (company) & Surface & Reported online result & Traffic, duration & Cost and efficiency & Grade \\
+\midrule
+HSTU (Meta)~\cite{ax2402_17152} & ranking, retrieval & +12.4\% on the main engagement task & n/s & 1.5T parameters; attention 5.3--15.2$\times$ faster than FlashAttention2 & E1 \\
+GEM (Meta)~\cite{meta_gem2025,meta_q3_2026} & ads foundation model & IG conversions +5\%, FB Feed +3\% (Q2 2025); app-ad conversions +9.6\% (Q3 2026) & targeted users and surfaces & transfer twice as effective as standard distillation & E2 \\
+Lattice (Meta)~\cite{ax2512_09200} & ads model consolidation & top-line +10\%, conversions +6\% & n/s & capacity $-$20\% & E1 \\
+Kunlun (Meta)~\cite{ax2602_10016} & ads ranking & top-line +1.2\% & n/s & MFU 17\% $\to$ 37\% & E1 \\
+Andromeda (Meta)~\cite{meta_andromeda2024} & ads retrieval & recall +6\%, ads quality up to +8\% & n/s & 10{,}000$\times$ model capacity & E2 \\
+Feed SR (LinkedIn)~\cite{ax2602_12354} & feed ranking & time spent +2.10\% & n/s & replaces DCNv2 ranker & E1 \\
+GenRec (Netflix)~\cite{ax2608_10257} & ranking & significant; core metric +0.006\% & ${\sim}$10\%, 4 weeks & context 5000 $\to$ 1700 tokens, serving cost ${\sim}1/3$ & E1 \\
+OneRec (Kuaishou)~\cite{ax2506_13695} & end-to-end feed & stay time +0.54\% / +1.24\% with reward-model re-selection; +0.01\% / +0.06\% pure generation & 5\% group, 1 week; later ${\sim}$25\% of QPS (App.~\ref{app:audit}) & OPEX 10.6\% of cascade; MFU 23.7\% / 28.8\% & E1 \\
+OneSearch (Kuaishou)~\cite{ax2509_03236,kuaishou_q3_2025} & e-commerce search & orders +3.22\% with reward-model selection, $-$0.69\% pure (v2); ${\sim}$+5\% per results release & A/B n/s; 50\% of mall search & OPEX $-$75.4\%; MFU 3.26\% $\to$ 27.32\% & E1/E2 \\
+RankMixer (ByteDance) \cite{ax2507_15551} & feed ranking & usage time +1.08\%, active days +0.3\% & ${\sim}$8 months & MFU 4.5\% $\to$ 45\% at equal latency & E1 \\
+OneTrans-V2 (ByteDance)~\cite{ax2609_28589} & unified cascade & GMV +9.74\% & 50/50 user split & 3.2$\times$ throughput & E1 \\
+GPR (Tencent)~\cite{ax2511_10138} & ads one-model & GMV +2.11\% (first version) & full traffic after launch; A/B n/s & replaces three stages & E1 \\
+RecGPT-V3 (Alibaba)~\cite{ax2607_15591} & feed & GMV +3.97\% & 1\%, n/s & reasoning-trace tokens ${\sim}1/200$; resources $-$52.4\% & E1 \\
+Pailitao 2.0 (Alibaba)~\cite{ax2610_36958} & image search & transactions +27.04\% & ${\sim}$10\%, ${\sim}$14 days & --- & E1 \\
+ICEGR (Baidu)~\cite{ax2608_29652} & e-commerce search & orders +15.96\% & 20\%, 2 weeks & --- & E1 \\
+MTGR (Meituan)~\cite{ax2505_18654} & delivery feed & PV\_CTR +1.90\%, UV\_CTCVR +1.02\% & 2\%, n/s & 65$\times$ the FLOPs of the DLRM & E1 \\
+GenRec (JD)~\cite{ax2604_14878} & home feed & clicks +9.5\%, orders +8.7\% & 10\%, 1 month & --- & E1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Time-spent gains from generative models in video feeds are small.} The deployed variants of the OneRec family report stay-time gains of 0.16--1.24\% (V1 +0.54\% and +1.24\% with reward-model re-selection; V2 +0.467\%; Think +0.159\%), and V1's pure-generation variant only +0.01\% and +0.06\%; Netflix's GenRec moves its core metric by 0.006\%. These are not failures: at this scale 0.1\% of time spent is significant, and Kuaishou notes that its own significance threshold is 0.1\%~\cite{ax2407_16357}. They do show where the value lies.
+
+\paragraph{Transaction metrics and cost move more.} Systems measured on orders, GMV or revenue report larger gains in both search and feeds: Pailitao 2.0 +27.04\% transactions, Baidu's ICEGR +15.96\% orders, OneTrans-V2 +9.74\% GMV, JD's GenRec +8.7\% orders, Kuaishou's UniGD +5.78\% search-ads revenue~\cite{ax2608_03150}, RecGPT-V3 +3.97\% GMV, GPR +2.11\% GMV, and Taobao's DREAM controller +1.31\% GMV~\cite{ax2608_09408}. Meta's ads foundation models move conversions by 3--10\% per surface, and Meta attributed +8.3\% clicks and +15.7\% conversions on Facebook to user-understanding models, GEM and sequence learning combined in Q2 2026~\cite{meta_q2_2026}; Kuaishou's management said OneRec added about 4--5\% to domestic online marketing revenue in Q3 2025~\cite{kuaishou_q3_2025}. On the cost side MFU rises two- to tenfold (Figure~\ref{fig:mfu}) and operating cost falls by 75--89\%.
+
+\paragraph{Surface or metric?} The largest single figures are from generative retrieval in e-commerce search, which fits the view that a query gives the generator an explicit condition~\cite{zhihu_gr}. But feed systems measured on transactions also report gains of several percent, so with baselines, traffic definitions and durations all differing, the evidence cannot separate the effect of the surface from the effect of the metric. US companies frame generative retrieval more narrowly, as one retrieval source specialized in fresh content and cheaper than ANN search (PinGER, EGR, Meta's organic generative retrieval).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.76\linewidth]{figures/fig_mfu.pdf}
+\caption{Model FLOPs utilization before and after representative redesigns, as reported by each paper. Baselines differ (OneRec is compared with the SIM-style models of the old cascade; Kunlun with Meta's previous ads ranking architecture), so only the order of magnitude is comparable.}
+\label{fig:mfu}
+\end{figure}
+
+\subsection{Disclosure of online experiments}
+Figure~\ref{fig:evidence}(b) summarizes the coding of the 78 deep-read systems. Of these, 61 report an online result. Only 19 of the 61 state both the traffic share and the duration of the experiment, and 26 state neither. The regional difference is large. Chinese companies report an online result for 46 of 49 systems and state both traffic and duration for 17 of those 46 (37\%). US companies report an online result for 15 of 29 systems and state both for 2 of 15 (13\%); 12 of the 15 state neither. Part of the US gap is selection: Google, Snap and Spotify contribute benchmark-oriented papers (TIGER, GRID, the SID scaling study, joint SIDs). Even so, the US systems that do report online results rarely say how they were measured; HSTU, Lattice, Kunlun, LiRank, LiNR, Feed SR, PinRec and PinFM state neither traffic nor duration. The gap persists when pre-window systems, COSMO or Spotify are excluded (Section~\ref{sec:threats}).
+
+Baselines are an equally common gap. Several papers compare against ``the online model'' without describing it, and a few compare against weak or unusual baselines: Creative4U reports its online gain relative to random image selection~\cite{ax2508_12628}, and OneLatent's headline revenue gain is the output of a posterior estimator rather than an observed metric~\cite{ax2610_30675}.
+
+\subsection{Claims audit}
+While tracing numbers we recorded the cases in which a source gives different values for the same quantity under the same conditions, two citable sources disagree about such a quantity, a source's own headline frames a figure more broadly than its measurement, or a paper was withdrawn. Each case was then checked against its sources, and their locations and arXiv versions are listed in Appendix~\ref{app:audit}, which holds 20 cases in four classes and three open questions. We did not count figures that circulate only in digests and reposts without a stable source, missing experiment details (coded above), or figures the source itself labels as estimates.
+
+\paragraph{Related checks.} Checks of this kind exist for other objects. Reproducibility studies compare a paper with its released code and data~\cite{ax2503_07823} and calibrate original claims against what their reproductions support~\cite{ax2609_26975}, in both cases offline; an LLM-based checker has searched papers from three machine-learning venues for objective mistakes in formulas, calculations, figures and tables~\cite{ax2512_05925}; and a concurrent survey audits the evaluation design of agent-driven optimization loops, finding that nine of the 19 with online experiments state the duration~\cite{yang2026selfevolving}. We found no study that codes the disclosure of online experiments, or traces numerical conflicts, across deployed search, advertising and recommendation systems.
+
+\paragraph{Internal inconsistency (11 cases).} The same quantity takes different values in the abstract, text and tables of one paper. RecGPT-V2 gives four versions of its item-scenario online gains (abstract CTR +2.98\% and IPV +3.71\%; Table~6 CTR +3.01\% and IPV +3.64\%; text IPV +3.26\%; conclusion CTR +4.68\% and IPV +3.40\%)~\cite{ax2512_14503}; the first version of LFM4Ads states an AUC gain of 0.005 in the text against 0.0005 in its table, corrected in the second~\cite{ax2508_14948}; RankMixer's online parameter growth is ``over 100-fold'' in its introduction and 70-fold in its contributions, deployment section and table~\cite{ax2507_15551}. Most of these are editorial, but they matter because surveys and media copy the abstract.
+
+\paragraph{Conflict between sources (1 case).} MTGR's inference-cost reduction against the DLRM is 12\% in the paper and 44\% in a second-hand summary whose original we could not verify~\cite{ax2505_18654,datafun_mtgr}.
+
+\paragraph{Broad framing (5 cases).} The source's own abstract or headline presents a figure with a broader scope or a different metric than its measurement. PinFM's ``20\% increase in engagement with new items'' is an offline hit-rate swing, against +5.70\% fresh saves online~\cite{ax2507_12704}; RecGPT-V3's 200-fold cut in output-token cost is a design ratio, while its measured output is 23 times shorter~\cite{ax2607_15591}; Baidu's GRAB calls the same +3.05\% a revenue gain in its abstract and a CPM gain in its body~\cite{ax2602_01865}; and the abstracts of MESH and OxygenREC-v2 quote gains that hold only for a subset of items or surfaces~\cite{ax2607_12392,ax2607_24255}.
+
+\paragraph{Withdrawn (3 cases).} LinkedIn's 360Brew was removed from arXiv over a licence issue~\cite{ax2501_16450}, LiGR's latest version was withdrawn by its authors citing discrepancies in its claims~\cite{ax2502_03417}, and AliExpress's SWAG-Bid was withdrawn for a compliance requirement and later restored~\cite{ax2607_25233}. Only LiGR's stated reason concerns discrepancies in the paper's claims.
+
+\paragraph{Open questions (3, not counted).} Some figures raise questions without showing a discrepancy. Xiaohongshu's OneModel reports four feed gains that equal GenRank's after rounding, without saying whether the same experiment is reported twice~\cite{ax2608_18606,ax2505_04180}. OneRec's abstract pairs a 25\% traffic share reached after validation with stay-time gains from a 5\% experiment that used reward-model re-selection~\cite{ax2506_13695}. NEZHA turns a +1.2\% revenue gain into a ``billion-level'' increase without giving the base or the horizon~\cite{ax2511_18793}.
+
+Separately, the deep readings found formula-level errors in four papers whose text and equations disagree: a sign in the payment rule of the token auction~\cite{ax2310_10826}, a missing logarithm and an inconsistent mask in PLUM~\cite{ax2510_07784}, a DPO loss without its sigmoid in OneLoc~\cite{ax2508_14646}, and a reversed sign in a RankNet distillation loss in Baidu's AI search paper~\cite{ax2506_17188}. They look like presentation errors, but we could not check whether the implementations are affected.
+
+\subsection{A reporting checklist}
+The audit suggests a short checklist that would make industrial claims comparable without revealing business secrets:
+\begin{enumerate}
+\item name the baseline system and what changed relative to it;
+\item state treatment traffic share, experiment duration and the significance test;
+\item distinguish observed metrics from model-estimated ones (revenue estimators, simulated value);
+\item state the traffic slice when it is not the main product (cache-served traffic, a long-tail segment, a regional app);
+\item report pure-model results separately from results that add re-selection, rules or business filters;
+\item report MFU together with the hardware, precision and baseline configuration;
+\item give efficiency claims as end-to-end ratios, not only for the component that improved most;
+\item keep abstract, text and table numbers identical, and version-note any change.
+\end{enumerate}
+Two concurrent reviews propose similar minimum disclosures for their own topics: experimental unit, traffic allocation, duration and uncertainty for reasoning systems~\cite{han2026reasoning}, and a two-tier standard for agent-driven optimization loops~\cite{yang2026selfevolving}.

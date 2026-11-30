@@ -1,0 +1,86 @@
+\section{Scope, Corpus and Evidence Grading}
+\label{sec:method}
+
+\subsection{Scope}
+We cover search (web, e-commerce and in-app search, including AI search), advertising (ad retrieval and ranking, bidding, auctions, creatives and advertiser tools) and recommendation (feeds, short video, e-commerce, local services, music and video) at large consumer platforms. The window runs from November 2023 to 3 November 2026; earlier work appears as lineage (\eg TIGER~\cite{ax2305_05065} and semantic IDs at YouTube~\cite{ax2306_08121}), and six of the deep-read systems predate the window for that reason (Section~\ref{sec:threats}). We include a company when it published at least one search/ads/rec system paper or disclosed a deployed system in an official source during the window. The resulting 20 groups are Meta, Google/YouTube, LinkedIn and Microsoft, Amazon, Netflix, Pinterest, Spotify, Snap, Walmart/eBay/Uber, Kuaishou, ByteDance, Alibaba, Ant Group, Tencent, JD, Baidu, Meituan, Xiaohongshu, Huawei, and NetEase/OPPO/Dewu. Amazon is the one group without an arXiv paper in our corpus; its systems are documented in a SIGMOD industry paper, blogs and earnings. For brevity we write ``US companies'' for the first nine groups, although Spotify is based in Sweden. Pinduoduo and Temu were searched for and returned no papers (Section~\ref{sec:ecosystem}).
+
+\subsection{Corpus construction}
+The corpus was built in two rounds. The first round ran eight parallel literature searches, one per company cluster plus two cross-cutting topics (agents, and paradigms and venues), and produced a narrative report. The second round filled the gaps of the first: advertiser tools in China, consumer agents and Pinduoduo, papers posted between July and November 2026 in both countries, and conference awards and practitioner commentary. Searches combined company and product names with topic terms (for example ``generative recommendation'', ``semantic ID'', ``LLM ranking'', ``generative retrieval'', ``auto-bidding'', ``advertising agent'', and their Chinese equivalents) and were run on the arXiv API, a web search engine, official engineering blogs, investor-relations transcripts and Chinese and English trade media. Several surveys and reports exist only on Preprints.org, which blocks scripted access; we read those pages in a browser. We did not record screening counts, so we cannot give a PRISMA-style flow of included and excluded items.
+
+The second-round research report cites 515 unique sources; together they are cited 737 times. These 515 sources form the graded corpus of Table~\ref{tab:grades}; each is assigned a source type and grade by domain rules with a few URL-level overrides (\texttt{data/classify\_sources.py}). The survey also cites a few works outside the corpus: prior surveys, audits and bibliometric studies added for comparison (Table~\ref{tab:related} and Sections~\ref{sec:ledger}--\ref{sec:ecosystem}), primary sources found during revision that replace second-hand ones (for example Netflix's GenPage post), and two agent systems named by a concurrent survey that our searches had missed (Section~\ref{sec:agents}). They are not counted in Table~\ref{tab:grades}. We then extracted every arXiv identifier and read each paper from its full text, normally the arXiv HTML version. The readings were produced with an LLM-assisted protocol that requires every number to be traced to a table or passage of the source and flags any number that could not be found; they were checked for structure and source agreement, not independently re-derived. Each paper received either a brief reading (problem, method, results, one-line assessment) or a deep reading covering problem, task definition, method, key formulas, a redrawn architecture diagram, offline and online results, and analysis. Deep readings went to 78 systems chosen to cover each company's main line and each paradigm: 76 arXiv papers plus two Amazon systems that are not on arXiv (COSMO, described in a SIGMOD 2024 industry paper~\cite{yu2024cosmo} and blogs, and Rufus, documented in blogs and earnings calls). Appendix~\ref{app:index} lists all 253 arXiv papers, two of them with unconfirmed attribution (Section~\ref{sec:attribution}).
+
+\subsection{Attribution}
+\label{sec:attribution}
+Company attribution was assigned from the citing context and then checked against each paper's author list. Several papers in the first pass belonged to another company (for example, EGA was first attributed to Kuaishou but is Meituan's~\cite{ax2505_17549}, and GAS is Kuaishou's rather than Alimama's~\cite{ax2412_17018}). Two papers remain flagged because no author of the assigned company appears: a RAG ad-auction paper led by the University of Maryland with one Google author~\cite{ax2406_09459}, and a KDD Cup entry built on Tencent's competition data. For a few papers with no stated affiliation (for example OneTrans-V2) we inferred the company from author overlap and the corresponding author's e-mail domain, and we say so where we use them.
+
+\subsection{Evidence grades}
+Table~\ref{tab:grades} defines four grades. A grade describes the source, not the truth of a claim: an E1 paper can contain an internal inconsistency, and an E4 report can be right. We use the grade to decide how a number may be used. E1 and E2 numbers are reported as the company's own claim. E3 sources establish facts about venues. E4 numbers are only used with an explicit ``second-hand'' label, and the two comparisons that rest on E4 sources alone (a practitioner's SID replication and a second-hand summary of Meituan's MTGR work, both in Section~\ref{sec:paradigms}) are marked as such.
+
+\begin{table}[t]
+\caption{Evidence grades and corpus composition (unique sources).}
+\label{tab:grades}
+\footnotesize
+\begin{tabular}{@{}lL{6.6cm}r@{}}
+\toprule
+Grade & Source type & Unique sources \\
+\midrule
+E1 & Papers and technical reports (arXiv, proceedings, other preprint servers), mostly company-authored; academic surveys are included & 263 \\
+E2 & Official non-paper primary sources: engineering blogs, product pages, press releases, earnings calls and filings & 90 \\
+E3 & Venue programmes and award pages, code repositories, bibliographic indexes & 28 \\
+E4 & Media reports, broker notes, practitioner blogs and community discussions & 134 \\
+\midrule
+ & Total & 515 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:evidence}(a) shows the composition. Papers make up about half of the unique sources. The 90 official non-paper sources matter more than their share suggests, because they carry most of the business numbers (Meta's conversion lifts, Amazon's assistant usage, Kuaishou's revenue attribution). The 134 E4 sources are concentrated in two areas, Chinese product launches and AI-search monetization, where official disclosure is thin.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_evidence.pdf}
+\caption{(a) Corpus composition by source type. (b) Disclosure of online experiments in the 78 deep-read systems, by company region. ``Traffic'' means the treatment traffic share is stated; ``duration'' means the experiment length is stated. In the US bar the two small segments are 1 (one of the two) and 2 (both).}
+\label{fig:evidence}
+\end{figure}
+
+\subsection{Disclosure coding}
+For each deep-read system we coded three variables from the full-text reading notes: whether an online result (A/B test or production deployment metric) is reported, whether the traffic share of the treatment in an online experiment is stated, and whether the duration is stated. A statement that a system serves full traffic after launch, without the share used in its A/B test, counts as not stated (this applies to GPR and WeSearch). Ambiguous cases were coded as not stated. Where the online result is a deployment metric over a stated window and not a single A/B test, the window counts as the duration: this applies to AgentX's three-week deployment, which a concurrent audit that codes the length of individual A/B tests records as not stated~\cite{yang2026selfevolving}. Section~\ref{sec:ledger} reports the results.
+
+\begin{table}[t]
+\caption{Abbreviations.}
+\label{tab:abbrev}
+\footnotesize
+\begin{tabular}{@{}lL{4.6cm}lL{4.6cm}@{}}
+\toprule
+ACP & Agentic Commerce Protocol (OpenAI, Stripe) & MAU & monthly active users \\
+ANN & approximate nearest-neighbour search & MCP & Model Context Protocol \\
+AP2 & Agent Payments Protocol (Google) & MFU & model FLOPs utilization \\
+AUC & area under the ROC curve & MoE & mixture of experts \\
+CoT & chain of thought & OPEX & operating expense of training and serving \\
+CPM & cost per thousand impressions & PV, UV & page views, unique visitors \\
+CTCVR & click-through-and-conversion rate & QPS & queries per second \\
+CTR & click-through rate & RAG & retrieval-augmented generation \\
+DLRM & deep learning recommendation model & RL & reinforcement learning \\
+DPO & direct preference optimization & ROI & return on investment \\
+FFN & feed-forward network & RQ-VAE & residual-quantized variational autoencoder \\
+FM & factorization machine & SFT & supervised fine-tuning \\
+GMV & gross merchandise value & SID & semantic ID: an item encoded as a short string of discrete codes \\
+GR & generative recommendation or recommender & SLM & small language model \\
+GRPO & group relative policy optimization & TV & transaction value \\
+HIT@$k$ & hit rate in the top $k$ & UCP & Universal Commerce Protocol (Google) \\
+IPV & item page views & VLM & vision-language model \\
+KV & key--value (cache of attention states) &  &  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Threats to validity}
+\label{sec:threats}
+\paragraph{Reading and coding.} The readings were produced with LLM assistance and checked for source agreement by one person; the disclosure coding and the claims audit had a single coder, and we did not double-code a sample, so we cannot report an agreement statistic. The audit records the reporting issues we found while tracing numbers, each re-checked against its sources; it is not a systematic check of every figure in every paper, so no error rate can be computed from it, and its 20 cases say nothing about how many problems exist elsewhere. Figures that circulate only in digests and reposts, some of which our own first-round notes had repeated, were excluded because they could not be traced to a stable source.
+
+\paragraph{Sample.} The deep-read sample was chosen to represent each company, not at random. Six deep-read systems predate the window (TIGER, SPM-SID, the token auction, InteRecAgent, KAR and Multi-Embedding), four of them US systems without online results. US companies also contribute more academic-style papers on public benchmarks (Snap, Spotify, Google), which depresses their online-reporting rate. The regional gap in Section~\ref{sec:ledger} survives the obvious variations: restricted to systems inside the window, Chinese companies report an online result for 44 of 47 systems and state both traffic and duration for 16 of those 44, against 15 of 25 and 2 of 15 for US companies; dropping COSMO, whose experiment details are second-hand, leaves the US with 1 of 14. Excluding Spotify changes only the US denominator (15 of 27). Coverage of the newest topics is also thinner than the totals suggest: two reviews posted in late October 2026, before our cutoff, reached us only afterwards~\cite{han2026reasoning,yang2026selfevolving}, and the second audits 27 agent-driven optimization loops of which our corpus holds five.
+
+\paragraph{Coverage.} arXiv rate limits interrupted parts of the 2026 scans; papers whose abstracts name neither the company nor a deployment may be missed, so coverage of Huawei Noah's Ark and ByteDance Seed is likely low. The arXiv scans for Uber, Airbnb, Walmart, eBay, Etsy, Instacart and DoorDash were not completed. The venue statistics in Section~\ref{sec:ecosystem} classify topics from titles and match companies by affiliation strings, which is good for trends and weak for exact shares.
+
+\subsection{Data availability and use of generative AI}
+The coding sheet of the 78 deep-read systems, the corpus counts, the paper-to-company mapping, and the scripts that build the figures, the bibliography and Appendix~\ref{app:index} are distributed with the source files of this survey (folders \texttt{data/} and \texttt{figures/}), together with the list of all 515 sources and their citation counts (\texttt{data/sources.csv}) and the OpenAlex records, topic filters and counts behind Section~\ref{sec:ecosystem} (\texttt{data/venues/}). LLM-based agents were used to search for sources, read papers, draft the disclosure coding, write the figure scripts and draft the text; numbers were traced to their sources as described above, and the author(s) take responsibility for the content.

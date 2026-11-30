@@ -1,0 +1,55 @@
+\documentclass[acmsmall,screen,nonacm]{acmart}
+
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{xspace}
+
+\settopmatter{printacmref=false}
+\setcopyright{none}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\citestyle{acmnumeric}
+
+\newcommand{\eg}{e.g.,\xspace}
+\newcommand{\ie}{i.e.,\xspace}
+\newcommand{\grade}[1]{\textsf{#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlength{\emergencystretch}{3em}
+
+\begin{document}
+
+\title{Cascades, One-Models and Agents}
+\subtitle{An Evidence-Graded Review of Industrial Search, Advertising and Recommendation in the LLM Era (2023--2026)}
+
+\author{Anonymous Author(s)}
+\affiliation{\institution{Affiliation withheld}\country{}}
+
+\begin{abstract}
+Between late 2023 and late 2026 the largest US and Chinese internet companies rebuilt their search, advertising and recommendation stacks around large models. We review this period from the industrial side, using a corpus of 515 sources: company-authored papers, engineering blogs, earnings-call transcripts, venue records and media reports. Within it we read 253 arXiv papers from 19 company groups and Amazon's non-arXiv disclosures. Every source carries an evidence grade, and every headline number we repeat is traced to its source. Four results stand out. First, the field moved in three overlapping steps: GPU-efficient scaled rankers (2024), generative models inside the retrieval--ranking cascade and a few that replace it (2025 onward), and LLM backbones with post-training and compressed reasoning (late 2025 onward). Deployed generative models in short-video feeds report stay-time gains of 0.16--1.24\% (0.01--0.06\% for OneRec's pure-generation variant), transaction metrics in e-commerce search and feeds move by roughly 1--27\%, and the largest relative changes are on cost: model FLOPs utilization rose two- to tenfold and operating cost fell by 75--89\%. Second, a disclosure audit of 78 deep-read systems shows that 17 report no online result and only 19 of the 61 with online results state both traffic share and duration; we document 20 reporting issues, each traced to its source: 12 numerical inconsistencies within or across sources (two of them weak, and one resting on a second-hand summary), five headlines that frame a figure more broadly than its measurement, and three withdrawals. Third, we map where LLM agents attach to the stack in six layers. Consumer search and shopping agents reached the most users but rarely disclose conversion; most of the measured, self-reported effects we found come from advertiser, R\&D and feed-controller agents; and we found no main-feed deployment of an agent acting as the recommender. Fourth, Chinese companies appear on roughly twice as many recommendation and advertising papers as US companies at six major venues (1.4--1.8 times when search papers are included), and their papers more often report engineering figures, while US companies won the KDD applied-data-science best paper in each year from 2024 to 2026 and the RecSys 2026 best industry paper. We close with open problems: monetizing AI answers, the capacity of semantic IDs, and the lack of independent replication of self-reported gains.
+\end{abstract}
+
+\keywords{recommender systems, sponsored search, computational advertising, generative recommendation, semantic IDs, large language models, LLM agents, industrial systems, survey}
+
+\maketitle
+
+\input{sections/1_intro}
+\input{sections/2_method}
+\input{sections/3_paradigms}
+\input{sections/4_lineages}
+\input{sections/5_ledger}
+\input{sections/6_agents}
+\input{sections/7_ecosystem}
+\input{sections/8_open}
+\input{sections/9_conclusion}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\appendix
+\input{sections/appendix_audit}
+\input{sections/appendix_method}
+\input{sections/appendix_index}
+
+\end{document}

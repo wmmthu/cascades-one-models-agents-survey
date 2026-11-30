@@ -1,0 +1,1604 @@
+{
+"blog:COSMO": {
+"company": "Amazon",
+"short": "COSMO",
+"depth": "deep",
+"title": "COSMO：COSMO: A Large-scale E-commerce Common Sense Knowledge Generation and Serving System at Amazon（工程博客）"
+},
+"blog:Rufus": {
+"company": "Amazon",
+"short": "Rufus",
+"depth": "deep",
+"title": "Rufus：The technology behind Amazon's GenAI-powered shopping assistant, Rufus（工程博客）"
+},
+"blog:Alexa for Shopping": {
+"company": "Amazon",
+"short": "Alexa for Shopping",
+"depth": "brief",
+"title": "Alexa for Shopping：Alexa for Shopping adds 100+ new capabilities to make shopping even faster and easier（工程博客）"
+},
+"blog:Amazon Ads Agent": {
+"company": "Amazon",
+"short": "Amazon Ads Agent",
+"depth": "brief",
+"title": "Amazon Ads Agent：Introducing Amazon Ads Agent, your AI-powered ad platform（工程博客）"
+},
+"2305.05065": {
+"company": "Google",
+"short": "TIGER",
+"depth": "deep",
+"title": "TIGER：Recommender Systems with Generative Retrieval"
+},
+"2306.08121": {
+"company": "Google",
+"short": "SPM-SID",
+"depth": "deep",
+"title": "SPM-SID：Better Generalization with Semantic IDs: A Case Study in Ranking for Recommendations"
+},
+"2310.10826": {
+"company": "Google",
+"short": "Token Auction",
+"depth": "deep",
+"title": "Token Auction：Mechanism Design for Large Language Models"
+},
+"2405.16363": {
+"company": "Google",
+"short": "LLM 兴趣探索",
+"depth": "deep",
+"title": "LLM 兴趣探索：LLMs for User Interest Exploration in Large-scale Recommendation Systems"
+},
+"2510.07784": {
+"company": "Google",
+"short": "PLUM",
+"depth": "deep",
+"title": "PLUM：PLUM: Adapting Pre-trained Language Models for Industrial-scale Generative Recommendations"
+},
+"2306.17563": {
+"company": "Google",
+"short": "PRP",
+"depth": "brief",
+"title": "PRP：Large Language Models are Effective Text Rankers with Pairwise Ranking Prompting"
+},
+"2503.07891": {
+"company": "Google",
+"short": "Gemini Embedding",
+"depth": "brief",
+"title": "Gemini Embedding：Gemini Embedding: Generalizable Embeddings from Gemini"
+},
+"2607.23749": {
+"company": "Google",
+"short": "音乐新颖性干预",
+"depth": "brief",
+"title": "音乐新颖性干预：Breaking the Loop: An Empirical Comparison of Strategies for Novelty and Freshness in YouTube Music"
+},
+"2609.25433": {
+"company": "Google",
+"short": "Light Heads",
+"depth": "brief",
+"title": "Light Heads：Lightweight Ranking Heads: Accelerating Multi-Task Experimentation in Production Recommender Systems"
+},
+"2609.32839": {
+"company": "Google",
+"short": "FLVM",
+"depth": "brief",
+"title": "FLVM：Mend the Measurement Gap: Latent User Preference Modeling for Short-Form Video Recommendation"
+},
+"2406.09459": {
+"company": "Google",
+"short": "RAG 段落拍卖",
+"depth": "disputed",
+"title": "RAG 段落拍卖：Ad Auctions for LLMs via Retrieval Augmented Generation"
+},
+"2308.16505": {
+"company": "LinkedIn与Microsoft",
+"short": "InteRecAgent",
+"depth": "deep",
+"title": "InteRecAgent：Recommender AI Agent: Integrating Large Language Models for Interactive Recommendations"
+},
+"2402.06859": {
+"company": "LinkedIn与Microsoft",
+"short": "LiRank",
+"depth": "deep",
+"title": "LiRank：LiRank: Industrial Large Scale Ranking Models at LinkedIn"
+},
+"2407.13218": {
+"company": "LinkedIn与Microsoft",
+"short": "LiNR",
+"depth": "deep",
+"title": "LiNR：LiNR: Model Based Neural Retrieval on GPUs at LinkedIn"
+},
+"2501.16450": {
+"company": "LinkedIn与Microsoft",
+"short": "360Brew",
+"depth": "deep",
+"title": "360Brew：360Brew: A Decoder-only Foundation Model for Personalized Ranking and Recommendation"
+},
+"2602.12354": {
+"company": "LinkedIn与Microsoft",
+"short": "Feed SR",
+"depth": "deep",
+"title": "Feed SR：An Industrial-Scale Sequential Recommender for LinkedIn Feed Ranking"
+},
+"2309.10621": {
+"company": "LinkedIn与Microsoft",
+"short": "LLM 相关性标注",
+"depth": "brief",
+"title": "LLM 相关性标注：Large language models can accurately predict searcher preferences"
+},
+"2403.06465": {
+"company": "LinkedIn与Microsoft",
+"short": "RecAI",
+"depth": "brief",
+"title": "RecAI：RecAI: Leveraging Large Language Models for Next-Generation Recommender Systems"
+},
+"2502.03417": {
+"company": "LinkedIn与Microsoft",
+"short": "LiGR",
+"depth": "brief",
+"title": "LiGR：From Features to Transformers: Redefining Ranking for Scalable Impact"
+},
+"2510.14223": {
+"company": "LinkedIn与Microsoft",
+"short": "LLM 双塔召回",
+"depth": "brief",
+"title": "LLM 双塔召回：Large Scale Retrieval for the LinkedIn Feed using Causal Language Models"
+},
+"2602.11410": {
+"company": "LinkedIn与Microsoft",
+"short": "CADET",
+"depth": "brief",
+"title": "CADET：CADET: Context-Conditioned Ads CTR Prediction With a Decoder-Only Transformer"
+},
+"2607.28940": {
+"company": "LinkedIn与Microsoft",
+"short": "TransX",
+"depth": "brief",
+"title": "TransX：TransX: Scaling Transformer-based Recommendation via Behavioral and Serving Stream Crossings"
+},
+"2608.10182": {
+"company": "LinkedIn与Microsoft",
+"short": "DragonBandit",
+"depth": "brief",
+"title": "DragonBandit：From Prediction to Incrementality: Causal Optimization for Large-Scale Targeting and Recommendation"
+},
+"2608.28968": {
+"company": "LinkedIn与Microsoft",
+"short": "语义搜索 GPU 检索",
+"depth": "brief",
+"title": "语义搜索 GPU 检索：Efficient GPU Retrieval for Semantic Search"
+},
+"2609.22441": {
+"company": "LinkedIn与Microsoft",
+"short": "CC Retriever",
+"depth": "brief",
+"title": "CC Retriever：Connected Content Retriever: Dense Graph Edge Features Powering Pre-Ranking at LinkedIn"
+},
+"2610.34844": {
+"company": "LinkedIn与Microsoft",
+"short": "HiLO",
+"depth": "brief",
+"title": "HiLO：HiLO: Towards Product-Level Graceful Degradation with a Quality-Aware, Load-Aware Control Framework"
+},
+"2610.36383": {
+"company": "LinkedIn与Microsoft",
+"short": "语义打分标注",
+"depth": "brief",
+"title": "语义打分标注：From Generation to Scoring: Scaling LLM-Based Semantic Labeling at LinkedIn"
+},
+"2611.00384": {
+"company": "LinkedIn与Microsoft",
+"short": "AutoTorch / AutoResearch",
+"depth": "brief",
+"title": "AutoTorch / AutoResearch：Agent Stack for ML Training Lifecycle: Generation, Validation, and Optimization"
+},
+"blog:新一代 Feed": {
+"company": "LinkedIn与Microsoft",
+"short": "新一代 Feed",
+"depth": "brief",
+"title": "新一代 Feed：Engineering the next generation of LinkedIn's Feed（工程博客）"
+},
+"blog:Bing SLM 转型": {
+"company": "LinkedIn与Microsoft",
+"short": "Bing SLM 转型",
+"depth": "brief",
+"title": "Bing SLM 转型：Bing's Transition to LLM/SLM Models: Optimizing Search with TensorRT-LLM（工程博客）"
+},
+"2402.17152": {
+"company": "Meta",
+"short": "HSTU",
+"depth": "deep",
+"title": "HSTU：Actions Speak Louder than Words: Trillion-Parameter Sequential Transducers for Generative Recommendations"
+},
+"2403.02545": {
+"company": "Meta",
+"short": "Wukong",
+"depth": "deep",
+"title": "Wukong：Wukong: Towards a Scaling Law for Large-Scale Recommendation"
+},
+"2502.17494": {
+"company": "Meta",
+"short": "ExFM",
+"depth": "deep",
+"title": "ExFM：External Large Foundation Model: How to Efficiently Serve Trillions of Parameters for Online Ads Recommendation"
+},
+"2512.09200": {
+"company": "Meta",
+"short": "Lattice",
+"depth": "deep",
+"title": "Lattice：Meta Lattice: Model Space Redesign for Cost-Effective Industry-Scale Ads Recommendations"
+},
+"2601.20083": {
+"company": "Meta",
+"short": "LLaTTE",
+"depth": "deep",
+"title": "LLaTTE：LLaTTE: Scaling Laws for Multi-Stage Sequence Modeling in Large-Scale Ads Recommendation"
+},
+"2602.10016": {
+"company": "Meta",
+"short": "Kunlun",
+"depth": "deep",
+"title": "Kunlun：Kunlun: Establishing Scaling Laws for Massive-Scale Recommendation Systems through Unified Architecture Design"
+},
+"2311.09544": {
+"company": "Meta",
+"short": "SUM",
+"depth": "brief",
+"title": "SUM：Scaling User Modeling: Large-scale Online User Representations for Ads Personalization in Meta"
+},
+"2602.07774": {
+"company": "Meta",
+"short": "GR2",
+"depth": "brief",
+"title": "GR2：GR2: Generative Reasoning Re-ranker"
+},
+"2605.29280": {
+"company": "Meta",
+"short": "LoopFM",
+"depth": "brief",
+"title": "LoopFM：LoopFM: Learning frOm HistOrical RePresentations of Foundation Model for Recommendation"
+},
+"2607.12281": {
+"company": "Meta",
+"short": "SlimPer",
+"depth": "brief",
+"title": "SlimPer：SlimPer: Make Personalization Model Slim and Smart"
+},
+"2607.25110": {
+"company": "Meta",
+"short": "Memory Layer",
+"depth": "brief",
+"title": "Memory Layer：Memory Layer: Train the In-Model Cache for Recommendation Models"
+},
+"2607.25346": {
+"company": "Meta",
+"short": "LLM 判别式召回",
+"depth": "brief",
+"title": "LLM 判别式召回：The Case Against Generation for Retrieval: Discriminative Language Models as Effective Retrievers"
+},
+"2607.27475": {
+"company": "Meta",
+"short": "OneShot",
+"depth": "brief",
+"title": "OneShot：OneShot: Index-in-Ranking with Neural Scoring for Large-Scale Retrieval"
+},
+"2609.18148": {
+"company": "Meta",
+"short": "LIGE-GR",
+"depth": "brief",
+"title": "LIGE-GR：LIGE-GR: A Smooth Leap from Ranking to Generative Recommendation in the LLM Era"
+},
+"blog:Andromeda": {
+"company": "Meta",
+"short": "Andromeda",
+"depth": "brief",
+"title": "Andromeda：Meta Andromeda: Supercharging Advantage+ automation with the next-gen personalized ads retrieval engine（工程博客）"
+},
+"blog:GEM": {
+"company": "Meta",
+"short": "GEM",
+"depth": "brief",
+"title": "GEM：Meta's Generative Ads Model (GEM): The Central Brain Accelerating Ads Recommendation AI Innovation（工程博客）"
+},
+"blog:Adaptive Ranking Model": {
+"company": "Meta",
+"short": "Adaptive Ranking Model",
+"depth": "brief",
+"title": "Adaptive Ranking Model：Meta Adaptive Ranking Model: Bending the Inference Scaling Curve to Serve LLM-Scale Models for Ads（工程博客）"
+},
+"blog:Meta Generative Recommender": {
+"company": "Meta",
+"short": "Meta Generative Recommender",
+"depth": "brief",
+"title": "Meta Generative Recommender：Meta Generative Recommender（2026Q2/Q3 财报电话会披露）（财报披露）"
+},
+"blog:GenRecs Tokenization": {
+"company": "Meta",
+"short": "GenRecs Tokenization",
+"depth": "brief",
+"title": "GenRecs Tokenization：GenRecs Tokenization: Transforming Ads Recommendation at Meta with Stable Model Vocabulary（工程博客）"
+},
+"2408.10394": {
+"company": "Netflix",
+"short": "UniCoRn",
+"depth": "deep",
+"title": "UniCoRn：Joint Modeling of Search and Recommendations Via an Unified Contextual Recommender (UniCoRn)"
+},
+"2605.23312": {
+"company": "Netflix",
+"short": "生成式推荐规模化",
+"depth": "deep",
+"title": "生成式推荐规模化：Towards Generalizable and Efficient Large-Scale Generative Recommenders"
+},
+"2608.10257": {
+"company": "Netflix",
+"short": "GenRec",
+"depth": "deep",
+"title": "GenRec：GenRec: An LLM-Backed Recommendation Ranker at Netflix"
+},
+"2608.18300": {
+"company": "Netflix",
+"short": "LLM Judge 生命周期",
+"depth": "brief",
+"title": "LLM Judge 生命周期：The Lifecycle of LLM-as-a-Judge for Large-Scale Recommendation Explanations"
+},
+"2608.18322": {
+"company": "Netflix",
+"short": "多模态资产个性化",
+"depth": "brief",
+"title": "多模态资产个性化：Multimedia Asset Personalization via Multimodal Embeddings at Netflix"
+},
+"2608.21274": {
+"company": "Netflix",
+"short": "推荐质量与消费集中度",
+"depth": "brief",
+"title": "推荐质量与消费集中度：Recommendation Quality and the Concentration of Consumption: Experimental Evidence from Netflix"
+},
+"blog:Netflix 推荐基础模型": {
+"company": "Netflix",
+"short": "Netflix 推荐基础模型",
+"depth": "brief",
+"title": "Netflix 推荐基础模型：Foundation Model for Personalized Recommendation（工程博客）"
+},
+"blog:GenPage": {
+"company": "Netflix",
+"short": "GenPage",
+"depth": "brief",
+"title": "GenPage：How Netflix Built GenPage: a Single GenAI Model to Build Personalized Homepages（工程博客）"
+},
+"2504.10507": {
+"company": "Pinterest",
+"short": "PinRec",
+"depth": "deep",
+"title": "PinRec：PinRec: Unified Generative Retrieval for Pinterest Recommender Systems"
+},
+"2507.12704": {
+"company": "Pinterest",
+"short": "PinFM",
+"depth": "deep",
+"title": "PinFM：PinFM: Foundation Model for User Activity Sequences at a Billion-scale Visual Discovery Platform"
+},
+"2504.17811": {
+"company": "Pinterest",
+"short": "OmniSage",
+"depth": "brief",
+"title": "OmniSage：OmniSage: Large Scale, Multi-Entity Heterogeneous Graph Representation Learning"
+},
+"2603.03544": {
+"company": "Pinterest",
+"short": "PinCLIP",
+"depth": "brief",
+"title": "PinCLIP：PinCLIP: Large-scale Foundational Multimodal Representation at Pinterest"
+},
+"2607.12392": {
+"company": "Pinterest",
+"short": "MESH",
+"depth": "brief",
+"title": "MESH：MESH: Scaling Up Retrieval with Heterogeneous Content Unification"
+},
+"2609.11943": {
+"company": "Pinterest",
+"short": "PinDCO",
+"depth": "brief",
+"title": "PinDCO：PinDCO: Whole-Page Aware Dynamic Creative Optimization at Scale"
+},
+"2608.02446": {
+"company": "Pinterest",
+"short": "VLM 相关性评估",
+"depth": "brief",
+"title": "VLM 相关性评估：Advancing Relevance Measurement with Vision-Language Models for Web-Scale Search"
+},
+"2610.33248": {
+"company": "Pinterest",
+"short": "RLBP",
+"depth": "brief",
+"title": "RLBP：Reinforcement Learning for Controller Parameters in the Auto-Bidding System at Pinterest"
+},
+"2610.33435": {
+"company": "Pinterest",
+"short": "PinGER",
+"depth": "brief",
+"title": "PinGER：PinGER: Token-Efficient Generative Retrieval with Semantic IDs"
+},
+"2507.22224": {
+"company": "Snap",
+"short": "GRID",
+"depth": "deep",
+"title": "GRID：Generative Recommendation with Semantic IDs: A Practitioner's Handbook"
+},
+"2509.25522": {
+"company": "Snap",
+"short": "SID 扩展性研究",
+"depth": "deep",
+"title": "SID 扩展性研究：Understanding Generative Recommendation with Semantic IDs from a Model-scaling View"
+},
+"2605.12617": {
+"company": "Snap",
+"short": "SID-MLP",
+"depth": "brief",
+"title": "SID-MLP：MLPs are Efficient Distilled Generative Recommenders"
+},
+"2607.23038": {
+"company": "Snap",
+"short": "EGR",
+"depth": "brief",
+"title": "EGR：EGR: Embedding-Native Generative Retrieval with a Shared LLM"
+},
+"2508.10478": {
+"company": "Spotify",
+"short": "联合 SID",
+"depth": "deep",
+"title": "联合 SID：Semantic IDs for Joint Generative Search and Recommendation"
+},
+"2603.17533": {
+"company": "Spotify",
+"short": "NEO",
+"depth": "deep",
+"title": "NEO：A Unified Language Model for Large Scale Search, Recommendation, and Reasoning"
+},
+"2410.16823": {
+"company": "Spotify",
+"short": "GenR+S",
+"depth": "brief",
+"title": "GenR+S：Bridging Search and Recommendation in Generative Retrieval: Does One Task Help the Other?"
+},
+"2603.17540": {
+"company": "Spotify",
+"short": "GLIDE",
+"depth": "brief",
+"title": "GLIDE：Deploying Semantic ID-based Generative Retrieval for Large-Scale Podcast Discovery at Spotify"
+},
+"2607.01040": {
+"company": "Spotify",
+"short": "As It Was",
+"depth": "brief",
+"title": "As It Was：As It Was: Aligning LLM Search Evaluation with Historical User Preferences"
+},
+"2607.25823": {
+"company": "Spotify",
+"short": "假设驱动货架",
+"depth": "brief",
+"title": "假设驱动货架：Hypothesis-Driven Shelf Generation for Personalised Recommendation"
+},
+"2608.26804": {
+"company": "Spotify",
+"short": "因果增量推荐",
+"depth": "brief",
+"title": "因果增量推荐：Incremental Recommendation via Causal Models"
+},
+"2609.30297": {
+"company": "Spotify",
+"short": "对话推荐 agent",
+"depth": "brief",
+"title": "对话推荐 agent：Bootstrapping Conversational Recommendation Agents At Spotify: Synthetic Data Generation and Self-Improvement Loops"
+},
+"2503.09223": {
+"company": "京东",
+"short": "LREF",
+"depth": "deep",
+"title": "LREF：LREF: A Novel LLM-based Relevance Framework for E-commerce"
+},
+"2504.01403": {
+"company": "京东",
+"short": "GRAM",
+"depth": "deep",
+"title": "GRAM：Generative Retrieval and Alignment Model: A New Paradigm for E-commerce Retrieval"
+},
+"2512.22386": {
+"company": "京东",
+"short": "OxygenREC",
+"depth": "deep",
+"title": "OxygenREC：OxygenREC: An Instruction-Following Generative Framework for E-commerce Recommendation"
+},
+"2604.14878": {
+"company": "京东",
+"short": "GenRec",
+"depth": "deep",
+"title": "GenRec：GenRec: A Preference-Oriented Generative Framework for Large-Scale Recommendation"
+},
+"2402.13667": {
+"company": "京东",
+"short": "GCOF",
+"depth": "brief",
+"title": "GCOF：GCOF: Self-iterative Text Generation for Copywriting Using Large Language Model"
+},
+"2408.00418": {
+"company": "京东",
+"short": "RFNet",
+"depth": "brief",
+"title": "RFNet：Towards Reliable Advertising Image Generation Using Human Feedback"
+},
+"2502.06823": {
+"company": "京东",
+"short": "CAIG",
+"depth": "brief",
+"title": "CAIG：CTR-Driven Advertising Image Generation with Multimodal Large Language Models"
+},
+"2507.11246": {
+"company": "京东",
+"short": "GenCTR",
+"depth": "brief",
+"title": "GenCTR：Generative Click-through Rate Prediction with Applications to Search Advertising"
+},
+"2602.02033": {
+"company": "京东",
+"short": "OSMF",
+"depth": "brief",
+"title": "OSMF：One Size, Many Fits: Aligning Diverse Group-Wise Click Preferences in Large-Scale Advertising Image Generation"
+},
+"2603.02555": {
+"company": "京东",
+"short": "多任务改写",
+"depth": "brief",
+"title": "多任务改写：Relevance Matters: A Multi-Task and Multi-Stage Large Language Model Approach for E-commerce Query Rewriting"
+},
+"2604.05845": {
+"company": "京东",
+"short": "JD-BP",
+"depth": "brief",
+"title": "JD-BP：JD-BP: A Joint-Decision Generative Framework for Auto-Bidding and Pricing"
+},
+"2605.12138": {
+"company": "京东",
+"short": "Uni-AdGen",
+"depth": "brief",
+"title": "Uni-AdGen：Design Your Ad: Personalized Advertising Image and Text Generation with Unified Autoregressive Models"
+},
+"2607.24255": {
+"company": "京东",
+"short": "OxygenREC-v2",
+"depth": "brief",
+"title": "OxygenREC-v2：OxygenREC-v2: Internalizing Discrimination into Generative Recommendation"
+},
+"2608.00123": {
+"company": "京东",
+"short": "LLM-OSDA",
+"depth": "brief",
+"title": "LLM-OSDA：LLM-OSDA: An Optimal-Stopping Dynamic Auction for Native Advertising in Multi-Turn LLM Conversations"
+},
+"2608.04809": {
+"company": "京东",
+"short": "DEGR",
+"depth": "brief",
+"title": "DEGR：DEGR: Dual Exploration-Driven Generative Re-Ranking for Adaptive Cross-Request Context Bridging"
+},
+"2608.30343": {
+"company": "京东",
+"short": "LangBP",
+"depth": "brief",
+"title": "LangBP：LangBP: Language-Guided Reasoning and Acting for Joint Bidding and Pricing"
+},
+"2610.13066": {
+"company": "京东",
+"short": "ECC",
+"depth": "brief",
+"title": "ECC：Evolving Creatives with Clicks: CTR-Driven Advertising image Editing via Attribute Disentanglement and Preference Alignment"
+},
+"2607.23718": {
+"company": "其他中国公司",
+"short": "Melo",
+"depth": "deep",
+"title": "Melo：Melo: A Production LLM-Powered Music Recommendation Agent"
+},
+"2609.11953": {
+"company": "其他中国公司",
+"short": "InitGen",
+"depth": "brief",
+"title": "InitGen：InitGen: Candidate Generation for Interaction Initiation in Intelligent Assistants"
+},
+"2608.01738": {
+"company": "其他中国公司",
+"short": "SPEAR",
+"depth": "brief",
+"title": "SPEAR：SPEAR: Selection-aware Personalized End-to-end Adaptive Rewriting and Retrieval for Community Search"
+},
+"2505.07105": {
+"company": "其他美国公司",
+"short": "XEv2",
+"depth": "deep",
+"title": "XEv2：Knowledge Distillation for Enhancing Walmart E-commerce Search Relevance Using Large Language Models"
+},
+"2603.06586": {
+"company": "其他美国公司",
+"short": "多语言统一检索",
+"depth": "deep",
+"title": "多语言统一检索：Scaling Multilingual Semantic Search in Uber Eats Delivery"
+},
+"2406.12023": {
+"company": "其他美国公司",
+"short": "LiLiuM",
+"depth": "brief",
+"title": "LiLiuM：LiLiuM: eBay's Large Language Models for e-commerce"
+},
+"2408.04884": {
+"company": "其他美国公司",
+"short": "EBR 相关性增强",
+"depth": "brief",
+"title": "EBR 相关性增强：Enhancing Relevance of Embedding-based Retrieval at Walmart"
+},
+"2501.09706": {
+"company": "其他美国公司",
+"short": "e-Llama",
+"depth": "brief",
+"title": "e-Llama：Domain Adaptation of Foundation LLMs for e-Commerce"
+},
+"blog:Cart Assistant": {
+"company": "其他美国公司",
+"short": "Cart Assistant",
+"depth": "brief",
+"title": "Cart Assistant：Cart Assistant: Agentic Grocery Shopping on Uber Eats（工程博客）"
+},
+"2306.10933": {
+"company": "华为",
+"short": "KAR",
+"depth": "deep",
+"title": "KAR：Towards Open-World Recommendation with Knowledge Augmentation from Large Language Models"
+},
+"2412.00714": {
+"company": "华为",
+"short": "Scaling New Frontiers",
+"depth": "deep",
+"title": "Scaling New Frontiers：Scaling New Frontiers: Insights into Large Recommendation Models"
+},
+"2609.04813": {
+"company": "华为",
+"short": "IGPO",
+"depth": "brief",
+"title": "IGPO：Inventory-Grounded Policy-Level Optimization for Training-Free AI Search"
+},
+"2409.12740": {
+"company": "字节跳动",
+"short": "HLLM",
+"depth": "deep",
+"title": "HLLM：HLLM: Enhancing Sequential Recommendations via Hierarchical Large Language Models for Item and User Modeling"
+},
+"2505.04421": {
+"company": "字节跳动",
+"short": "LONGER",
+"depth": "deep",
+"title": "LONGER：LONGER: Scaling Up Long Sequence Modeling in Industrial Recommenders"
+},
+"2507.15551": {
+"company": "字节跳动",
+"short": "RankMixer",
+"depth": "deep",
+"title": "RankMixer：RankMixer: Scaling Up Ranking Models in Industrial Recommenders"
+},
+"2510.26104": {
+"company": "字节跳动",
+"short": "OneTrans",
+"depth": "brief",
+"title": "OneTrans"
+},
+"2609.29180": {
+"company": "字节跳动",
+"short": "X-Rec",
+"depth": "deep",
+"title": "X-Rec：X-Rec Technical Report"
+},
+"2402.02842": {
+"company": "字节跳动",
+"short": "Trinity",
+"depth": "brief",
+"title": "Trinity：Trinity: Syncretizing Multi-/Long-tail/Long-term Interests All in One"
+},
+"2508.18118": {
+"company": "字节跳动",
+"short": "HLLM-Creator",
+"depth": "brief",
+"title": "HLLM-Creator：HLLM-Creator: Hierarchical LLM-based Personalized Creative Generation"
+},
+"2508.20582": {
+"company": "字节跳动",
+"short": "SUMMA",
+"depth": "brief",
+"title": "SUMMA：SUMMA: A Multimodal Large Language Model for Advertisement Summarization"
+},
+"2509.16717": {
+"company": "字节跳动",
+"short": "SSRA",
+"depth": "brief",
+"title": "SSRA：Semi-Supervised Synthetic Data Generation with Fine-Grained Relevance Control for Short Video Search Relevance Modeling"
+},
+"2511.10962": {
+"company": "字节跳动",
+"short": "LEMUR",
+"depth": "brief",
+"title": "LEMUR：LEMUR: Large scale End-to-end MUltimodal Recommendation"
+},
+"2602.06563": {
+"company": "字节跳动",
+"short": "TokenMixer-Large",
+"depth": "brief",
+"title": "TokenMixer-Large：TokenMixer-Large: Scaling Up Large Ranking Models in Industrial Recommenders"
+},
+"2603.03770": {
+"company": "字节跳动",
+"short": "HAP",
+"depth": "brief",
+"title": "HAP：Not All Candidates are Created Equal: A Heterogeneity-Aware Approach to Pre-ranking in Recommender Systems"
+},
+"2604.11440": {
+"company": "字节跳动",
+"short": "R3-VAE",
+"depth": "brief",
+"title": "R3-VAE：R3-VAE: Reference Vector-Guided Rating Residual Quantization VAE for Generative Recommendation"
+},
+"2608.01949": {
+"company": "字节跳动",
+"short": "STEPS",
+"depth": "brief",
+"title": "STEPS：A Self-Triggered Agentic Push Recommendation System"
+},
+"2608.02148": {
+"company": "字节跳动",
+"short": "DME",
+"depth": "brief",
+"title": "DME：Douyin Multimodal Embedding Model Technical Report"
+},
+"2608.07055": {
+"company": "字节跳动",
+"short": "TM20K",
+"depth": "brief",
+"title": "TM20K：Teacher Retains Full Tokens, Student Merges Efficiently: TM20K for E-Commerce Sequence Modeling in Ad Recommendation"
+},
+"2608.30607": {
+"company": "字节跳动",
+"short": "UBASE",
+"depth": "brief",
+"title": "UBASE：UBASE: An AI Search Engine for Trillion-Scale Vector Data Management at ByteDance"
+},
+"2609.09187": {
+"company": "字节跳动",
+"short": "AgenticGen",
+"depth": "brief",
+"title": "AgenticGen：AgenticGen: Reward-Guided Agentic Video Generation for Advertising"
+},
+"2609.01240": {
+"company": "字节跳动",
+"short": "ReST",
+"depth": "brief",
+"title": "ReST：From Language to Behavior: Scaling Sequence Transformers for Industrial Recommendation Ranking with Rec-Native Designs"
+},
+"2609.08443": {
+"company": "字节跳动",
+"short": "SequenceO1",
+"depth": "brief",
+"title": "SequenceO1：SequenceO1: End-to-End Ultra-Long (100K) Sequence Modeling in Recommendation with Low-Rank Caching"
+},
+"2609.37183": {
+"company": "字节跳动",
+"short": "HELIX",
+"depth": "brief",
+"title": "HELIX：HELIX: Purified and Unified - Rethinking Feature Interaction and Sequence Modeling for Large-Scale Recommendation"
+},
+"2611.02618": {
+"company": "字节跳动",
+"short": "USDB",
+"depth": "brief",
+"title": "USDB：USDB: Scaling Storage for Next-Generation Recommender Systems at ByteDance"
+},
+"2403.01744": {
+"company": "小红书",
+"short": "NoteLLM",
+"depth": "deep",
+"title": "NoteLLM：NoteLLM: A Retrievable Large Language Model for Note Recommendation"
+},
+"2405.16789": {
+"company": "小红书",
+"short": "NoteLLM-2",
+"depth": "deep",
+"title": "NoteLLM-2：NoteLLM-2: Multimodal Large Representation Models for Recommendation"
+},
+"2505.04180": {
+"company": "小红书",
+"short": "GenRank",
+"depth": "deep",
+"title": "GenRank：Towards Large-scale Generative Ranking"
+},
+"2608.18606": {
+"company": "小红书",
+"short": "OneModel",
+"depth": "deep",
+"title": "OneModel：OneModel: A Unified Foundation for Platform-Scale Multi-Scenario Ranking"
+},
+"2512.00968": {
+"company": "小红书",
+"short": "ProcessRL-Reasoning",
+"depth": "brief",
+"title": "ProcessRL-Reasoning：Optimizing Generative Ranking Relevance via Reinforcement Learning in Xiaohongshu Search"
+},
+"2602.09901": {
+"company": "小红书",
+"short": "QP-OneModel",
+"depth": "brief",
+"title": "QP-OneModel：QP-OneModel: A Unified Generative LLM for Multi-Task Query Understanding in Xiaohongshu Search"
+},
+"2603.01590": {
+"company": "小红书",
+"short": "IDProxy",
+"depth": "brief",
+"title": "IDProxy：IDProxy: CTR Prediction with Multimodal LLMs for Cold-Start Recommendation at Xiaohongshu"
+},
+"2407.16357": {
+"company": "快手",
+"short": "TWIN-V2",
+"depth": "deep",
+"title": "TWIN-V2：TWIN V2: Scaling Ultra-Long User Behavior Sequence Modeling for Enhanced CTR Prediction at Kuaishou"
+},
+"2506.13695": {
+"company": "快手",
+"short": "OneRec 技术报告",
+"depth": "deep",
+"title": "OneRec 技术报告：OneRec Technical Report"
+},
+"2508.20900": {
+"company": "快手",
+"short": "OneRec-V2",
+"depth": "deep",
+"title": "OneRec-V2：OneRec-V2 Technical Report"
+},
+"2510.11639": {
+"company": "快手",
+"short": "OneRec-Think",
+"depth": "deep",
+"title": "OneRec-Think：OneRec-Think: In-Text Reasoning for Generative Recommendation"
+},
+"2610.30675": {
+"company": "快手",
+"short": "OneLatent",
+"depth": "deep",
+"title": "OneLatent：OneLatent: Latent Reasoning for Efficient Foundation Recommendation Models"
+},
+"2405.03988": {
+"company": "快手",
+"short": "LEARN",
+"depth": "brief",
+"title": "LEARN：LEARN: Knowledge Adaptation from Large Language Model to Recommendation for Practical Industrial Application"
+},
+"2411.09425": {
+"company": "快手",
+"short": "MARM",
+"depth": "brief",
+"title": "MARM：MARM: Unlocking the Future of Recommendation Systems through Memory Augmentation and Scalable Complexity"
+},
+"2411.10057": {
+"company": "快手",
+"short": "KuaiFormer",
+"depth": "brief",
+"title": "KuaiFormer：KuaiFormer: Transformer-Based Retrieval at Kuaishou"
+},
+"2411.11739": {
+"company": "快手",
+"short": "QARM",
+"depth": "brief",
+"title": "QARM：QARM: Quantitative Alignment Multi-Modal Recommendation at Kuaishou"
+},
+"2502.18965": {
+"company": "快手",
+"short": "OneRec",
+"depth": "brief",
+"title": "OneRec：OneRec: Unifying Retrieve and Rank with Generative Recommender and Iterative Preference Alignment"
+},
+"2512.24762": {
+"company": "快手",
+"short": "OpenOneRec",
+"depth": "brief",
+"title": "OpenOneRec：OpenOneRec Technical Report"
+},
+"2607.24439": {
+"company": "快手",
+"short": "UniR²",
+"depth": "brief",
+"title": "UniR²：Unifying Generative Recall and Multi-Objective Ranking in a Single Decoder-Only Sequence"
+},
+"2607.25344": {
+"company": "快手",
+"short": "RGD",
+"depth": "brief",
+"title": "RGD：Reward Guided Decoding for Generative Recommendation"
+},
+"2607.26500": {
+"company": "快手",
+"short": "Multi-Decoder OneRec",
+"depth": "brief",
+"title": "Multi-Decoder OneRec：Multi-Decoder OneRec: Controllable Generative Retrieval for Multi-Objective Industrial Recommendation"
+},
+"2607.26621": {
+"company": "快手",
+"short": "WhisperRec",
+"depth": "brief",
+"title": "WhisperRec：WhisperRec: Latent Reasoning for Efficient Foundation Recommendation Models"
+},
+"2607.27789": {
+"company": "快手",
+"short": "反馈驱动策略发现",
+"depth": "brief",
+"title": "反馈驱动策略发现：From Understanding to Action: Feedback-Grounded Policy Discovery for Generative Recommendation"
+},
+"2608.07989": {
+"company": "快手",
+"short": "PushDualGen",
+"depth": "brief",
+"title": "PushDualGen：PushDualGen: Enabling LLMs to Generate Semantic IDs with Interpretable Copy for Industrial Push Recommendation"
+},
+"2608.17613": {
+"company": "快手",
+"short": "OGR",
+"depth": "brief",
+"title": "OGR：Once Generated, Ranked: End-to-End Generative Slate Recommendation with Unified Semantic-Collaborative IDs"
+},
+"2610.18654": {
+"company": "快手",
+"short": "KSA V2",
+"depth": "brief",
+"title": "KSA V2：Kwai Summary Attention V2 Technical Report"
+},
+"2610.28569": {
+"company": "快手",
+"short": "ECHO",
+"depth": "brief",
+"title": "ECHO：ECHO: Efficient Cascade with Homogeneous Operators for Distillation-Guided 100K-Sequence Modeling"
+},
+"2611.02981": {
+"company": "快手",
+"short": "UAGR",
+"depth": "brief",
+"title": "UAGR：Utility-Aware Generative Recommendation: Utility-Enriched Semantic Codes and Utility-Guided Decoding"
+},
+"2508.14646": {
+"company": "快手",
+"short": "OneLoc",
+"depth": "deep",
+"title": "OneLoc：OneLoc: Geo-Aware Generative Recommender Systems for Local Life Service"
+},
+"2509.03236": {
+"company": "快手",
+"short": "OneSearch",
+"depth": "deep",
+"title": "OneSearch：OneSearch: A Preliminary Exploration of the Unified End-to-End Generative Framework for E-commerce Search"
+},
+"2606.26859": {
+"company": "快手",
+"short": "AgentX",
+"depth": "deep",
+"title": "AgentX：AgentX: Towards Agent-Driven Self-Iteration of Industrial Recommender Systems"
+},
+"2609.21550": {
+"company": "快手",
+"short": "OneBid",
+"depth": "deep",
+"title": "OneBid：OneBid: A Unified Auto-Bidding Foundation Model for Diverse oCPX Advertising Scenarios"
+},
+"2412.17018": {
+"company": "快手",
+"short": "GAS",
+"depth": "brief",
+"title": "GAS：GAS: Generative Auto-bidding with Post-training Search"
+},
+"2504.14587": {
+"company": "快手",
+"short": "GAVE",
+"depth": "brief",
+"title": "GAVE：Generative Auto-Bidding with Value-Guided Explorations"
+},
+"2506.06913": {
+"company": "快手",
+"short": "OneSug",
+"depth": "brief",
+"title": "OneSug：OneSug: The Unified End-to-End Generative Framework for E-commerce Query Suggestion"
+},
+"2603.05134": {
+"company": "快手",
+"short": "LBM",
+"depth": "brief",
+"title": "LBM：LBM: Hierarchical Large Auto-Bidding Model via Reasoning and Acting"
+},
+"2607.29241": {
+"company": "快手",
+"short": "RecHarness",
+"depth": "brief",
+"title": "RecHarness：RecHarness: A Bandit-Routed Agentic Harness for Self-Evolving Recommender Systems"
+},
+"2608.03150": {
+"company": "快手",
+"short": "UniGD",
+"depth": "brief",
+"title": "UniGD：UniGD: A Unified Generative-Discriminative Framework for Industrial Retrieval"
+},
+"2608.04625": {
+"company": "快手",
+"short": "A/B Agent",
+"depth": "brief",
+"title": "A/B Agent：A/B Agent: A Self-Evolving Agent for Strategy Iteration in Industrial A/B Testing"
+},
+"2608.24034": {
+"company": "快手",
+"short": "TAGR",
+"depth": "brief",
+"title": "TAGR：TAGR: Temporally Adaptive Generative Recommendation for Industrial Live-Streaming Advertising"
+},
+"2609.26375": {
+"company": "快手",
+"short": "KwaiMind",
+"depth": "brief",
+"title": "KwaiMind：KwaiMind Technical Report"
+},
+"2610.25748": {
+"company": "快手",
+"short": "MAPS",
+"depth": "brief",
+"title": "MAPS：MAPS: A Multi-Agent Personalized Script-Driven Video Advertising System Enhanced by Reinforcement Learning"
+},
+"2610.39244": {
+"company": "快手",
+"short": "CASH",
+"depth": "brief",
+"title": "CASH：CASH: A Capability-Aware Subsidy Harness for Advertiser Subsidy Allocation"
+},
+"2611.01977": {
+"company": "快手",
+"short": "EvoRec",
+"depth": "brief",
+"title": "EvoRec：EvoRec: A Unified Self-Evolving Agentic Recommender with Dynamic Reflection Trees"
+},
+"2503.02453": {
+"company": "百度",
+"short": "COBRA",
+"depth": "deep",
+"title": "COBRA：Sparse Meets Dense: Unified Generative Recommendations with Cascaded Sparse-Dense Representations"
+},
+"2506.17188": {
+"company": "百度",
+"short": "AI Search Paradigm",
+"depth": "deep",
+"title": "AI Search Paradigm：Towards AI Search Paradigm"
+},
+"2602.01865": {
+"company": "百度",
+"short": "GRAB",
+"depth": "deep",
+"title": "GRAB：GRAB: An LLM-Inspired Sequence-First Click-Through Rate Prediction Modeling Paradigm"
+},
+"2602.11780": {
+"company": "百度",
+"short": "RELATE",
+"depth": "brief",
+"title": "RELATE：RELATE: A Reinforcement Learning-Enhanced LLM Framework for Advertising Text Generation"
+},
+"2606.15911": {
+"company": "百度",
+"short": "Interactor",
+"depth": "brief",
+"title": "Interactor：Interactor: Agentic RL oriented Iterative Creation for Ad Description Generation in Sponsored Search"
+},
+"2608.29652": {
+"company": "百度",
+"short": "ICEGR",
+"depth": "brief",
+"title": "ICEGR：ICEGR: An Intent-Coherent End-to-End Generative Retrieval Framework for E-commerce Search"
+},
+"2609.23718": {
+"company": "百度",
+"short": "UNIQUE",
+"depth": "brief",
+"title": "UNIQUE：UNIQUE: A Unified Retrieval and Ranking System for Large-Scale Feed Recommendation"
+},
+"2609.23677": {
+"company": "百度",
+"short": "MuSeR",
+"depth": "brief",
+"title": "MuSeR：MuSeR: Scalable Long-sequence Recommendation with Multi-interest Modeling"
+},
+"2505.17549": {
+"company": "美团",
+"short": "EGA-V2",
+"depth": "deep",
+"title": "EGA-V2：EGA-V2: An End-to-end Generative Framework for Industrial Advertising"
+},
+"2505.18654": {
+"company": "美团",
+"short": "MTGR",
+"depth": "deep",
+"title": "MTGR：MTGR: Industrial-Scale Generative Recommendation Framework in Meituan"
+},
+"2510.15286": {
+"company": "美团",
+"short": "MTmixAtt",
+"depth": "deep",
+"title": "MTmixAtt：MTmixAtt: Integrating Mixture-of-Experts with Multi-Mix Attention for Large-Scale Recommendation"
+},
+"2506.05685": {
+"company": "美团",
+"short": "NGA",
+"depth": "brief",
+"title": "NGA：NGA: Non-autoregressive Generative Auction with Global Externalities for Advertising Systems"
+},
+"2508.02002": {
+"company": "美团",
+"short": "GRAD",
+"depth": "brief",
+"title": "GRAD：Generative Large-Scale Pre-trained Models for Automated Ad Bidding Optimization"
+},
+"2510.11056": {
+"company": "美团",
+"short": "CRSD",
+"depth": "brief",
+"title": "CRSD：From Reasoning LLMs to BERT: A Two-Stage Distillation Framework for Search Relevance"
+},
+"2607.12277": {
+"company": "美团",
+"short": "NONTP",
+"depth": "brief",
+"title": "NONTP：Not Only NTP: Extending Training Signal Coverage for Generative Recommendation"
+},
+"2608.30685": {
+"company": "美团",
+"short": "ATLAS",
+"depth": "brief",
+"title": "ATLAS：ATLAS: Dual-Horizon Diagnostic Evaluation for Tool-Use Agents in Meituan Xiaotuan"
+},
+"2609.03290": {
+"company": "美团",
+"short": "UniCon",
+"depth": "brief",
+"title": "UniCon：UniCon: A Unified Context-Centric Modeling Paradigm for CTR Prediction"
+},
+"2609.20630": {
+"company": "美团",
+"short": "UniPolicy",
+"depth": "brief",
+"title": "UniPolicy：UniPolicy: Unified Objective-Specific Policies for Generative Search Advertising"
+},
+"2310.04400": {
+"company": "腾讯",
+"short": "Multi-Embedding",
+"depth": "deep",
+"title": "Multi-Embedding：On the Embedding Collapse when Scaling up Recommendation Models"
+},
+"2508.14948": {
+"company": "腾讯",
+"short": "LFM4Ads",
+"depth": "deep",
+"title": "LFM4Ads：Large Foundation Model for Ads Recommendation"
+},
+"2511.10138": {
+"company": "腾讯",
+"short": "GPR",
+"depth": "deep",
+"title": "GPR：GPR: Towards a Generative Pre-trained One-Model Paradigm for Large-Scale Advertising Recommendation"
+},
+"2609.00986": {
+"company": "腾讯",
+"short": "TGR",
+"depth": "deep",
+"title": "TGR：TGR: Advancing Industrial Recommendation from Generative-Paradigm Ranking toward Unified Generation and Reasoning"
+},
+"2611.00530": {
+"company": "腾讯",
+"short": "WeSearch",
+"depth": "deep",
+"title": "WeSearch：WeSearch: A Unified Model-Centric Retrieval Framework for WeChat Search"
+},
+"2312.16868": {
+"company": "腾讯",
+"short": "PMORS",
+"depth": "brief",
+"title": "PMORS：Pareto-based Multi-Objective Recommender System with Forgetting Curve"
+},
+"2403.00793": {
+"company": "腾讯",
+"short": "坍缩与纠缠",
+"depth": "brief",
+"title": "坍缩与纠缠：Ads Recommendation in a Collapsed and Entangled World"
+},
+"2411.13789": {
+"company": "腾讯",
+"short": "LEADRE",
+"depth": "brief",
+"title": "LEADRE：LEADRE: Multi-Faceted Knowledge Enhanced LLM Empowered Display Advertisement Recommender System"
+},
+"2510.21714": {
+"company": "腾讯",
+"short": "广告长序列实践",
+"depth": "brief",
+"title": "广告长序列实践：Practice on Long Behavior Sequence Modeling in Tencent Advertising"
+},
+"2602.14257": {
+"company": "腾讯",
+"short": "AD-Bench",
+"depth": "brief",
+"title": "AD-Bench：AD-Bench: A Real-World, Trajectory-Aware Advertising Analytics Benchmark for LLM Agents"
+},
+"2607.26893": {
+"company": "腾讯",
+"short": "DASH",
+"depth": "brief",
+"title": "DASH：Beyond Action Imitation: Learning a Decision-Aware User Simulator for Online Advertising"
+},
+"2607.28070": {
+"company": "腾讯",
+"short": "CCFormer",
+"depth": "brief",
+"title": "CCFormer：CCFormer: Efficient Cross-Field Interaction and Hierarchical Sequence Compression for Industrial Recommendation at Tencent"
+},
+"2608.11241": {
+"company": "腾讯",
+"short": "RecSys Factory",
+"depth": "brief",
+"title": "RecSys Factory：RecSys Factory: Bounding LLM Agent Autonomy to Decision Points in the Industrial Recommender Lifecycle"
+},
+"2608.24053": {
+"company": "腾讯",
+"short": "WeMM-Embedding",
+"depth": "brief",
+"title": "WeMM-Embedding：WeMM-Embedding: WeChat Multi-Modal Embedding Technical Report"
+},
+"2609.31045": {
+"company": "腾讯",
+"short": "KuaFu",
+"depth": "brief",
+"title": "KuaFu：KuaFu: Compressing Long User Behavior into Understanding at Billion Scale"
+},
+"2610.16979": {
+"company": "腾讯",
+"short": "WeGR",
+"depth": "brief",
+"title": "WeGR：WeGR: Towards Unified Generative Retrieval via Behavior-aware Tokenization and Preference Alignment"
+},
+"2610.16927": {
+"company": "腾讯",
+"short": "WeFair",
+"depth": "brief",
+"title": "WeFair：WeFair: Fidelity-Aware Alignment from Human Feedback for Personalized Query Rewriting in Short-Video Search"
+},
+"2608.27005": {
+"company": "腾讯",
+"short": "MaskRec",
+"depth": "disputed",
+"title": "MaskRec：Topology-Masked Unified Backbone for Joint Feature Interaction and Multi-Domain Sequence Modeling"
+},
+"2503.21098": {
+"company": "蚂蚁",
+"short": "生成式召回去幻觉",
+"depth": "deep",
+"title": "生成式召回去幻觉：Alleviating LLM-based Generative Retrieval Hallucination in Alipay Search"
+},
+"2403.19347": {
+"company": "蚂蚁",
+"short": "BAHE",
+"depth": "brief",
+"title": "BAHE：Breaking the Length Barrier: LLM-Enhanced CTR Prediction in Long Textual User Behaviors"
+},
+"2608.23392": {
+"company": "蚂蚁",
+"short": "致密律",
+"depth": "brief",
+"title": "致密律：Towards a Densing Law for User Representation Learning at Billion-Scale Capacity"
+},
+"2502.08309": {
+"company": "阿里巴巴",
+"short": "LUM",
+"depth": "deep",
+"title": "LUM：Unlocking Scaling Law in Industrial Recommendation Systems with a Three-step Paradigm based Large User Model"
+},
+"2507.22879": {
+"company": "阿里巴巴",
+"short": "RecGPT",
+"depth": "deep",
+"title": "RecGPT：RecGPT Technical Report"
+},
+"2511.18793": {
+"company": "阿里巴巴",
+"short": "NEZHA",
+"depth": "deep",
+"title": "NEZHA：NEZHA: A Zero-sacrifice and Hyperspeed Decoding Architecture for Generative Recommendations"
+},
+"2607.15591": {
+"company": "阿里巴巴",
+"short": "RecGPT-V3",
+"depth": "deep",
+"title": "RecGPT-V3：RecGPT-V3 Technical Report"
+},
+"2502.03041": {
+"company": "阿里巴巴",
+"short": "URM",
+"depth": "brief",
+"title": "URM：Large Language Model as Universal Retriever in Industrial-Scale Recommender System"
+},
+"2508.11977": {
+"company": "阿里巴巴",
+"short": "TBGRecall",
+"depth": "brief",
+"title": "TBGRecall：TBGRecall: A Generative Retrieval Model for E-commerce Recommendation Scenarios"
+},
+"2509.20904": {
+"company": "阿里巴巴",
+"short": "FORGE",
+"depth": "brief",
+"title": "FORGE：FORGE: Forming Semantic Identifiers for Generative Retrieval in Industrial Datasets"
+},
+"2512.14503": {
+"company": "阿里巴巴",
+"short": "RecGPT-V2",
+"depth": "brief",
+"title": "RecGPT-V2：RecGPT-V2 Technical Report"
+},
+"2512.21257": {
+"company": "阿里巴巴",
+"short": "ReaSeq",
+"depth": "brief",
+"title": "ReaSeq：ReaSeq: Unleashing World Knowledge via Reasoning for Sequential Modeling"
+},
+"2602.10411": {
+"company": "阿里巴巴",
+"short": "GeoGR",
+"depth": "brief",
+"title": "GeoGR：GeoGR: Enabling Spatio-Temporal Aware Industrial-scale Generative POI Recommendations"
+},
+"2607.05242": {
+"company": "阿里巴巴",
+"short": "CanniUplift",
+"depth": "brief",
+"title": "CanniUplift：CanniUplift: A Holistic Framework for Mitigating Seller and Incentive Cannibalization in E-commerce Uplift Modeling"
+},
+"2607.26073": {
+"company": "阿里巴巴",
+"short": "Gwhere",
+"depth": "brief",
+"title": "Gwhere：Guess Where You Go: Generative Next Point-of-Interest Recommendation in Amap"
+},
+"2607.29213": {
+"company": "阿里巴巴",
+"short": "GALA",
+"depth": "brief",
+"title": "GALA：GALA: Generative Aligned Learning for Adaptive Multimodal Representation in the Taobao Shangou Recommender System"
+},
+"2608.25528": {
+"company": "阿里巴巴",
+"short": "TransRetrieval",
+"depth": "brief",
+"title": "TransRetrieval：TransRetrieval: Scaling Up Transformer-Based Retrieval for Industrial Recommendation"
+},
+"2609.21346": {
+"company": "阿里巴巴",
+"short": "IntBMoE",
+"depth": "brief",
+"title": "IntBMoE：IntBMoE: Integrating Block-Level Conditioning into Expert Composition for Full-Participation Mixture-of-Experts"
+},
+"2610.16132": {
+"company": "阿里巴巴",
+"short": "UniSGR-V2",
+"depth": "brief",
+"title": "UniSGR-V2：UniSGR-V2: Stepwise Target-Side Feature Anticipation and Crossing for Generative Recommendation"
+},
+"2610.27898": {
+"company": "阿里巴巴",
+"short": "SPAR",
+"depth": "brief",
+"title": "SPAR：SPAR: Stepwise Personalized Autoregressive Recommendation with Prefix-Balanced Semantic IDs"
+},
+"2610.39426": {
+"company": "阿里巴巴",
+"short": "UGR",
+"depth": "brief",
+"title": "UGR：UGR: Unified Generative Ranking for Heterogeneous E-commerce Recommendation"
+},
+"2611.03272": {
+"company": "阿里巴巴",
+"short": "HERO",
+"depth": "brief",
+"title": "HERO：Diverse-Teacher On-Policy Distillation for Generative Recommendation"
+},
+"2311.03758": {
+"company": "阿里巴巴",
+"short": "BEQUE",
+"depth": "deep",
+"title": "BEQUE：Large Language Model based Long-tail Query Rewriting in Taobao Search"
+},
+"2405.16141": {
+"company": "阿里巴巴",
+"short": "AIGB",
+"depth": "deep",
+"title": "AIGB：AIGB: Generative Auto-bidding via Conditional Diffusion Modeling"
+},
+"2508.12365": {
+"company": "阿里巴巴",
+"short": "TaoSR1",
+"depth": "deep",
+"title": "TaoSR1：TaoSR1: The Thinking Model for E-commerce Relevance Search"
+},
+"2512.10551": {
+"company": "阿里巴巴",
+"short": "LLM-Auction",
+"depth": "deep",
+"title": "LLM-Auction：LLM-Auction: Generative Auction towards LLM-Native Advertising"
+},
+"2610.36958": {
+"company": "阿里巴巴",
+"short": "PailitaoMMSearch 2.0",
+"depth": "deep",
+"title": "PailitaoMMSearch 2.0：PailitaoMMSearch2.0 Technical Report: Scaling Generative Retrieval to Unified End-to-End Multimodal Search"
+},
+"2412.11544": {
+"company": "阿里巴巴",
+"short": "CGA",
+"depth": "brief",
+"title": "CGA：Contextual Generative Auction with Permutation-level Externalities for Online Advertising"
+},
+"2501.14316": {
+"company": "阿里巴巴",
+"short": "T-Stars-Poster",
+"depth": "brief",
+"title": "T-Stars-Poster：T-Stars-Poster: A Framework for Product-Centric Advertising Image Design"
+},
+"2508.12628": {
+"company": "阿里巴巴",
+"short": "Creative4U",
+"depth": "brief",
+"title": "Creative4U：Creative4U: MLLMs-based Advertising Creative Image Selector with Comparative Reasoning"
+},
+"2509.15927": {
+"company": "阿里巴巴",
+"short": "AIGB-Pearl",
+"depth": "brief",
+"title": "AIGB-Pearl：Enhancing Generative Auto-bidding with Offline Reward Evaluation and Policy Search"
+},
+"2510.08048": {
+"company": "阿里巴巴",
+"short": "TaoSR-AGRL",
+"depth": "brief",
+"title": "TaoSR-AGRL：TaoSR-AGRL: Adaptive Guided Reinforcement Learning Framework for E-commerce Search Relevance"
+},
+"2512.03025": {
+"company": "阿里巴巴",
+"short": "LORE",
+"depth": "brief",
+"title": "LORE：LORE: A Large Generative Model for Search Relevance"
+},
+"2601.05513": {
+"company": "阿里巴巴",
+"short": "LEAPS",
+"depth": "brief",
+"title": "LEAPS：LEAPS: An LLM-Empowered Adaptive Plugin in Taobao AI Search"
+},
+"2601.10148": {
+"company": "阿里巴巴",
+"short": "DecisionLLM",
+"depth": "brief",
+"title": "DecisionLLM：DecisionLLM: Large Language Models for Long Sequence Decision Exploration"
+},
+"2607.11392": {
+"company": "阿里巴巴",
+"short": "CRID",
+"depth": "brief",
+"title": "CRID：Beyond Semantic IDs: Encoding Business-Value Ranking into Document Identifiers for Generative Retrieval"
+},
+"2607.11326": {
+"company": "阿里巴巴",
+"short": "Prompt Generation",
+"depth": "brief",
+"title": "Prompt Generation：Prompt Generation Technical Report"
+},
+"2607.17499": {
+"company": "阿里巴巴",
+"short": "Pailitao-MMSearch",
+"depth": "brief",
+"title": "Pailitao-MMSearch：Pailitao-MMSearch: Building Native E-Commerce Multimodal Search Foundation"
+},
+"2607.18796": {
+"company": "阿里巴巴",
+"short": "TSGR",
+"depth": "brief",
+"title": "TSGR：TSGR: Taobao Search Generative Retrieval"
+},
+"2607.24232": {
+"company": "阿里巴巴",
+"short": "SAGE",
+"depth": "brief",
+"title": "SAGE：Strategy-Aware Parameter-Efficient Adaptation for LLM-based Auto-Bidding"
+},
+"2607.25233": {
+"company": "阿里巴巴",
+"short": "SWAG-Bid",
+"depth": "brief",
+"title": "SWAG-Bid：Beyond Single-Episode Optimization: Sliding-Window Aware Generative Auto-Bidding for Long-Term Advertising Effectiveness"
+},
+"2609.04961": {
+"company": "阿里巴巴",
+"short": "SAM-D2Q",
+"depth": "brief",
+"title": "SAM-D2Q：SAM-D2Q: Aligning Multimodal Doc2Query with Search Demand and Conversion for E-commerce"
+},
+"2609.14493": {
+"company": "阿里巴巴",
+"short": "VARG",
+"depth": "brief",
+"title": "VARG：VARG: Value-Aware and Ranking-Aligned Generative Retrieval for Dynamic E-commerce Search"
+},
+"2610.26105": {
+"company": "阿里巴巴",
+"short": "SID 拓扑保持",
+"depth": "brief",
+"title": "SID 拓扑保持：Don't Rewrite the SID Map: Topology Preservation for Generative Retrieval in Dynamic E-Commerce Search"
+},
+"2610.34764": {
+"company": "阿里巴巴",
+"short": "SLIDE",
+"depth": "brief",
+"title": "SLIDE：SLIDE: Search-to-List Item Distillation for Single-Rollout Generative Retrieval"
+},
+"2608.09408": {
+"company": "阿里巴巴",
+"short": "DREAM",
+"depth": "deep",
+"title": "DREAM：DREAM Technical Report"
+},
+"2608.09440": {
+"company": "阿里巴巴",
+"short": "MetaStrategy",
+"depth": "deep",
+"title": "MetaStrategy：MetaStrategy: Generative Ranking with Executable LLM Strategies"
+},
+"2608.27287": {
+"company": "阿里巴巴",
+"short": "Astar",
+"depth": "deep",
+"title": "Astar：Astar: Learning to Propose Evolution Directions for Self-Evolving Industrial AI Systems"
+},
+"2601.18225": {
+"company": "阿里巴巴",
+"short": "ShopSimulator",
+"depth": "brief",
+"title": "ShopSimulator：ShopSimulator: Evaluating and Exploring RL-Driven LLM Agent for Shopping Assistants"
+},
+"2608.15763": {
+"company": "阿里巴巴",
+"short": "HAT（淘宝直播数字人）",
+"depth": "brief",
+"title": "HAT（淘宝直播数字人）：Training Agents to Evolve with Their Harness: TaoLive Digital Avatar Agent Technical Report"
+},
+"2608.18637": {
+"company": "阿里巴巴",
+"short": "PILOT",
+"depth": "brief",
+"title": "PILOT：PILOT Technical Report"
+},
+"2610.39884": {
+"company": "阿里巴巴",
+"short": "KARMA",
+"depth": "brief",
+"title": "KARMA：KARMA: Training-Free Knowledge-Atomic Harness Evolution for Industrial Advertising Agents"
+},
+"2611.03008": {
+"company": "阿里巴巴",
+"short": "E-GenRM",
+"depth": "brief",
+"title": "E-GenRM：E-GenRM: Generative Reward Modeling for Open-Ended E-Commerce Shopping Agents"
+},
+"2609.28589": {
+"company": "字节跳动",
+"short": "OneTrans-V2",
+"depth": "deep",
+"title": "OneTrans-V2"
+}
+}

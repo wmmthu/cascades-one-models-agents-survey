@@ -1,0 +1,10 @@
+build.log
+*.blg
+*.aux
+*.bbl
+*.log
+*.out
+*.synctex.gz
+.aris/
+__pycache__/
+*.pyc

@@ -1,0 +1,51 @@
+\section{Introduction}
+\label{sec:intro}
+
+Search, advertising and recommendation (``search/ads/rec'' below) decide what billions of people see and fund most of the consumer internet. For a decade the industrial recipe changed slowly: a multi-stage cascade of retrieval, pre-ranking, ranking and re-ranking, built from embedding-heavy deep learning recommendation models (DLRMs), one model per stage, objective and surface. Between November 2023 and November 2026 that recipe changed faster than at any time since deep learning entered the field. Meta reported that a sequential transducer trained on user actions follows a power law in compute, and that a 1.5-trillion-parameter version lifted online metrics by 12.4\%~\cite{ax2402_17152}. Within eighteen months Kuaishou reported a single generative model serving part of its main feed at 10.6\% of the cascade's operating cost~\cite{ax2506_13695}, Tencent reported replacing the whole cascade of its WeChat Channels ads with one generative model~\cite{ax2511_10138}, and Google's AI Mode passed one billion monthly users~\cite{google_io2026}. By 2026 LLM agents were creating campaigns for advertisers, answering shoppers, and proposing and testing changes to the recommender itself.
+
+Academic surveys have tracked parts of this shift. Generative recommendation has been surveyed from the angles of data, model and task~\cite{ax2510_27157}, tokenization, architecture and optimization~\cite{li2025tridecoupled}, semantic-ID pipelines~\cite{hu2026modularsid}, industrial systems~\cite{liang2025grindustrial}, and model, framework and application~\cite{zhao2025grsurvey}. LLM-enhanced recommendation~\cite{ax2412_13432}, foundation-model recommenders~\cite{ax2504_16420,ax2402_11143}, generative search and recommendation~\cite{ax2404_16924}, agentic recommender systems~\cite{ax2607_04433,ax2503_05659,ax2502_10050,xu2026agenticworkflow}, agentic commerce~\cite{zhang2026agenticcommerce}, auto-bidding~\cite{ax2408_07685} and AI search~\cite{li2025aisearch,ax2308_07107} each have their own reviews. Industrial practice has been reviewed too: by application scenario for 2020--2024, without the LLM era~\cite{ax2509_06002}; before 2025~\cite{ax2406_06475}; and, for search, recommendation and advertising together, as two decades of deep learning-to-rank organized by cascade stage~\cite{gu2026dltr}. Two preprints posted in October 2026 each review one slice of the period and examine its evidence: reasoning in industrial recommenders~\cite{han2026reasoning} and LLM agents that modify a recommender~\cite{yang2026selfevolving}.
+
+Three gaps remain, and they define this survey.
+
+\paragraph{The LLM-era shift is reviewed one domain at a time.} In industry search, ads and recommendation share infrastructure, models and often teams. Meta's ads foundation model GEM, Kuaishou's OneRec family, Baidu's generative ad retrieval and Alibaba's search relevance models are parts of one technical movement, and generative methods often arrived in ads (bidding, auctions, creatives) before feeds. One recent overview does span all three: Gu et al.\ review deep learning-to-rank in industrial search, recommendation and advertising stage by stage from 2000 on and treat LLM-era systems as an emerging category~\cite{gu2026dltr}; it tabulates no online results and has no section on bidding, auctions or agents. The closest surveys of the generative shift do touch search and advertising: both discuss OneSearch, and they cover query suggestion, generative auctions or auto-bidding~\cite{liang2025grindustrial,li2025tridecoupled}. But they treat them as application scenarios of generative recommendation, not as lines of work with their own models, mechanisms and tools, and auction theory is reviewed separately~\cite{ax2408_07685}.
+
+\paragraph{Industrial claims are mostly repeated without grading.} Almost every online number in this literature is self-reported, measured on undisclosed traffic, for undisclosed durations, against baselines that are hard to identify. Surveys usually copy the headline. The most detailed industrial survey tabulates online A/B gains and the traffic share of each experiment for about 25 systems~\cite{liang2025grindustrial}, but it neither grades the sources nor checks the figures against each other. That field-test papers often omit the details of their A/B tests was observed before the LLM era~\cite{ax1908_08328}. Two concurrent preprints do examine evidence, each within one topic: one separates public-benchmark, proprietary-offline and randomized-online evidence for 25 reports on reasoning~\cite{han2026reasoning}, and the other audits how 27 agent-driven optimization loops are evaluated~\cite{yang2026selfevolving}. We found no review that does this for the deployed ranking, retrieval and advertising systems on which the field's main claims rest. Yet these numbers are where the field's argument lives: whether end-to-end generation beats a tuned cascade is an empirical claim about deployed systems, and nobody outside the company can rerun it. A survey can at least record how strong each piece of evidence is.
+
+\paragraph{Agents are discussed mostly as academic recommenders.} Agent surveys focus on agents that recommend, converse or simulate users~\cite{ax2607_04433,ax2502_10050}, and the generative-recommendation surveys discuss interactive agents at most as an outlook~\cite{li2025tridecoupled}. Two reviews each cover one further role: a survey of agentic commerce includes merchant-side agents~\cite{zhang2026agenticcommerce}, and a concurrent survey covers agents that modify the recommender itself~\cite{yang2026selfevolving}. None places these roles on one map of the stack. In production, the agents with the clearest business footprint do other jobs: they plan campaigns for advertisers, turn ad units into conversations, call search as a tool, and run experiments on the ranking stack.
+
+\begin{table}[t]
+\caption{How this survey differs from the closest reviews. \checkmark{} = central topic; $\circ$ = partial (a section, recurring examples or an outlook); blank = absent or a passing mention. ``Grading'' means grading sources by evidence strength, checking reported figures for consistency, or auditing how results are reported; the two reviews of October 2026 do this within one topic each.}
+\label{tab:related}
+\footnotesize
+\begin{tabular}{@{}L{4.6cm}ccccccc@{}}
+\toprule
+Review & Period & Rec & Search & Ads & Agents & Lineages & Grading \\
+\midrule
+Liang \& Zhang, industrial GR~\cite{liang2025grindustrial} & to 2025-11 & \checkmark & $\circ$ & $\circ$ & & $\circ$ & \\
+Tri-Decoupled GR~\cite{li2025tridecoupled} & to 2025-11 & \checkmark & $\circ$ & $\circ$ & $\circ$ & $\circ$ & \\
+Data, model, task GR~\cite{ax2510_27157} & to 2026-05 & \checkmark & $\circ$ & & $\circ$ & & \\
+Modular SID survey~\cite{hu2026modularsid} & to 2026-05 & \checkmark & & & & & \\
+Foundation-model RS~\cite{ax2504_16420} & to 2025-04 & \checkmark & & & \checkmark & & \\
+Agentic RS roadmap~\cite{ax2607_04433} & to 2026-03 & \checkmark & & & \checkmark & & \\
+Real-world RS~\cite{ax2509_06002} & 2020--2024 & \checkmark & & & & & \\
+Auto-bidding and auctions~\cite{ax2408_07685} & to 2024-08 & & & \checkmark & & & \\
+Industrial deep learning-to-rank~\cite{gu2026dltr} & 2000--2026 & \checkmark & \checkmark & \checkmark & & & \\
+Model and framework GR~\cite{zhao2025grsurvey} & to 2025 & \checkmark & & & & $\circ$ & \\
+Reasoning in industrial RS~\cite{han2026reasoning} & to 2026-10 & \checkmark & $\circ$ & & & $\circ$ & \checkmark \\
+Self-evolving RS, with audit~\cite{yang2026selfevolving} & to 2026-10 & \checkmark & $\circ$ & $\circ$ & \checkmark & & \checkmark \\
+\midrule
+This survey & 2023-11 to 2026-11 & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Contributions.} Table~\ref{tab:related} positions the survey. It makes five contributions.
+\begin{enumerate}
+\item \textbf{An evidence-graded corpus} (Section~\ref{sec:method}). We collected 515 unique sources over two research rounds, read 253 company papers from arXiv, and gave 78 systems a full deep reading (problem, task, method, formulas, architecture, results). Each source carries an evidence grade, and attribution to a company was checked against author lists. Table~\ref{tab:abbrev} defines the abbreviations used throughout.
+\item \textbf{A short taxonomy aligned with existing surveys} (Sections~\ref{sec:paradigms}--\ref{sec:lineages}). We describe the period as three overlapping steps and seven paradigms that span search, ads and recommendation, and trace the lineage of 20 company groups.
+\item \textbf{A deployment ledger and claims audit} (Section~\ref{sec:ledger}, Appendix~\ref{app:audit}). Extending the online-result tables of earlier surveys, we tabulate reported online gains, model FLOPs utilization (MFU), operating cost and traffic share for the systems that define the period, code the disclosure of online experiments in all 78 deep-read systems, and document 20 reporting issues, each traced to its source (inconsistencies, broad framings and withdrawals; two are weak and one rests on a second-hand summary), plus three open questions for the authors.
+\item \textbf{A six-layer map of where agents attach} (Section~\ref{sec:agents}): user-entry search and shopping agents, advertiser agents that advise or operate campaigns (alongside ad models re-built as generative models), ad units that become agents, R\&D and meta-controller agents, and agents acting as the recommender.
+\item \textbf{A US--China ecosystem analysis} (Section~\ref{sec:ecosystem}) combining venue bibliometrics over 11{,}154 records from six conferences, award outcomes, disclosure styles, base-model choices and the organization of agent entry points.
+\end{enumerate}
+
+Section~\ref{sec:open} lists open problems, and Section~\ref{sec:conclusion} concludes. The evidence cutoff is 3 November 2026; the venue records of Section~\ref{sec:ecosystem} are a separate snapshot taken on 23 November 2026. Chinese third-quarter 2026 results and the 2026 Singles' Day figures were not yet public at that date.

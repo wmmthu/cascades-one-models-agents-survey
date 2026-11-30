@@ -1,0 +1,79 @@
+idx,region,company,system,arxiv,online_result,traffic_share,duration,note
+1,US,Amazon,COSMO,,Y,Y,Y,online numbers second-hand (blog/press)
+2,US,Amazon,Rufus,,N,N,N,usage statistics only; 7-day downstream attribution
+3,US,Google,TIGER,2305.05065,N,N,N,offline only
+4,US,Google,SPM-SID,2306.08121,N,N,N,online numbers not disclosed
+5,US,Google,Token Auction,2310.10826,N,N,N,theory
+6,US,Google,LLM interest exploration,2405.16363,Y,N,N,daily relative curves only
+7,US,Google,PLUM,2510.07784,Y,N,N,
+8,US,Microsoft,InteRecAgent,2308.16505,N,N,N,offline only
+9,US,LinkedIn,LiRank,2402.06859,Y,N,N,
+10,US,LinkedIn,LiNR,2407.13218,Y,N,N,
+11,US,LinkedIn,360Brew,2501.16450,N,N,N,withdrawn from arXiv
+12,US,LinkedIn,Feed SR,2602.12354,Y,N,N,
+13,US,Meta,HSTU,2402.17152,Y,N,N,baseline not specified
+14,US,Meta,Wukong,2403.02545,N,N,N,
+15,US,Meta,ExFM,2502.17494,N,N,N,
+16,US,Meta,Lattice,2512.09200,Y,N,N,
+17,US,Meta,LLaTTE,2601.20083,Y,N,N,
+18,US,Meta,Kunlun,2602.10016,Y,N,N,topline only
+19,US,Netflix,UniCoRn,2408.10394,N,N,N,two-page talk abstract
+20,US,Netflix,Scaling generative recommenders,2605.23312,N,N,N,A/B claimed without numbers
+21,US,Netflix,GenRec,2608.10257,Y,Y,Y,10% traffic; 4 weeks
+22,US,Pinterest,PinRec,2504.10507,Y,N,N,
+23,US,Pinterest,PinFM,2507.12704,Y,N,N,headline +20% is offline
+24,US,Snap,GRID,2507.22224,N,N,N,public benchmarks
+25,US,Snap,SID scaling study,2509.25522,N,N,N,public benchmarks
+26,US,Spotify,Joint SID,2508.10478,N,N,N,
+27,US,Spotify,NEO,2603.17533,N,N,N,offline vs production only
+28,US,Walmart,XEv2,2505.07105,Y,N,Y,long-tail traffic slice; two weeks
+29,US,Uber,Uber Eats multilingual retrieval,2603.06586,Y,N,N,online table labelled illustrative
+30,CN,Huawei,KAR,2306.10933,Y,Y,Y,10%; 7 days
+31,CN,Huawei,Scaling New Frontiers,2412.00714,N,N,N,analysis study
+32,CN,ByteDance,HLLM,2409.12740,Y,N,N,metric name not given
+33,CN,ByteDance,LONGER,2505.04421,Y,N,N,
+34,CN,ByteDance,RankMixer,2507.15551,Y,N,Y,about 8 months observation
+35,CN,ByteDance,OneTrans-V2,2609.28589,Y,Y,N,50/50 user-hash split
+36,CN,ByteDance,X-Rec,2609.29180,Y,N,N,
+37,CN,Xiaohongshu,NoteLLM,2403.01744,Y,N,Y,one week
+38,CN,Xiaohongshu,NoteLLM-2,2405.16789,Y,Y,Y,10%; one week
+39,CN,Xiaohongshu,GenRank,2505.04180,Y,N,Y,15-day mean
+40,CN,Xiaohongshu,OneModel,2608.18606,Y,N,N,feed numbers equal GenRank's after rounding
+41,CN,Kuaishou,TWIN V2,2407.16357,Y,N,N,
+42,CN,Kuaishou,OneRec technical report,2506.13695,Y,Y,Y,5%; one week
+43,CN,Kuaishou,OneRec-V2,2508.20900,Y,Y,Y,5%; one week
+44,CN,Kuaishou,OneRec-Think,2510.11639,Y,Y,Y,1.29%; one week
+45,CN,Kuaishou,OneLatent,2610.30675,Y,Y,Y,5%; 7 days
+46,CN,Kuaishou,OneLoc,2508.14646,Y,Y,Y,10%; one week
+47,CN,Kuaishou,OneSearch,2509.03236,Y,N,N,
+48,CN,Kuaishou,AgentX,2606.26859,Y,N,Y,three-week deployment window; length of individual A/B tests not stated
+49,CN,Kuaishou,OneBid,2609.21550,Y,N,N,
+50,CN,Baidu,COBRA,2503.02453,Y,Y,N,10% in Jan 2025
+51,CN,Baidu,Towards AI Search Paradigm,2506.17188,Y,Y,N,1% traffic
+52,CN,Baidu,GRAB,2602.01865,Y,Y,Y,10%; about one month
+53,CN,Meituan,EGA-V2,2505.17549,N,N,N,offline only
+54,CN,Meituan,MTGR,2505.18654,Y,Y,N,2% traffic
+55,CN,Meituan,MTmixAtt,2510.15286,Y,N,N,
+56,CN,Tencent,Multi-Embedding,2310.04400,Y,N,N,
+57,CN,Tencent,LFM4Ads,2508.14948,Y,Y,N,5% A/B for model-level retrieval; traffic of the 10+ launches not given
+58,CN,Tencent,GPR,2511.10138,Y,N,N,
+59,CN,Tencent,TGR,2609.00986,Y,Y,Y,5-6%; two weeks (components)
+60,CN,Tencent,WeSearch,2611.00530,Y,N,Y,one week
+61,CN,JD,LREF,2503.09223,Y,Y,Y,20%; at least 7 days
+62,CN,JD,GRAM,2504.01403,Y,Y,Y,5%; at least one week
+63,CN,JD,OxygenREC,2512.22386,Y,Y,N,10% per arm
+64,CN,JD,GenRec,2604.14878,Y,Y,Y,10%; one month
+65,CN,Ant,Alipay GR de-hallucination,2503.21098,Y,N,N,
+66,CN,Alibaba,LUM,2502.08309,Y,N,N,
+67,CN,Alibaba,RecGPT,2507.22879,Y,Y,Y,1%; stated one month vs table dates conflict
+68,CN,Alibaba,NEZHA,2511.18793,Y,Y,Y,10%; 7-day reversal
+69,CN,Alibaba,RecGPT-V3,2607.15591,Y,Y,N,1%
+70,CN,Alibaba,BEQUE,2311.03758,Y,N,Y,14 days
+71,CN,Alibaba,AIGB,2405.16141,Y,N,Y,2024-02-01 to 02-08
+72,CN,Alibaba,TaoSR1,2508.12365,Y,N,N,GMV -0.29%
+73,CN,Alibaba,LLM-Auction,2512.10551,N,N,N,
+74,CN,Alibaba,PailitaoMMSearch 2.0,2610.36958,Y,Y,Y,about 10%; about 14 days
+75,CN,Alibaba,DREAM,2608.09408,Y,N,N,
+76,CN,Alibaba,MetaStrategy,2608.09440,Y,Y,Y,1%; 7 days
+77,CN,Alibaba,Astar,2608.27287,Y,N,Y,5 days
+78,CN,NetEase,Melo,2607.23718,Y,Y,Y,equal split; 2026-04-02 to 05-10

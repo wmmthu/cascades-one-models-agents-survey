@@ -1,0 +1,39 @@
+\section{Claims audit ledger}
+\label{app:audit}
+
+The 20 reporting issues and three open questions behind Section~\ref{sec:ledger}, each checked against the primary paper in the arXiv version given in the last column (case 12 also against a second-hand summary); section, table and figure numbers follow each paper's own numbering. Classes: \textbf{I} internal inconsistency, where one source gives different values for the same quantity under the same conditions; \textbf{X} conflict between citable sources about the same quantity; \textbf{S} broad framing, where a source's own abstract or headline presents a figure with a broader scope or a different metric than its measurement supports; \textbf{W} withdrawn. Cases 6 and 11 are weak (in case 6 the rounder figure understates rather than inflates; in case 11 the dates may describe a reporting window), and case 12 rests on a second-hand summary whose original we could not verify. A withdrawal records a paper's status, not necessarily a numerical error: case 18 was withdrawn over a licence and case 20 for a compliance requirement. The three open questions at the end are not counted: each points to something only the authors can settle, not to a demonstrated discrepancy. Not counted: figures that circulate only in digests and reposts without a stable source, missing baselines or experiment details (Section~\ref{sec:ledger} codes these separately), and figures that the source itself labels as estimates.
+
+{\footnotesize
+\begin{longtable}{@{}rcL{2.3cm}L{7.6cm}L{1.6cm}@{}}
+\toprule
+\# & Class & System & What conflicts, and where & Source \\
+\midrule
+\endhead
+1 & I & RecGPT-V2 (Alibaba) & Item-scenario CTR/IPV/TV: abstract +2.98/+3.71/+2.19\%; Table~6 +3.01/+3.64/+2.11\%; \S5.1 IPV +3.26\%; conclusion +4.68/+3.40/+4.05\% & \cite{ax2512_14503} v1 \\
+2 & I & GPR (Tencent) & Increment of version 0.4 (+PTD): +0.58\% GMV in \S4.4, +0.71\% in Table~4 & \cite{ax2511_10138} v3 \\
+3 & I & LFM4Ads (Tencent) & AUC gain over dual-branch SUM: 0.005 in \S5.1.1, 0.0005 in Table~1 (0.8520 against 0.8525); corrected in v2 & \cite{ax2508_14948} v1 \\
+4 & I & LREF (JD) & Test set: 33{,}000 query--product pairs in \S3.1, 330{,}000 in Table~2 & \cite{ax2503_09223} v1 \\
+5 & I & OxygenREC (JD) & The same variant is 1.5B in Table~3 and 1.6B in Table~4; Table~9's ``Scenario 3'' repeats Table~8's Scenario 2 values (HR@1 20.75\%) & \cite{ax2512_22386} v2 \\
+6 & I & WhisperRec (Kuaishou) & Throughput over explicit chain of thought: ``approximately 10$\times$'' in the contributions, 17.49$\times$ in Table~6 (same 872-instance test) & \cite{ax2607_26621} v2 \\
+7 & I & DecisionLLM (Alibaba) & Margin over Decision Transformer on AuctionNet: 0.085 in the abstract and \S5, 0.058 in \S1; Table~2 gives 0.085 & \cite{ax2601_10148} v1 \\
+8 & I & RankMixer (ByteDance) & Online parameter growth over the 16M baseline: ``over 100$\times$'' in \S1; 70$\times$ in the contributions, \S4.6 and Table~6 & \cite{ax2507_15551} v3 \\
+9 & I & X-Rec (ByteDance) & Mean Recall@20 of default X-Rec: 10.65\% in \S4.2; 10.76\% in \S4.3--4.4 and in the mean of appendix Table~4 & \cite{ax2609_29180} v1 \\
+10 & I & RecGPT-V3 (Alibaba) & Token reduction of the same memory-compression step: 94.5\% in \S1 and Figure~3, 80\% in \S2 & \cite{ax2607_15591} v2 \\
+11 & I & RecGPT (Alibaba) & Duration of the online A/B test: ``one-month'' in \S4.1; the Table~8 caption dates it June 17--20, 2025 & \cite{ax2507_22879} v2 \\
+12 & X & MTGR (Meituan) & Inference cost of MTGR-large against the DLRM: $-$12\% in the paper (\S1, \S6.5); $-$44\% in a second-hand summary (September 2025) & \cite{ax2505_18654} v1, v4; \cite{datafun_mtgr} \\
+13 & S & GRAB (Baidu) & Abstract calls +3.05\% a revenue gain of ``full-scale online deployment''; \S5.4 reports +3.05\% CPM from a one-month A/B test on 10\% of traffic & \cite{ax2602_01865} v2 \\
+14 & S & PinFM (Pinterest) & Abstract's ``20\% increase in engagement with new items'' is an offline Save HIT@3 swing ($-$4.4\% to +17.7\%, Table~2); online fresh saves +5.70\% (Table~7) & \cite{ax2507_12704} v3 \\
+15 & S & MESH (Pinterest) & Abstract: fresh-item repins +5.5\%; \S3.3.1: fresh impressions +5.5\%, repins +4.9\%; the abstract's 55\% funnel gain is for fresh warm-start items only & \cite{ax2607_12392} v1 \\
+16 & S & RecGPT-V3 (Alibaba) & Abstract: ``output token cost'' down 200$\times$; Table~11: output 2{,}840 to 122 tokens (23$\times$), end-to-end 3.46$\times$ faster; 200:1 is the design ratio of traces to latent tokens & \cite{ax2607_15591} v2 \\
+17 & S & OxygenREC-v2 (JD) & Abstract's GMV +2.8--6.8\% ``over OxygenREC-v1'' comes from two channel feeds, neither significant (Table~6); other surfaces range from $-$2.3\% to +21.2\%; the baseline is the then-serving model & \cite{ax2607_24255} v1 \\
+18 & W & 360Brew (LinkedIn) & All versions (v1--v4) withdrawn: the submitter did not have the right to agree to the licence & \cite{ax2501_16450} \\
+19 & W & LiGR (LinkedIn) & v3 (February 2026) withdrawn by the authors, citing discrepancies in the paper's claims; v1--v2 remain listed & \cite{ax2502_03417} \\
+20 & W & SWAG-Bid (Alibaba) & v2 (October 2026) withdrawn for an internal compliance requirement; v3 (3 November 2026) restores the v1 text & \cite{ax2607_25233} \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Open questions for the authors (not counted)}} \\
+Q1 & -- & OneModel / GenRank (Xiaohongshu) & OneModel's four Explore Feed gains (+0.33/+0.63/+1.25/+0.15\%, Table~3) equal GenRank's (+0.3345/+0.6325/+1.2474/+0.1481\%, Table~2) after rounding; neither paper says whether the same experiment is reported twice & \cite{ax2608_18606,ax2505_04180} v2 \\
+Q2 & -- & OneRec (Kuaishou) & The abstract pairs ``25\% of total QPS'', reached after validation (\S4.5), with +0.54\%/+1.24\% stay time from a 5\% experimental group (Appendix~B); it is unclear whether the gains describe the rolled-out system, and they need reward-model selection (pure generation +0.01\%/+0.06\%, Table~12) & \cite{ax2506_13695} v4 \\
+Q3 & -- & NEZHA (Alibaba) & A ``billion-level'' revenue increase (abstract, \S1, \S5) for a +1.2\% gain in a 7-day test on 10\% of traffic; the revenue base and horizon are not given, and v1 used ``billion-level'' for the size of the business & \cite{ax2511_18793} v2 \\
+\bottomrule
+\end{longtable}
+}

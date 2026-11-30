@@ -1,0 +1,79 @@
+{
+ "pull_date_utc": "2026-11-23T17:21:27Z",
+ "built_utc": "2026-11-23T17:21:26Z",
+ "api": "https://api.openalex.org/works",
+ "years": "2024-2026",
+ "select": "id,doi,title,publication_year,publication_date,type,primary_location,authorships",
+ "user_agent": "venue-bibliometrics-client/1.0",
+ "api_key": null,
+ "sources": {
+  "KDD": {
+   "source_id": "S4363608767",
+   "filter": "primary_location.source.id:S4363608767,publication_year:2024-2026",
+   "openalex_count": 2946,
+   "pages": 15,
+   "first_url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4363608767%2Cpublication_year%3A2024-2026&per-page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cprimary_location%2Cauthorships",
+   "cost_usd": 0.0015,
+   "fetched_utc_first": "2026-11-23T17:21:27Z",
+   "fetched_utc_last": "2026-11-23T17:21:56Z",
+   "records_written": 2946
+  },
+  "WWW": {
+   "source_id": "S7407088480",
+   "filter": "primary_location.source.id:S7407088480,publication_year:2024-2026",
+   "openalex_count": 2708,
+   "pages": 14,
+   "first_url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS7407088480%2Cpublication_year%3A2024-2026&per-page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cprimary_location%2Cauthorships",
+   "cost_usd": 0.0014,
+   "fetched_utc_first": "2026-11-23T17:21:58Z",
+   "fetched_utc_last": "2026-11-23T17:22:23Z",
+   "records_written": 2708
+  },
+  "WSDM": {
+   "source_id": "S4363608885",
+   "filter": "primary_location.source.id:S4363608885,publication_year:2024-2026",
+   "openalex_count": 535,
+   "pages": 3,
+   "first_url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4363608885%2Cpublication_year%3A2024-2026&per-page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cprimary_location%2Cauthorships",
+   "cost_usd": 0.0003,
+   "fetched_utc_first": "2026-11-23T17:22:25Z",
+   "fetched_utc_last": "2026-11-23T17:22:29Z",
+   "records_written": 535
+  },
+  "CIKM": {
+   "source_id": "S4393918199",
+   "filter": "primary_location.source.id:S4393918199,publication_year:2024-2026",
+   "openalex_count": 2615,
+   "pages": 14,
+   "first_url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4393918199%2Cpublication_year%3A2024-2026&per-page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cprimary_location%2Cauthorships",
+   "cost_usd": 0.0014,
+   "fetched_utc_first": "2026-11-23T17:22:31Z",
+   "fetched_utc_last": "2026-11-23T17:22:56Z",
+   "records_written": 2615
+  },
+  "SIGIR": {
+   "source_id": "S4363608773",
+   "filter": "primary_location.source.id:S4363608773,publication_year:2024-2026",
+   "openalex_count": 1610,
+   "pages": 9,
+   "first_url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS4363608773%2Cpublication_year%3A2024-2026&per-page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cprimary_location%2Cauthorships",
+   "cost_usd": 0.0009,
+   "fetched_utc_first": "2026-11-23T17:22:58Z",
+   "fetched_utc_last": "2026-11-23T17:23:13Z",
+   "records_written": 1610
+  },
+  "RecSys": {
+   "source_id": "S7407086088",
+   "filter": "primary_location.source.id:S7407086088,publication_year:2024-2026",
+   "openalex_count": 740,
+   "pages": 4,
+   "first_url": "https://api.openalex.org/works?filter=primary_location.source.id%3AS7407086088%2Cpublication_year%3A2024-2026&per-page=200&page=1&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cprimary_location%2Cauthorships",
+   "cost_usd": 0.0004,
+   "fetched_utc_first": "2026-11-23T17:23:15Z",
+   "fetched_utc_last": "2026-11-23T17:23:21Z",
+   "records_written": 740
+  }
+ },
+ "records_written": 11154,
+ "cost_usd_total": 0.0059
+}

@@ -1,0 +1,2754 @@
+{
+ "pull_date_utc": "2026-11-23T17:21:27Z",
+ "records": 11154,
+ "definitions": {
+  "title_regex_flags": "case-insensitive (re.I), applied to the OpenAlex title",
+  "CORE_RECADS": "recommend|advertis|\\bads?\\b(?![- ]hoc)|\\bctr\\b|\\bcvr\\b|click[- ]?through|conversion[- ]rate|bidding|auction|collaborative[- ]filtering|semantic[- ]?id",
+  "SEARCH_TERMS": "\\bsearch|retriev|(?<!low-)(?<!low )\\brank|re-?rank|\\bquer(?:y|ies)|relevance",
+  "CORE_BROAD": "recommend|advertis|\\bads?\\b(?![- ]hoc)|\\bctr\\b|\\bcvr\\b|click[- ]?through|conversion[- ]rate|bidding|auction|collaborative[- ]filtering|semantic[- ]?id|\\bsearch|retriev|(?<!low-)(?<!low )\\brank|re-?rank|\\bquer(?:y|ies)|relevance",
+  "GENERATIVE_TERMS": "generative[\\s-]+(?:rec|retriev|rank)|semantic[- ]?id|tokeni[sz]|\\bm?llm|large language model|foundation model|scaling law",
+  "AGENT_TERMS": "\\bagent",
+  "GENERATIVE": "generative[\\s-]+(?:rec|retriev|rank)|semantic[- ]?id|tokeni[sz]|\\bm?llm|large language model|foundation model|scaling law|\\bagent",
+  "generative": "records of a core set whose title also matches GENERATIVE",
+  "generative_excl_agent": "records of a core set whose title matches GENERATIVE_TERMS (no agent terms)",
+  "cn / us": "records with >=1 author raw affiliation string matching any CN / US company regex",
+  "cn_pct / us_pct": "cn / n and us / n in percent (n = records in that set)",
+  "CN_COMPANIES": {
+   "Alibaba/Ant": "(?i:alibaba|taobao|tmall|alimama|alipay|aliexpress|aliyun|lazada|\\bamap\\b|autonavi|rajax|ele\\.me|cainiao|fliggy|youku|xianyu|damo academy|mybank)|\\bAnt\\s?(?:Group|Financial|International|Digital|Research|Consumer Finance|Fortune)\\b|\\bANT GROUP\\b",
+   "ByteDance": "(?i:byte\\s?dance|douyin|tiktok|toutiao|volcano engine)",
+   "Tencent": "(?i:tencent|wechat|weixin)",
+   "Kuaishou": "(?i:kuaishou|\\bkwai\\b)",
+   "Meituan": "(?i:meituan|dianping)",
+   "Baidu": "(?i:baidu)",
+   "JD": "\\bJD\\b|(?i:jingdong|jd\\.com)",
+   "Huawei": "(?i:huawei|noah['\\u2019]s ark)",
+   "Xiaohongshu": "(?i:xiaohongshu|rednote|little red book)|\\bXHS\\b",
+   "Pinduoduo": "(?i:pinduoduo|\\btemu\\b)|\\bPDD\\b",
+   "NetEase": "(?i:netease)",
+   "Didi": "(?i:\\bdidi(?:\\s?chuxing)?\\b|didichuxing)"
+  },
+  "US_COMPANIES": {
+   "Google": "(?i:\\bgoogle\\b|deepmind|youtube)",
+   "Meta": "\\b(?:Meta|META)\\b(?!-)|(?i:facebook|instagram)",
+   "Amazon": "(?i:\\bamazon\\b)|\\bAWS\\b",
+   "Microsoft/LinkedIn": "(?i:microsoft|linkedin)|\\bBing\\b",
+   "Apple": "\\bApple\\b",
+   "Netflix": "(?i:netflix)",
+   "Pinterest": "(?i:pinterest)",
+   "Snap": "\\bSnap\\b|(?i:snapchat)",
+   "Uber": "\\bUber\\b",
+   "Airbnb": "(?i:airbnb)",
+   "eBay": "(?i:\\bebay\\b)",
+   "Walmart": "(?i:walmart|wal-mart)",
+   "Etsy": "(?i:\\betsy\\b)",
+   "Adobe": "(?i:\\badobe\\b)",
+   "NVIDIA": "(?i:\\bnvidia\\b)",
+   "Spotify": "(?i:spotify)"
+  },
+  "year": "conference edition year from the volume name (see fetch_openalex.py)"
+ },
+ "cells": [
+  {
+   "venue": "KDD",
+   "part": "main",
+   "year": 2024,
+   "total_records": 636,
+   "core_recads": {
+    "n": 87,
+    "cn": 36,
+    "us": 17,
+    "cn_and_us": 0,
+    "cn_pct": 41.4,
+    "us_pct": 19.5,
+    "generative": {
+     "n": 9,
+     "cn": 1,
+     "us": 4,
+     "cn_and_us": 0,
+     "cn_pct": 11.1,
+     "us_pct": 44.4,
+     "pct_of_core": 10.3
+    },
+    "generative_excl_agent": {
+     "n": 8,
+     "cn": 1,
+     "us": 4,
+     "cn_and_us": 0,
+     "cn_pct": 12.5,
+     "us_pct": 50.0
+    }
+   },
+   "core_broad": {
+    "n": 123,
+    "cn": 48,
+    "us": 26,
+    "cn_and_us": 0,
+    "cn_pct": 39.0,
+    "us_pct": 21.1,
+    "generative": {
+     "n": 17,
+     "cn": 4,
+     "us": 6,
+     "cn_and_us": 0,
+     "cn_pct": 23.5,
+     "us_pct": 35.3,
+     "pct_of_core": 13.8
+    },
+    "generative_excl_agent": {
+     "n": 16,
+     "cn": 4,
+     "us": 6,
+     "cn_and_us": 0,
+     "cn_pct": 25.0,
+     "us_pct": 37.5
+    }
+   }
+  },
+  {
+   "venue": "KDD",
+   "part": "main",
+   "year": 2025,
+   "total_records": 837,
+   "core_recads": {
+    "n": 111,
+    "cn": 45,
+    "us": 18,
+    "cn_and_us": 0,
+    "cn_pct": 40.5,
+    "us_pct": 16.2,
+    "generative": {
+     "n": 15,
+     "cn": 5,
+     "us": 2,
+     "cn_and_us": 0,
+     "cn_pct": 33.3,
+     "us_pct": 13.3,
+     "pct_of_core": 13.5
+    },
+    "generative_excl_agent": {
+     "n": 15,
+     "cn": 5,
+     "us": 2,
+     "cn_and_us": 0,
+     "cn_pct": 33.3,
+     "us_pct": 13.3
+    }
+   },
+   "core_broad": {
+    "n": 165,
+    "cn": 60,
+    "us": 26,
+    "cn_and_us": 0,
+    "cn_pct": 36.4,
+    "us_pct": 15.8,
+    "generative": {
+     "n": 25,
+     "cn": 9,
+     "us": 3,
+     "cn_and_us": 0,
+     "cn_pct": 36.0,
+     "us_pct": 12.0,
+     "pct_of_core": 15.2
+    },
+    "generative_excl_agent": {
+     "n": 23,
+     "cn": 9,
+     "us": 3,
+     "cn_and_us": 0,
+     "cn_pct": 39.1,
+     "us_pct": 13.0
+    }
+   }
+  },
+  {
+   "venue": "KDD",
+   "part": "main",
+   "year": 2026,
+   "total_records": 1473,
+   "core_recads": {
+    "n": 164,
+    "cn": 72,
+    "us": 24,
+    "cn_and_us": 0,
+    "cn_pct": 43.9,
+    "us_pct": 14.6,
+    "generative": {
+     "n": 61,
+     "cn": 25,
+     "us": 14,
+     "cn_and_us": 0,
+     "cn_pct": 41.0,
+     "us_pct": 23.0,
+     "pct_of_core": 37.2
+    },
+    "generative_excl_agent": {
+     "n": 58,
+     "cn": 22,
+     "us": 14,
+     "cn_and_us": 0,
+     "cn_pct": 37.9,
+     "us_pct": 24.1
+    }
+   },
+   "core_broad": {
+    "n": 295,
+    "cn": 103,
+    "us": 33,
+    "cn_and_us": 0,
+    "cn_pct": 34.9,
+    "us_pct": 11.2,
+    "generative": {
+     "n": 90,
+     "cn": 34,
+     "us": 17,
+     "cn_and_us": 0,
+     "cn_pct": 37.8,
+     "us_pct": 18.9,
+     "pct_of_core": 30.5
+    },
+    "generative_excl_agent": {
+     "n": 77,
+     "cn": 28,
+     "us": 16,
+     "cn_and_us": 0,
+     "cn_pct": 36.4,
+     "us_pct": 20.8
+    }
+   }
+  },
+  {
+   "venue": "WWW",
+   "part": "main",
+   "year": 2024,
+   "total_records": 428,
+   "core_recads": {
+    "n": 83,
+    "cn": 25,
+    "us": 10,
+    "cn_and_us": 0,
+    "cn_pct": 30.1,
+    "us_pct": 12.0,
+    "generative": {
+     "n": 6,
+     "cn": 3,
+     "us": 1,
+     "cn_and_us": 0,
+     "cn_pct": 50.0,
+     "us_pct": 16.7,
+     "pct_of_core": 7.2
+    },
+    "generative_excl_agent": {
+     "n": 5,
+     "cn": 2,
+     "us": 1,
+     "cn_and_us": 0,
+     "cn_pct": 40.0,
+     "us_pct": 20.0
+    }
+   },
+   "core_broad": {
+    "n": 116,
+    "cn": 30,
+    "us": 14,
+    "cn_and_us": 0,
+    "cn_pct": 25.9,
+    "us_pct": 12.1,
+    "generative": {
+     "n": 15,
+     "cn": 5,
+     "us": 2,
+     "cn_and_us": 0,
+     "cn_pct": 33.3,
+     "us_pct": 13.3,
+     "pct_of_core": 12.9
+    },
+    "generative_excl_agent": {
+     "n": 13,
+     "cn": 3,
+     "us": 2,
+     "cn_and_us": 0,
+     "cn_pct": 23.1,
+     "us_pct": 15.4
+    }
+   }
+  },
+  {
+   "venue": "WWW",
+   "part": "main",
+   "year": 2025,
+   "total_records": 442,
+   "core_recads": {
+    "n": 79,
+    "cn": 23,
+    "us": 13,
+    "cn_and_us": 1,
+    "cn_pct": 29.1,
+    "us_pct": 16.5,
+    "generative": {
+     "n": 13,
+     "cn": 7,
+     "us": 3,
+     "cn_and_us": 1,
+     "cn_pct": 53.8,
+     "us_pct": 23.1,
+     "pct_of_core": 16.5
+    },
+    "generative_excl_agent": {
+     "n": 13,
+     "cn": 7,
+     "us": 3,
+     "cn_and_us": 1,
+     "cn_pct": 53.8,
+     "us_pct": 23.1
+    }
+   },
+   "core_broad": {
+    "n": 113,
+    "cn": 32,
+    "us": 14,
+    "cn_and_us": 1,
+    "cn_pct": 28.3,
+    "us_pct": 12.4,
+    "generative": {
+     "n": 20,
+     "cn": 11,
+     "us": 3,
+     "cn_and_us": 1,
+     "cn_pct": 55.0,
+     "us_pct": 15.0,
+     "pct_of_core": 17.7
+    },
+    "generative_excl_agent": {
+     "n": 19,
+     "cn": 10,
+     "us": 3,
+     "cn_and_us": 1,
+     "cn_pct": 52.6,
+     "us_pct": 15.8
+    }
+   }
+  },
+  {
+   "venue": "WWW",
+   "part": "main",
+   "year": 2026,
+   "total_records": 723,
+   "core_recads": {
+    "n": 112,
+    "cn": 32,
+    "us": 9,
+    "cn_and_us": 0,
+    "cn_pct": 28.6,
+    "us_pct": 8.0,
+    "generative": {
+     "n": 32,
+     "cn": 11,
+     "us": 5,
+     "cn_and_us": 0,
+     "cn_pct": 34.4,
+     "us_pct": 15.6,
+     "pct_of_core": 28.6
+    },
+    "generative_excl_agent": {
+     "n": 29,
+     "cn": 10,
+     "us": 4,
+     "cn_and_us": 0,
+     "cn_pct": 34.5,
+     "us_pct": 13.8
+    }
+   },
+   "core_broad": {
+    "n": 192,
+    "cn": 53,
+    "us": 11,
+    "cn_and_us": 0,
+    "cn_pct": 27.6,
+    "us_pct": 5.7,
+    "generative": {
+     "n": 53,
+     "cn": 14,
+     "us": 6,
+     "cn_and_us": 0,
+     "cn_pct": 26.4,
+     "us_pct": 11.3,
+     "pct_of_core": 27.6
+    },
+    "generative_excl_agent": {
+     "n": 45,
+     "cn": 12,
+     "us": 5,
+     "cn_and_us": 0,
+     "cn_pct": 26.7,
+     "us_pct": 11.1
+    }
+   }
+  },
+  {
+   "venue": "WWW",
+   "part": "companion",
+   "year": 2024,
+   "total_records": 352,
+   "core_recads": {
+    "n": 66,
+    "cn": 27,
+    "us": 12,
+    "cn_and_us": 0,
+    "cn_pct": 40.9,
+    "us_pct": 18.2,
+    "generative": {
+     "n": 11,
+     "cn": 5,
+     "us": 2,
+     "cn_and_us": 0,
+     "cn_pct": 45.5,
+     "us_pct": 18.2,
+     "pct_of_core": 16.7
+    },
+    "generative_excl_agent": {
+     "n": 11,
+     "cn": 5,
+     "us": 2,
+     "cn_and_us": 0,
+     "cn_pct": 45.5,
+     "us_pct": 18.2
+    }
+   },
+   "core_broad": {
+    "n": 99,
+    "cn": 31,
+    "us": 26,
+    "cn_and_us": 0,
+    "cn_pct": 31.3,
+    "us_pct": 26.3,
+    "generative": {
+     "n": 17,
+     "cn": 6,
+     "us": 4,
+     "cn_and_us": 0,
+     "cn_pct": 35.3,
+     "us_pct": 23.5,
+     "pct_of_core": 17.2
+    },
+    "generative_excl_agent": {
+     "n": 17,
+     "cn": 6,
+     "us": 4,
+     "cn_and_us": 0,
+     "cn_pct": 35.3,
+     "us_pct": 23.5
+    }
+   }
+  },
+  {
+   "venue": "WWW",
+   "part": "companion",
+   "year": 2025,
+   "total_records": 531,
+   "core_recads": {
+    "n": 85,
+    "cn": 33,
+    "us": 13,
+    "cn_and_us": 1,
+    "cn_pct": 38.8,
+    "us_pct": 15.3,
+    "generative": {
+     "n": 28,
+     "cn": 8,
+     "us": 2,
+     "cn_and_us": 0,
+     "cn_pct": 28.6,
+     "us_pct": 7.1,
+     "pct_of_core": 32.9
+    },
+    "generative_excl_agent": {
+     "n": 24,
+     "cn": 8,
+     "us": 2,
+     "cn_and_us": 0,
+     "cn_pct": 33.3,
+     "us_pct": 8.3
+    }
+   },
+   "core_broad": {
+    "n": 146,
+    "cn": 43,
+    "us": 25,
+    "cn_and_us": 1,
+    "cn_pct": 29.5,
+    "us_pct": 17.1,
+    "generative": {
+     "n": 51,
+     "cn": 12,
+     "us": 6,
+     "cn_and_us": 0,
+     "cn_pct": 23.5,
+     "us_pct": 11.8,
+     "pct_of_core": 34.9
+    },
+    "generative_excl_agent": {
+     "n": 44,
+     "cn": 12,
+     "us": 6,
+     "cn_and_us": 0,
+     "cn_pct": 27.3,
+     "us_pct": 13.6
+    }
+   }
+  },
+  {
+   "venue": "WWW",
+   "part": "companion",
+   "year": 2026,
+   "total_records": 232,
+   "core_recads": {
+    "n": 25,
+    "cn": 3,
+    "us": 7,
+    "cn_and_us": 0,
+    "cn_pct": 12.0,
+    "us_pct": 28.0,
+    "generative": {
+     "n": 10,
+     "cn": 0,
+     "us": 4,
+     "cn_and_us": 0,
+     "cn_pct": 0.0,
+     "us_pct": 40.0,
+     "pct_of_core": 40.0
+    },
+    "generative_excl_agent": {
+     "n": 9,
+     "cn": 0,
+     "us": 3,
+     "cn_and_us": 0,
+     "cn_pct": 0.0,
+     "us_pct": 33.3
+    }
+   },
+   "core_broad": {
+    "n": 44,
+    "cn": 9,
+    "us": 10,
+    "cn_and_us": 1,
+    "cn_pct": 20.5,
+    "us_pct": 22.7,
+    "generative": {
+     "n": 17,
+     "cn": 1,
+     "us": 5,
+     "cn_and_us": 0,
+     "cn_pct": 5.9,
+     "us_pct": 29.4,
+     "pct_of_core": 38.6
+    },
+    "generative_excl_agent": {
+     "n": 13,
+     "cn": 0,
+     "us": 4,
+     "cn_and_us": 0,
+     "cn_pct": 0.0,
+     "us_pct": 30.8
+    }
+   }
+  },
+  {
+   "venue": "SIGIR",
+   "part": "main",
+   "year": 2024,
+   "total_records": 389,
+   "core_recads": {
+    "n": 120,
+    "cn": 26,
+    "us": 11,
+    "cn_and_us": 0,
+    "cn_pct": 21.7,
+    "us_pct": 9.2,
+    "generative": {
+     "n": 16,
+     "cn": 3,
+     "us": 2,
+     "cn_and_us": 0,
+     "cn_pct": 18.8,
+     "us_pct": 12.5,
+     "pct_of_core": 13.3
+    },
+    "generative_excl_agent": {
+     "n": 14,
+     "cn": 3,
+     "us": 2,
+     "cn_and_us": 0,
+     "cn_pct": 21.4,
+     "us_pct": 14.3
+    }
+   },
+   "core_broad": {
+    "n": 259,
+    "cn": 39,
+    "us": 34,
+    "cn_and_us": 2,
+    "cn_pct": 15.1,
+    "us_pct": 13.1,
+    "generative": {
+     "n": 42,
+     "cn": 8,
+     "us": 8,
+     "cn_and_us": 1,
+     "cn_pct": 19.0,
+     "us_pct": 19.0,
+     "pct_of_core": 16.2
+    },
+    "generative_excl_agent": {
+     "n": 39,
+     "cn": 7,
+     "us": 7,
+     "cn_and_us": 0,
+     "cn_pct": 17.9,
+     "us_pct": 17.9
+    }
+   }
+  },
+  {
+   "venue": "SIGIR",
+   "part": "main",
+   "year": 2025,
+   "total_records": 537,
+   "core_recads": {
+    "n": 140,
+    "cn": 41,
+    "us": 14,
+    "cn_and_us": 0,
+    "cn_pct": 29.3,
+    "us_pct": 10.0,
+    "generative": {
+     "n": 35,
+     "cn": 9,
+     "us": 5,
+     "cn_and_us": 0,
+     "cn_pct": 25.7,
+     "us_pct": 14.3,
+     "pct_of_core": 25.0
+    },
+    "generative_excl_agent": {
+     "n": 32,
+     "cn": 9,
+     "us": 3,
+     "cn_and_us": 0,
+     "cn_pct": 28.1,
+     "us_pct": 9.4
+    }
+   },
+   "core_broad": {
+    "n": 368,
+    "cn": 64,
+    "us": 36,
+    "cn_and_us": 1,
+    "cn_pct": 17.4,
+    "us_pct": 9.8,
+    "generative": {
+     "n": 76,
+     "cn": 16,
+     "us": 10,
+     "cn_and_us": 1,
+     "cn_pct": 21.1,
+     "us_pct": 13.2,
+     "pct_of_core": 20.7
+    },
+    "generative_excl_agent": {
+     "n": 71,
+     "cn": 15,
+     "us": 7,
+     "cn_and_us": 0,
+     "cn_pct": 21.1,
+     "us_pct": 9.9
+    }
+   }
+  },
+  {
+   "venue": "SIGIR",
+   "part": "main",
+   "year": 2026,
+   "total_records": 684,
+   "core_recads": {
+    "n": 181,
+    "cn": 54,
+    "us": 20,
+    "cn_and_us": 1,
+    "cn_pct": 29.8,
+    "us_pct": 11.0,
+    "generative": {
+     "n": 64,
+     "cn": 18,
+     "us": 9,
+     "cn_and_us": 0,
+     "cn_pct": 28.1,
+     "us_pct": 14.1,
+     "pct_of_core": 35.4
+    },
+    "generative_excl_agent": {
+     "n": 61,
+     "cn": 18,
+     "us": 7,
+     "cn_and_us": 0,
+     "cn_pct": 29.5,
+     "us_pct": 11.5
+    }
+   },
+   "core_broad": {
+    "n": 478,
+    "cn": 91,
+    "us": 53,
+    "cn_and_us": 1,
+    "cn_pct": 19.0,
+    "us_pct": 11.1,
+    "generative": {
+     "n": 126,
+     "cn": 23,
+     "us": 16,
+     "cn_and_us": 0,
+     "cn_pct": 18.3,
+     "us_pct": 12.7,
+     "pct_of_core": 26.4
+    },
+    "generative_excl_agent": {
+     "n": 110,
+     "cn": 22,
+     "us": 12,
+     "cn_and_us": 0,
+     "cn_pct": 20.0,
+     "us_pct": 10.9
+    }
+   }
+  },
+  {
+   "venue": "RecSys",
+   "part": "main",
+   "year": 2024,
+   "total_records": 217,
+   "core_recads": {
+    "n": 188,
+    "cn": 26,
+    "us": 28,
+    "cn_and_us": 0,
+    "cn_pct": 13.8,
+    "us_pct": 14.9,
+    "generative": {
+     "n": 30,
+     "cn": 7,
+     "us": 8,
+     "cn_and_us": 0,
+     "cn_pct": 23.3,
+     "us_pct": 26.7,
+     "pct_of_core": 16.0
+    },
+    "generative_excl_agent": {
+     "n": 30,
+     "cn": 7,
+     "us": 8,
+     "cn_and_us": 0,
+     "cn_pct": 23.3,
+     "us_pct": 26.7
+    }
+   },
+   "core_broad": {
+    "n": 197,
+    "cn": 27,
+    "us": 32,
+    "cn_and_us": 0,
+    "cn_pct": 13.7,
+    "us_pct": 16.2,
+    "generative": {
+     "n": 31,
+     "cn": 7,
+     "us": 9,
+     "cn_and_us": 0,
+     "cn_pct": 22.6,
+     "us_pct": 29.0,
+     "pct_of_core": 15.7
+    },
+    "generative_excl_agent": {
+     "n": 31,
+     "cn": 7,
+     "us": 9,
+     "cn_and_us": 0,
+     "cn_pct": 22.6,
+     "us_pct": 29.0
+    }
+   }
+  },
+  {
+   "venue": "RecSys",
+   "part": "main",
+   "year": 2025,
+   "total_records": 239,
+   "core_recads": {
+    "n": 186,
+    "cn": 15,
+    "us": 31,
+    "cn_and_us": 0,
+    "cn_pct": 8.1,
+    "us_pct": 16.7,
+    "generative": {
+     "n": 38,
+     "cn": 5,
+     "us": 13,
+     "cn_and_us": 0,
+     "cn_pct": 13.2,
+     "us_pct": 34.2,
+     "pct_of_core": 20.4
+    },
+    "generative_excl_agent": {
+     "n": 36,
+     "cn": 5,
+     "us": 12,
+     "cn_and_us": 0,
+     "cn_pct": 13.9,
+     "us_pct": 33.3
+    }
+   },
+   "core_broad": {
+    "n": 196,
+    "cn": 15,
+    "us": 35,
+    "cn_and_us": 0,
+    "cn_pct": 7.7,
+    "us_pct": 17.9,
+    "generative": {
+     "n": 40,
+     "cn": 5,
+     "us": 14,
+     "cn_and_us": 0,
+     "cn_pct": 12.5,
+     "us_pct": 35.0,
+     "pct_of_core": 20.4
+    },
+    "generative_excl_agent": {
+     "n": 37,
+     "cn": 5,
+     "us": 12,
+     "cn_and_us": 0,
+     "cn_pct": 13.5,
+     "us_pct": 32.4
+    }
+   }
+  },
+  {
+   "venue": "RecSys",
+   "part": "main",
+   "year": 2026,
+   "total_records": 284,
+   "core_recads": {
+    "n": 216,
+    "cn": 29,
+    "us": 47,
+    "cn_and_us": 0,
+    "cn_pct": 13.4,
+    "us_pct": 21.8,
+    "generative": {
+     "n": 59,
+     "cn": 10,
+     "us": 18,
+     "cn_and_us": 0,
+     "cn_pct": 16.9,
+     "us_pct": 30.5,
+     "pct_of_core": 27.3
+    },
+    "generative_excl_agent": {
+     "n": 45,
+     "cn": 9,
+     "us": 12,
+     "cn_and_us": 0,
+     "cn_pct": 20.0,
+     "us_pct": 26.7
+    }
+   },
+   "core_broad": {
+    "n": 249,
+    "cn": 36,
+    "us": 62,
+    "cn_and_us": 0,
+    "cn_pct": 14.5,
+    "us_pct": 24.9,
+    "generative": {
+     "n": 65,
+     "cn": 11,
+     "us": 20,
+     "cn_and_us": 0,
+     "cn_pct": 16.9,
+     "us_pct": 30.8,
+     "pct_of_core": 26.1
+    },
+    "generative_excl_agent": {
+     "n": 51,
+     "cn": 10,
+     "us": 14,
+     "cn_and_us": 0,
+     "cn_pct": 19.6,
+     "us_pct": 27.5
+    }
+   }
+  },
+  {
+   "venue": "CIKM",
+   "part": "main",
+   "year": 2024,
+   "total_records": 695,
+   "core_recads": {
+    "n": 118,
+    "cn": 42,
+    "us": 12,
+    "cn_and_us": 1,
+    "cn_pct": 35.6,
+    "us_pct": 10.2,
+    "generative": {
+     "n": 15,
+     "cn": 8,
+     "us": 2,
+     "cn_and_us": 0,
+     "cn_pct": 53.3,
+     "us_pct": 13.3,
+     "pct_of_core": 12.7
+    },
+    "generative_excl_agent": {
+     "n": 15,
+     "cn": 8,
+     "us": 2,
+     "cn_and_us": 0,
+     "cn_pct": 53.3,
+     "us_pct": 13.3
+    }
+   },
+   "core_broad": {
+    "n": 191,
+    "cn": 54,
+    "us": 30,
+    "cn_and_us": 1,
+    "cn_pct": 28.3,
+    "us_pct": 15.7,
+    "generative": {
+     "n": 24,
+     "cn": 11,
+     "us": 2,
+     "cn_and_us": 0,
+     "cn_pct": 45.8,
+     "us_pct": 8.3,
+     "pct_of_core": 12.6
+    },
+    "generative_excl_agent": {
+     "n": 23,
+     "cn": 11,
+     "us": 2,
+     "cn_and_us": 0,
+     "cn_pct": 47.8,
+     "us_pct": 8.7
+    }
+   }
+  },
+  {
+   "venue": "CIKM",
+   "part": "main",
+   "year": 2025,
+   "total_records": 850,
+   "core_recads": {
+    "n": 147,
+    "cn": 41,
+    "us": 14,
+    "cn_and_us": 0,
+    "cn_pct": 27.9,
+    "us_pct": 9.5,
+    "generative": {
+     "n": 36,
+     "cn": 13,
+     "us": 6,
+     "cn_and_us": 0,
+     "cn_pct": 36.1,
+     "us_pct": 16.7,
+     "pct_of_core": 24.5
+    },
+    "generative_excl_agent": {
+     "n": 35,
+     "cn": 12,
+     "us": 6,
+     "cn_and_us": 0,
+     "cn_pct": 34.3,
+     "us_pct": 17.1
+    }
+   },
+   "core_broad": {
+    "n": 242,
+    "cn": 59,
+    "us": 24,
+    "cn_and_us": 0,
+    "cn_pct": 24.4,
+    "us_pct": 9.9,
+    "generative": {
+     "n": 60,
+     "cn": 16,
+     "us": 9,
+     "cn_and_us": 0,
+     "cn_pct": 26.7,
+     "us_pct": 15.0,
+     "pct_of_core": 24.8
+    },
+    "generative_excl_agent": {
+     "n": 57,
+     "cn": 15,
+     "us": 9,
+     "cn_and_us": 0,
+     "cn_pct": 26.3,
+     "us_pct": 15.8
+    }
+   }
+  },
+  {
+   "venue": "CIKM",
+   "part": "main",
+   "year": 2026,
+   "total_records": 1070,
+   "core_recads": {
+    "n": 206,
+    "cn": 58,
+    "us": 14,
+    "cn_and_us": 0,
+    "cn_pct": 28.2,
+    "us_pct": 6.8,
+    "generative": {
+     "n": 67,
+     "cn": 25,
+     "us": 8,
+     "cn_and_us": 0,
+     "cn_pct": 37.3,
+     "us_pct": 11.9,
+     "pct_of_core": 32.5
+    },
+    "generative_excl_agent": {
+     "n": 64,
+     "cn": 25,
+     "us": 7,
+     "cn_and_us": 0,
+     "cn_pct": 39.1,
+     "us_pct": 10.9
+    }
+   },
+   "core_broad": {
+    "n": 401,
+    "cn": 79,
+    "us": 33,
+    "cn_and_us": 0,
+    "cn_pct": 19.7,
+    "us_pct": 8.2,
+    "generative": {
+     "n": 107,
+     "cn": 33,
+     "us": 11,
+     "cn_and_us": 0,
+     "cn_pct": 30.8,
+     "us_pct": 10.3,
+     "pct_of_core": 26.7
+    },
+    "generative_excl_agent": {
+     "n": 93,
+     "cn": 32,
+     "us": 9,
+     "cn_and_us": 0,
+     "cn_pct": 34.4,
+     "us_pct": 9.7
+    }
+   }
+  },
+  {
+   "venue": "WSDM",
+   "part": "main",
+   "year": 2024,
+   "total_records": 172,
+   "core_recads": {
+    "n": 55,
+    "cn": 16,
+    "us": 9,
+    "cn_and_us": 0,
+    "cn_pct": 29.1,
+    "us_pct": 16.4,
+    "generative": {
+     "n": 5,
+     "cn": 1,
+     "us": 3,
+     "cn_and_us": 0,
+     "cn_pct": 20.0,
+     "us_pct": 60.0,
+     "pct_of_core": 9.1
+    },
+    "generative_excl_agent": {
+     "n": 5,
+     "cn": 1,
+     "us": 3,
+     "cn_and_us": 0,
+     "cn_pct": 20.0,
+     "us_pct": 60.0
+    }
+   },
+   "core_broad": {
+    "n": 70,
+    "cn": 20,
+    "us": 12,
+    "cn_and_us": 0,
+    "cn_pct": 28.6,
+    "us_pct": 17.1,
+    "generative": {
+     "n": 7,
+     "cn": 1,
+     "us": 3,
+     "cn_and_us": 0,
+     "cn_pct": 14.3,
+     "us_pct": 42.9,
+     "pct_of_core": 10.0
+    },
+    "generative_excl_agent": {
+     "n": 7,
+     "cn": 1,
+     "us": 3,
+     "cn_and_us": 0,
+     "cn_pct": 14.3,
+     "us_pct": 42.9
+    }
+   }
+  },
+  {
+   "venue": "WSDM",
+   "part": "main",
+   "year": 2025,
+   "total_records": 149,
+   "core_recads": {
+    "n": 45,
+    "cn": 11,
+    "us": 7,
+    "cn_and_us": 0,
+    "cn_pct": 24.4,
+    "us_pct": 15.6,
+    "generative": {
+     "n": 6,
+     "cn": 2,
+     "us": 3,
+     "cn_and_us": 0,
+     "cn_pct": 33.3,
+     "us_pct": 50.0,
+     "pct_of_core": 13.3
+    },
+    "generative_excl_agent": {
+     "n": 6,
+     "cn": 2,
+     "us": 3,
+     "cn_and_us": 0,
+     "cn_pct": 33.3,
+     "us_pct": 50.0
+    }
+   },
+   "core_broad": {
+    "n": 65,
+    "cn": 13,
+    "us": 10,
+    "cn_and_us": 0,
+    "cn_pct": 20.0,
+    "us_pct": 15.4,
+    "generative": {
+     "n": 10,
+     "cn": 3,
+     "us": 5,
+     "cn_and_us": 0,
+     "cn_pct": 30.0,
+     "us_pct": 50.0,
+     "pct_of_core": 15.4
+    },
+    "generative_excl_agent": {
+     "n": 10,
+     "cn": 3,
+     "us": 5,
+     "cn_and_us": 0,
+     "cn_pct": 30.0,
+     "us_pct": 50.0
+    }
+   }
+  },
+  {
+   "venue": "WSDM",
+   "part": "main",
+   "year": 2026,
+   "total_records": 214,
+   "core_recads": {
+    "n": 54,
+    "cn": 11,
+    "us": 13,
+    "cn_and_us": 0,
+    "cn_pct": 20.4,
+    "us_pct": 24.1,
+    "generative": {
+     "n": 14,
+     "cn": 5,
+     "us": 5,
+     "cn_and_us": 0,
+     "cn_pct": 35.7,
+     "us_pct": 35.7,
+     "pct_of_core": 25.9
+    },
+    "generative_excl_agent": {
+     "n": 13,
+     "cn": 5,
+     "us": 4,
+     "cn_and_us": 0,
+     "cn_pct": 38.5,
+     "us_pct": 30.8
+    }
+   },
+   "core_broad": {
+    "n": 82,
+    "cn": 15,
+    "us": 18,
+    "cn_and_us": 0,
+    "cn_pct": 18.3,
+    "us_pct": 22.0,
+    "generative": {
+     "n": 25,
+     "cn": 7,
+     "us": 6,
+     "cn_and_us": 0,
+     "cn_pct": 28.0,
+     "us_pct": 24.0,
+     "pct_of_core": 30.5
+    },
+    "generative_excl_agent": {
+     "n": 22,
+     "cn": 7,
+     "us": 5,
+     "cn_and_us": 0,
+     "cn_pct": 31.8,
+     "us_pct": 22.7
+    }
+   }
+  }
+ ],
+ "totals_by_year": {
+  "2024": {
+   "total_records": 2889,
+   "core_recads": {
+    "n": 717,
+    "cn": 198,
+    "us": 99,
+    "cn_and_us": 1,
+    "cn_pct": 27.6,
+    "us_pct": 13.8,
+    "generative": {
+     "n": 92,
+     "cn": 28,
+     "us": 22,
+     "cn_and_us": 0,
+     "cn_pct": 30.4,
+     "us_pct": 23.9,
+     "pct_of_core": 12.8
+    },
+    "generative_excl_agent": {
+     "n": 88,
+     "cn": 27,
+     "us": 22,
+     "cn_and_us": 0,
+     "cn_pct": 30.7,
+     "us_pct": 25.0
+    }
+   },
+   "core_broad": {
+    "n": 1055,
+    "cn": 249,
+    "us": 174,
+    "cn_and_us": 3,
+    "cn_pct": 23.6,
+    "us_pct": 16.5,
+    "generative": {
+     "n": 153,
+     "cn": 42,
+     "us": 34,
+     "cn_and_us": 1,
+     "cn_pct": 27.5,
+     "us_pct": 22.2,
+     "pct_of_core": 14.5
+    },
+    "generative_excl_agent": {
+     "n": 146,
+     "cn": 39,
+     "us": 33,
+     "cn_and_us": 0,
+     "cn_pct": 26.7,
+     "us_pct": 22.6
+    }
+   }
+  },
+  "2025": {
+   "total_records": 3585,
+   "core_recads": {
+    "n": 793,
+    "cn": 209,
+    "us": 110,
+    "cn_and_us": 2,
+    "cn_pct": 26.4,
+    "us_pct": 13.9,
+    "generative": {
+     "n": 171,
+     "cn": 49,
+     "us": 34,
+     "cn_and_us": 1,
+     "cn_pct": 28.7,
+     "us_pct": 19.9,
+     "pct_of_core": 21.6
+    },
+    "generative_excl_agent": {
+     "n": 161,
+     "cn": 48,
+     "us": 31,
+     "cn_and_us": 1,
+     "cn_pct": 29.8,
+     "us_pct": 19.3
+    }
+   },
+   "core_broad": {
+    "n": 1295,
+    "cn": 286,
+    "us": 170,
+    "cn_and_us": 3,
+    "cn_pct": 22.1,
+    "us_pct": 13.1,
+    "generative": {
+     "n": 282,
+     "cn": 72,
+     "us": 50,
+     "cn_and_us": 2,
+     "cn_pct": 25.5,
+     "us_pct": 17.7,
+     "pct_of_core": 21.8
+    },
+    "generative_excl_agent": {
+     "n": 261,
+     "cn": 69,
+     "us": 45,
+     "cn_and_us": 1,
+     "cn_pct": 26.4,
+     "us_pct": 17.2
+    }
+   }
+  },
+  "2026": {
+   "total_records": 4680,
+   "core_recads": {
+    "n": 958,
+    "cn": 259,
+    "us": 134,
+    "cn_and_us": 1,
+    "cn_pct": 27.0,
+    "us_pct": 14.0,
+    "generative": {
+     "n": 307,
+     "cn": 94,
+     "us": 63,
+     "cn_and_us": 0,
+     "cn_pct": 30.6,
+     "us_pct": 20.5,
+     "pct_of_core": 32.0
+    },
+    "generative_excl_agent": {
+     "n": 279,
+     "cn": 89,
+     "us": 51,
+     "cn_and_us": 0,
+     "cn_pct": 31.9,
+     "us_pct": 18.3
+    }
+   },
+   "core_broad": {
+    "n": 1741,
+    "cn": 386,
+    "us": 220,
+    "cn_and_us": 2,
+    "cn_pct": 22.2,
+    "us_pct": 12.6,
+    "generative": {
+     "n": 483,
+     "cn": 123,
+     "us": 81,
+     "cn_and_us": 0,
+     "cn_pct": 25.5,
+     "us_pct": 16.8,
+     "pct_of_core": 27.7
+    },
+    "generative_excl_agent": {
+     "n": 411,
+     "cn": 111,
+     "us": 65,
+     "cn_and_us": 0,
+     "cn_pct": 27.0,
+     "us_pct": 15.8
+    }
+   }
+  },
+  "all": {
+   "total_records": 11154,
+   "core_recads": {
+    "n": 2468,
+    "cn": 666,
+    "us": 343,
+    "cn_and_us": 4,
+    "cn_pct": 27.0,
+    "us_pct": 13.9,
+    "generative": {
+     "n": 570,
+     "cn": 171,
+     "us": 119,
+     "cn_and_us": 1,
+     "cn_pct": 30.0,
+     "us_pct": 20.9,
+     "pct_of_core": 23.1
+    },
+    "generative_excl_agent": {
+     "n": 528,
+     "cn": 164,
+     "us": 104,
+     "cn_and_us": 1,
+     "cn_pct": 31.1,
+     "us_pct": 19.7
+    }
+   },
+   "core_broad": {
+    "n": 4091,
+    "cn": 921,
+    "us": 564,
+    "cn_and_us": 8,
+    "cn_pct": 22.5,
+    "us_pct": 13.8,
+    "generative": {
+     "n": 918,
+     "cn": 237,
+     "us": 165,
+     "cn_and_us": 3,
+     "cn_pct": 25.8,
+     "us_pct": 18.0,
+     "pct_of_core": 22.4
+    },
+    "generative_excl_agent": {
+     "n": 818,
+     "cn": 219,
+     "us": 143,
+     "cn_and_us": 1,
+     "cn_pct": 26.8,
+     "us_pct": 17.5
+    }
+   }
+  }
+ },
+ "venue_totals_2024_2026": [
+  {
+   "venue": "KDD",
+   "part": "main",
+   "years": "2024-2026",
+   "total_records": 2946,
+   "core_recads": {
+    "n": 362,
+    "cn": 153,
+    "us": 59,
+    "cn_and_us": 0,
+    "cn_pct": 42.3,
+    "us_pct": 16.3,
+    "generative": {
+     "n": 85,
+     "cn": 31,
+     "us": 20,
+     "cn_and_us": 0,
+     "cn_pct": 36.5,
+     "us_pct": 23.5,
+     "pct_of_core": 23.5
+    },
+    "generative_excl_agent": {
+     "n": 81,
+     "cn": 28,
+     "us": 20,
+     "cn_and_us": 0,
+     "cn_pct": 34.6,
+     "us_pct": 24.7
+    }
+   },
+   "core_broad": {
+    "n": 583,
+    "cn": 211,
+    "us": 85,
+    "cn_and_us": 0,
+    "cn_pct": 36.2,
+    "us_pct": 14.6,
+    "generative": {
+     "n": 132,
+     "cn": 47,
+     "us": 26,
+     "cn_and_us": 0,
+     "cn_pct": 35.6,
+     "us_pct": 19.7,
+     "pct_of_core": 22.6
+    },
+    "generative_excl_agent": {
+     "n": 116,
+     "cn": 41,
+     "us": 25,
+     "cn_and_us": 0,
+     "cn_pct": 35.3,
+     "us_pct": 21.6
+    }
+   }
+  },
+  {
+   "venue": "WWW",
+   "part": "main",
+   "years": "2024-2026",
+   "total_records": 1593,
+   "core_recads": {
+    "n": 274,
+    "cn": 80,
+    "us": 32,
+    "cn_and_us": 1,
+    "cn_pct": 29.2,
+    "us_pct": 11.7,
+    "generative": {
+     "n": 51,
+     "cn": 21,
+     "us": 9,
+     "cn_and_us": 1,
+     "cn_pct": 41.2,
+     "us_pct": 17.6,
+     "pct_of_core": 18.6
+    },
+    "generative_excl_agent": {
+     "n": 47,
+     "cn": 19,
+     "us": 8,
+     "cn_and_us": 1,
+     "cn_pct": 40.4,
+     "us_pct": 17.0
+    }
+   },
+   "core_broad": {
+    "n": 421,
+    "cn": 115,
+    "us": 39,
+    "cn_and_us": 1,
+    "cn_pct": 27.3,
+    "us_pct": 9.3,
+    "generative": {
+     "n": 88,
+     "cn": 30,
+     "us": 11,
+     "cn_and_us": 1,
+     "cn_pct": 34.1,
+     "us_pct": 12.5,
+     "pct_of_core": 20.9
+    },
+    "generative_excl_agent": {
+     "n": 77,
+     "cn": 25,
+     "us": 10,
+     "cn_and_us": 1,
+     "cn_pct": 32.5,
+     "us_pct": 13.0
+    }
+   }
+  },
+  {
+   "venue": "WWW",
+   "part": "companion",
+   "years": "2024-2026",
+   "total_records": 1115,
+   "core_recads": {
+    "n": 176,
+    "cn": 63,
+    "us": 32,
+    "cn_and_us": 1,
+    "cn_pct": 35.8,
+    "us_pct": 18.2,
+    "generative": {
+     "n": 49,
+     "cn": 13,
+     "us": 8,
+     "cn_and_us": 0,
+     "cn_pct": 26.5,
+     "us_pct": 16.3,
+     "pct_of_core": 27.8
+    },
+    "generative_excl_agent": {
+     "n": 44,
+     "cn": 13,
+     "us": 7,
+     "cn_and_us": 0,
+     "cn_pct": 29.5,
+     "us_pct": 15.9
+    }
+   },
+   "core_broad": {
+    "n": 289,
+    "cn": 83,
+    "us": 61,
+    "cn_and_us": 2,
+    "cn_pct": 28.7,
+    "us_pct": 21.1,
+    "generative": {
+     "n": 85,
+     "cn": 19,
+     "us": 15,
+     "cn_and_us": 0,
+     "cn_pct": 22.4,
+     "us_pct": 17.6,
+     "pct_of_core": 29.4
+    },
+    "generative_excl_agent": {
+     "n": 74,
+     "cn": 18,
+     "us": 14,
+     "cn_and_us": 0,
+     "cn_pct": 24.3,
+     "us_pct": 18.9
+    }
+   }
+  },
+  {
+   "venue": "SIGIR",
+   "part": "main",
+   "years": "2024-2026",
+   "total_records": 1610,
+   "core_recads": {
+    "n": 441,
+    "cn": 121,
+    "us": 45,
+    "cn_and_us": 1,
+    "cn_pct": 27.4,
+    "us_pct": 10.2,
+    "generative": {
+     "n": 115,
+     "cn": 30,
+     "us": 16,
+     "cn_and_us": 0,
+     "cn_pct": 26.1,
+     "us_pct": 13.9,
+     "pct_of_core": 26.1
+    },
+    "generative_excl_agent": {
+     "n": 107,
+     "cn": 30,
+     "us": 12,
+     "cn_and_us": 0,
+     "cn_pct": 28.0,
+     "us_pct": 11.2
+    }
+   },
+   "core_broad": {
+    "n": 1105,
+    "cn": 194,
+    "us": 123,
+    "cn_and_us": 4,
+    "cn_pct": 17.6,
+    "us_pct": 11.1,
+    "generative": {
+     "n": 244,
+     "cn": 47,
+     "us": 34,
+     "cn_and_us": 2,
+     "cn_pct": 19.3,
+     "us_pct": 13.9,
+     "pct_of_core": 22.1
+    },
+    "generative_excl_agent": {
+     "n": 220,
+     "cn": 44,
+     "us": 26,
+     "cn_and_us": 0,
+     "cn_pct": 20.0,
+     "us_pct": 11.8
+    }
+   }
+  },
+  {
+   "venue": "RecSys",
+   "part": "main",
+   "years": "2024-2026",
+   "total_records": 740,
+   "core_recads": {
+    "n": 590,
+    "cn": 70,
+    "us": 106,
+    "cn_and_us": 0,
+    "cn_pct": 11.9,
+    "us_pct": 18.0,
+    "generative": {
+     "n": 127,
+     "cn": 22,
+     "us": 39,
+     "cn_and_us": 0,
+     "cn_pct": 17.3,
+     "us_pct": 30.7,
+     "pct_of_core": 21.5
+    },
+    "generative_excl_agent": {
+     "n": 111,
+     "cn": 21,
+     "us": 32,
+     "cn_and_us": 0,
+     "cn_pct": 18.9,
+     "us_pct": 28.8
+    }
+   },
+   "core_broad": {
+    "n": 642,
+    "cn": 78,
+    "us": 129,
+    "cn_and_us": 0,
+    "cn_pct": 12.1,
+    "us_pct": 20.1,
+    "generative": {
+     "n": 136,
+     "cn": 23,
+     "us": 43,
+     "cn_and_us": 0,
+     "cn_pct": 16.9,
+     "us_pct": 31.6,
+     "pct_of_core": 21.2
+    },
+    "generative_excl_agent": {
+     "n": 119,
+     "cn": 22,
+     "us": 35,
+     "cn_and_us": 0,
+     "cn_pct": 18.5,
+     "us_pct": 29.4
+    }
+   }
+  },
+  {
+   "venue": "CIKM",
+   "part": "main",
+   "years": "2024-2026",
+   "total_records": 2615,
+   "core_recads": {
+    "n": 471,
+    "cn": 141,
+    "us": 40,
+    "cn_and_us": 1,
+    "cn_pct": 29.9,
+    "us_pct": 8.5,
+    "generative": {
+     "n": 118,
+     "cn": 46,
+     "us": 16,
+     "cn_and_us": 0,
+     "cn_pct": 39.0,
+     "us_pct": 13.6,
+     "pct_of_core": 25.1
+    },
+    "generative_excl_agent": {
+     "n": 114,
+     "cn": 45,
+     "us": 15,
+     "cn_and_us": 0,
+     "cn_pct": 39.5,
+     "us_pct": 13.2
+    }
+   },
+   "core_broad": {
+    "n": 834,
+    "cn": 192,
+    "us": 87,
+    "cn_and_us": 1,
+    "cn_pct": 23.0,
+    "us_pct": 10.4,
+    "generative": {
+     "n": 191,
+     "cn": 60,
+     "us": 22,
+     "cn_and_us": 0,
+     "cn_pct": 31.4,
+     "us_pct": 11.5,
+     "pct_of_core": 22.9
+    },
+    "generative_excl_agent": {
+     "n": 173,
+     "cn": 58,
+     "us": 20,
+     "cn_and_us": 0,
+     "cn_pct": 33.5,
+     "us_pct": 11.6
+    }
+   }
+  },
+  {
+   "venue": "WSDM",
+   "part": "main",
+   "years": "2024-2026",
+   "total_records": 535,
+   "core_recads": {
+    "n": 154,
+    "cn": 38,
+    "us": 29,
+    "cn_and_us": 0,
+    "cn_pct": 24.7,
+    "us_pct": 18.8,
+    "generative": {
+     "n": 25,
+     "cn": 8,
+     "us": 11,
+     "cn_and_us": 0,
+     "cn_pct": 32.0,
+     "us_pct": 44.0,
+     "pct_of_core": 16.2
+    },
+    "generative_excl_agent": {
+     "n": 24,
+     "cn": 8,
+     "us": 10,
+     "cn_and_us": 0,
+     "cn_pct": 33.3,
+     "us_pct": 41.7
+    }
+   },
+   "core_broad": {
+    "n": 217,
+    "cn": 48,
+    "us": 40,
+    "cn_and_us": 0,
+    "cn_pct": 22.1,
+    "us_pct": 18.4,
+    "generative": {
+     "n": 42,
+     "cn": 11,
+     "us": 14,
+     "cn_and_us": 0,
+     "cn_pct": 26.2,
+     "us_pct": 33.3,
+     "pct_of_core": 19.4
+    },
+    "generative_excl_agent": {
+     "n": 39,
+     "cn": 11,
+     "us": 13,
+     "cn_and_us": 0,
+     "cn_pct": 28.2,
+     "us_pct": 33.3
+    }
+   }
+  }
+ ],
+ "companies_by_year": {
+  "core_recads": {
+   "CN": {
+    "Alibaba/Ant": {
+     "2024": 51,
+     "2025": 47,
+     "2026": 76
+    },
+    "ByteDance": {
+     "2024": 4,
+     "2025": 17,
+     "2026": 24
+    },
+    "Tencent": {
+     "2024": 32,
+     "2025": 27,
+     "2026": 26
+    },
+    "Kuaishou": {
+     "2024": 38,
+     "2025": 44,
+     "2026": 61
+    },
+    "Meituan": {
+     "2024": 18,
+     "2025": 17,
+     "2026": 19
+    },
+    "Baidu": {
+     "2024": 9,
+     "2025": 8,
+     "2026": 6
+    },
+    "JD": {
+     "2024": 6,
+     "2025": 10,
+     "2026": 13
+    },
+    "Huawei": {
+     "2024": 38,
+     "2025": 35,
+     "2026": 24
+    },
+    "Xiaohongshu": {
+     "2024": 3,
+     "2025": 3,
+     "2026": 8
+    },
+    "Pinduoduo": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "NetEase": {
+     "2024": 2,
+     "2025": 4,
+     "2026": 5
+    },
+    "Didi": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    }
+   },
+   "US": {
+    "Google": {
+     "2024": 27,
+     "2025": 22,
+     "2026": 24
+    },
+    "Meta": {
+     "2024": 16,
+     "2025": 17,
+     "2026": 38
+    },
+    "Amazon": {
+     "2024": 25,
+     "2025": 18,
+     "2026": 18
+    },
+    "Microsoft/LinkedIn": {
+     "2024": 15,
+     "2025": 20,
+     "2026": 17
+    },
+    "Apple": {
+     "2024": 0,
+     "2025": 1,
+     "2026": 0
+    },
+    "Netflix": {
+     "2024": 4,
+     "2025": 4,
+     "2026": 2
+    },
+    "Pinterest": {
+     "2024": 2,
+     "2025": 5,
+     "2026": 3
+    },
+    "Snap": {
+     "2024": 2,
+     "2025": 10,
+     "2026": 14
+    },
+    "Uber": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Airbnb": {
+     "2024": 1,
+     "2025": 1,
+     "2026": 0
+    },
+    "eBay": {
+     "2024": 1,
+     "2025": 3,
+     "2026": 3
+    },
+    "Walmart": {
+     "2024": 3,
+     "2025": 7,
+     "2026": 5
+    },
+    "Etsy": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Adobe": {
+     "2024": 3,
+     "2025": 3,
+     "2026": 4
+    },
+    "NVIDIA": {
+     "2024": 2,
+     "2025": 0,
+     "2026": 0
+    },
+    "Spotify": {
+     "2024": 6,
+     "2025": 8,
+     "2026": 11
+    }
+   }
+  },
+  "core_recads/generative": {
+   "CN": {
+    "Alibaba/Ant": {
+     "2024": 6,
+     "2025": 10,
+     "2026": 27
+    },
+    "ByteDance": {
+     "2024": 0,
+     "2025": 2,
+     "2026": 6
+    },
+    "Tencent": {
+     "2024": 3,
+     "2025": 7,
+     "2026": 10
+    },
+    "Kuaishou": {
+     "2024": 2,
+     "2025": 7,
+     "2026": 19
+    },
+    "Meituan": {
+     "2024": 2,
+     "2025": 6,
+     "2026": 8
+    },
+    "Baidu": {
+     "2024": 4,
+     "2025": 1,
+     "2026": 3
+    },
+    "JD": {
+     "2024": 1,
+     "2025": 1,
+     "2026": 4
+    },
+    "Huawei": {
+     "2024": 9,
+     "2025": 12,
+     "2026": 11
+    },
+    "Xiaohongshu": {
+     "2024": 1,
+     "2025": 1,
+     "2026": 5
+    },
+    "Pinduoduo": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "NetEase": {
+     "2024": 0,
+     "2025": 2,
+     "2026": 4
+    },
+    "Didi": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    }
+   },
+   "US": {
+    "Google": {
+     "2024": 9,
+     "2025": 6,
+     "2026": 9
+    },
+    "Meta": {
+     "2024": 2,
+     "2025": 6,
+     "2026": 19
+    },
+    "Amazon": {
+     "2024": 3,
+     "2025": 3,
+     "2026": 9
+    },
+    "Microsoft/LinkedIn": {
+     "2024": 5,
+     "2025": 7,
+     "2026": 5
+    },
+    "Apple": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Netflix": {
+     "2024": 1,
+     "2025": 2,
+     "2026": 2
+    },
+    "Pinterest": {
+     "2024": 0,
+     "2025": 1,
+     "2026": 1
+    },
+    "Snap": {
+     "2024": 0,
+     "2025": 2,
+     "2026": 10
+    },
+    "Uber": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Airbnb": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "eBay": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Walmart": {
+     "2024": 0,
+     "2025": 3,
+     "2026": 3
+    },
+    "Etsy": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Adobe": {
+     "2024": 1,
+     "2025": 1,
+     "2026": 2
+    },
+    "NVIDIA": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Spotify": {
+     "2024": 1,
+     "2025": 5,
+     "2026": 6
+    }
+   }
+  },
+  "core_recads/generative_excl_agent": {
+   "CN": {
+    "Alibaba/Ant": {
+     "2024": 6,
+     "2025": 10,
+     "2026": 26
+    },
+    "ByteDance": {
+     "2024": 0,
+     "2025": 2,
+     "2026": 5
+    },
+    "Tencent": {
+     "2024": 2,
+     "2025": 7,
+     "2026": 9
+    },
+    "Kuaishou": {
+     "2024": 2,
+     "2025": 7,
+     "2026": 18
+    },
+    "Meituan": {
+     "2024": 2,
+     "2025": 6,
+     "2026": 8
+    },
+    "Baidu": {
+     "2024": 4,
+     "2025": 1,
+     "2026": 3
+    },
+    "JD": {
+     "2024": 1,
+     "2025": 1,
+     "2026": 4
+    },
+    "Huawei": {
+     "2024": 9,
+     "2025": 11,
+     "2026": 10
+    },
+    "Xiaohongshu": {
+     "2024": 1,
+     "2025": 1,
+     "2026": 5
+    },
+    "Pinduoduo": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "NetEase": {
+     "2024": 0,
+     "2025": 2,
+     "2026": 4
+    },
+    "Didi": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    }
+   },
+   "US": {
+    "Google": {
+     "2024": 9,
+     "2025": 5,
+     "2026": 6
+    },
+    "Meta": {
+     "2024": 2,
+     "2025": 5,
+     "2026": 18
+    },
+    "Amazon": {
+     "2024": 3,
+     "2025": 2,
+     "2026": 6
+    },
+    "Microsoft/LinkedIn": {
+     "2024": 5,
+     "2025": 7,
+     "2026": 4
+    },
+    "Apple": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Netflix": {
+     "2024": 1,
+     "2025": 2,
+     "2026": 2
+    },
+    "Pinterest": {
+     "2024": 0,
+     "2025": 1,
+     "2026": 1
+    },
+    "Snap": {
+     "2024": 0,
+     "2025": 2,
+     "2026": 9
+    },
+    "Uber": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Airbnb": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "eBay": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Walmart": {
+     "2024": 0,
+     "2025": 2,
+     "2026": 2
+    },
+    "Etsy": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Adobe": {
+     "2024": 1,
+     "2025": 1,
+     "2026": 1
+    },
+    "NVIDIA": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Spotify": {
+     "2024": 1,
+     "2025": 4,
+     "2026": 4
+    }
+   }
+  },
+  "core_broad": {
+   "CN": {
+    "Alibaba/Ant": {
+     "2024": 70,
+     "2025": 64,
+     "2026": 119
+    },
+    "ByteDance": {
+     "2024": 4,
+     "2025": 22,
+     "2026": 28
+    },
+    "Tencent": {
+     "2024": 35,
+     "2025": 36,
+     "2026": 36
+    },
+    "Kuaishou": {
+     "2024": 42,
+     "2025": 56,
+     "2026": 74
+    },
+    "Meituan": {
+     "2024": 20,
+     "2025": 18,
+     "2026": 26
+    },
+    "Baidu": {
+     "2024": 16,
+     "2025": 25,
+     "2026": 22
+    },
+    "JD": {
+     "2024": 13,
+     "2025": 14,
+     "2026": 26
+    },
+    "Huawei": {
+     "2024": 46,
+     "2025": 44,
+     "2026": 41
+    },
+    "Xiaohongshu": {
+     "2024": 5,
+     "2025": 7,
+     "2026": 13
+    },
+    "Pinduoduo": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "NetEase": {
+     "2024": 2,
+     "2025": 4,
+     "2026": 5
+    },
+    "Didi": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    }
+   },
+   "US": {
+    "Google": {
+     "2024": 40,
+     "2025": 31,
+     "2026": 31
+    },
+    "Meta": {
+     "2024": 19,
+     "2025": 22,
+     "2026": 41
+    },
+    "Amazon": {
+     "2024": 54,
+     "2025": 40,
+     "2026": 45
+    },
+    "Microsoft/LinkedIn": {
+     "2024": 36,
+     "2025": 36,
+     "2026": 36
+    },
+    "Apple": {
+     "2024": 1,
+     "2025": 2,
+     "2026": 4
+    },
+    "Netflix": {
+     "2024": 4,
+     "2025": 4,
+     "2026": 2
+    },
+    "Pinterest": {
+     "2024": 4,
+     "2025": 8,
+     "2026": 8
+    },
+    "Snap": {
+     "2024": 2,
+     "2025": 10,
+     "2026": 16
+    },
+    "Uber": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Airbnb": {
+     "2024": 4,
+     "2025": 5,
+     "2026": 3
+    },
+    "eBay": {
+     "2024": 7,
+     "2025": 4,
+     "2026": 10
+    },
+    "Walmart": {
+     "2024": 6,
+     "2025": 11,
+     "2026": 12
+    },
+    "Etsy": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Adobe": {
+     "2024": 6,
+     "2025": 5,
+     "2026": 10
+    },
+    "NVIDIA": {
+     "2024": 4,
+     "2025": 0,
+     "2026": 0
+    },
+    "Spotify": {
+     "2024": 8,
+     "2025": 11,
+     "2026": 14
+    }
+   }
+  },
+  "core_broad/generative": {
+   "CN": {
+    "Alibaba/Ant": {
+     "2024": 10,
+     "2025": 15,
+     "2026": 33
+    },
+    "ByteDance": {
+     "2024": 0,
+     "2025": 3,
+     "2026": 7
+    },
+    "Tencent": {
+     "2024": 3,
+     "2025": 9,
+     "2026": 11
+    },
+    "Kuaishou": {
+     "2024": 3,
+     "2025": 10,
+     "2026": 20
+    },
+    "Meituan": {
+     "2024": 2,
+     "2025": 6,
+     "2026": 11
+    },
+    "Baidu": {
+     "2024": 8,
+     "2025": 9,
+     "2026": 10
+    },
+    "JD": {
+     "2024": 2,
+     "2025": 3,
+     "2026": 7
+    },
+    "Huawei": {
+     "2024": 13,
+     "2025": 15,
+     "2026": 16
+    },
+    "Xiaohongshu": {
+     "2024": 2,
+     "2025": 1,
+     "2026": 7
+    },
+    "Pinduoduo": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "NetEase": {
+     "2024": 0,
+     "2025": 2,
+     "2026": 4
+    },
+    "Didi": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    }
+   },
+   "US": {
+    "Google": {
+     "2024": 12,
+     "2025": 10,
+     "2026": 11
+    },
+    "Meta": {
+     "2024": 2,
+     "2025": 6,
+     "2026": 21
+    },
+    "Amazon": {
+     "2024": 7,
+     "2025": 6,
+     "2026": 12
+    },
+    "Microsoft/LinkedIn": {
+     "2024": 9,
+     "2025": 13,
+     "2026": 9
+    },
+    "Apple": {
+     "2024": 1,
+     "2025": 0,
+     "2026": 1
+    },
+    "Netflix": {
+     "2024": 1,
+     "2025": 2,
+     "2026": 2
+    },
+    "Pinterest": {
+     "2024": 0,
+     "2025": 1,
+     "2026": 2
+    },
+    "Snap": {
+     "2024": 0,
+     "2025": 2,
+     "2026": 12
+    },
+    "Uber": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Airbnb": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 1
+    },
+    "eBay": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 1
+    },
+    "Walmart": {
+     "2024": 0,
+     "2025": 4,
+     "2026": 5
+    },
+    "Etsy": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Adobe": {
+     "2024": 1,
+     "2025": 3,
+     "2026": 2
+    },
+    "NVIDIA": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Spotify": {
+     "2024": 1,
+     "2025": 7,
+     "2026": 7
+    }
+   }
+  },
+  "core_broad/generative_excl_agent": {
+   "CN": {
+    "Alibaba/Ant": {
+     "2024": 10,
+     "2025": 15,
+     "2026": 31
+    },
+    "ByteDance": {
+     "2024": 0,
+     "2025": 3,
+     "2026": 6
+    },
+    "Tencent": {
+     "2024": 2,
+     "2025": 9,
+     "2026": 10
+    },
+    "Kuaishou": {
+     "2024": 2,
+     "2025": 9,
+     "2026": 19
+    },
+    "Meituan": {
+     "2024": 2,
+     "2025": 6,
+     "2026": 10
+    },
+    "Baidu": {
+     "2024": 7,
+     "2025": 7,
+     "2026": 9
+    },
+    "JD": {
+     "2024": 2,
+     "2025": 3,
+     "2026": 7
+    },
+    "Huawei": {
+     "2024": 12,
+     "2025": 14,
+     "2026": 11
+    },
+    "Xiaohongshu": {
+     "2024": 2,
+     "2025": 1,
+     "2026": 7
+    },
+    "Pinduoduo": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "NetEase": {
+     "2024": 0,
+     "2025": 2,
+     "2026": 4
+    },
+    "Didi": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    }
+   },
+   "US": {
+    "Google": {
+     "2024": 12,
+     "2025": 9,
+     "2026": 7
+    },
+    "Meta": {
+     "2024": 2,
+     "2025": 5,
+     "2026": 19
+    },
+    "Amazon": {
+     "2024": 7,
+     "2025": 5,
+     "2026": 7
+    },
+    "Microsoft/LinkedIn": {
+     "2024": 8,
+     "2025": 12,
+     "2026": 8
+    },
+    "Apple": {
+     "2024": 1,
+     "2025": 0,
+     "2026": 1
+    },
+    "Netflix": {
+     "2024": 1,
+     "2025": 2,
+     "2026": 2
+    },
+    "Pinterest": {
+     "2024": 0,
+     "2025": 1,
+     "2026": 2
+    },
+    "Snap": {
+     "2024": 0,
+     "2025": 2,
+     "2026": 11
+    },
+    "Uber": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Airbnb": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "eBay": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 1
+    },
+    "Walmart": {
+     "2024": 0,
+     "2025": 3,
+     "2026": 3
+    },
+    "Etsy": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Adobe": {
+     "2024": 1,
+     "2025": 3,
+     "2026": 1
+    },
+    "NVIDIA": {
+     "2024": 0,
+     "2025": 0,
+     "2026": 0
+    },
+    "Spotify": {
+     "2024": 1,
+     "2025": 5,
+     "2026": 5
+    }
+   }
+  }
+ },
+ "cells_us_gt_cn": {
+  "core_recads": [
+   "WWW companion 2026: US 7 > CN 3",
+   "RecSys main 2024: US 28 > CN 26",
+   "RecSys main 2025: US 31 > CN 15",
+   "RecSys main 2026: US 47 > CN 29",
+   "WSDM main 2026: US 13 > CN 11"
+  ],
+  "core_recads/generative": [
+   "KDD main 2024: US 4 > CN 1",
+   "WWW companion 2026: US 4 > CN 0",
+   "RecSys main 2024: US 8 > CN 7",
+   "RecSys main 2025: US 13 > CN 5",
+   "RecSys main 2026: US 18 > CN 10",
+   "WSDM main 2024: US 3 > CN 1",
+   "WSDM main 2025: US 3 > CN 2"
+  ],
+  "core_recads (pooled 2024-2026)": [
+   "RecSys main 2024-2026: US 106 > CN 70"
+  ],
+  "core_broad": [
+   "WWW companion 2026: US 10 > CN 9",
+   "RecSys main 2024: US 32 > CN 27",
+   "RecSys main 2025: US 35 > CN 15",
+   "RecSys main 2026: US 62 > CN 36",
+   "WSDM main 2026: US 18 > CN 15"
+  ],
+  "core_broad/generative": [
+   "KDD main 2024: US 6 > CN 4",
+   "WWW companion 2026: US 5 > CN 1",
+   "RecSys main 2024: US 9 > CN 7",
+   "RecSys main 2025: US 14 > CN 5",
+   "RecSys main 2026: US 20 > CN 11",
+   "WSDM main 2024: US 3 > CN 1",
+   "WSDM main 2025: US 5 > CN 3"
+  ],
+  "core_broad (pooled 2024-2026)": [
+   "RecSys main 2024-2026: US 129 > CN 78"
+  ]
+ }
+}

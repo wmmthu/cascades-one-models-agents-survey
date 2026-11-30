@@ -1,0 +1,289 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/GEnUd1Rr2gfHujll5lDO/sjb7/M</id>
+  <title>arXiv Query: search_query=&amp;id_list=1908.08328,2309.03512,2503.07823,2512.05925,2602.10226,2609.02730,2609.26975,2610.38748&amp;start=0&amp;max_results=50</title>
+  <updated>2026-11-27T02:59:35Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=50&amp;id_list=1908.08328,2309.03512,2503.07823,2512.05925,2602.10226,2609.02730,2609.26975,2610.38748" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>8</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2602.10226v3</id>
+    <title>Self-Evolving Recommendation System: End-To-End Autonomous Model Optimization With LLM Agents</title>
+    <updated>2026-08-02T17:44:50Z</updated>
+    <link href="https://arxiv.org/abs/2602.10226v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.10226v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Optimizing large-scale machine learning systems, such as recommendation models for global video platforms, requires navigating a massive hyperparameter search space and, more critically, designing sophisticated optimizers, architectures, and reward functions to capture nuanced user behaviors. Achieving substantial improvements in these areas is a non-trivial task, traditionally relying on extensive manual iterations to test new hypotheses. We propose a self-evolving system that leverages Large Language Models (LLMs), specifically those from Google's Gemini family, to autonomously generate, train, and deploy high-performing, complex model changes within an end-to-end automated workflow. The self-evolving system consists of an Offline Agent (Fast Loop) that performs high-throughput hypothesis generation to optimize for proxy metrics, and an Online Agent (Slow Loop) that validates candidates against delayed north star business metrics in live production. Our agents act as specialized Machine Learning Engineers (MLEs): they exhibit deep reasoning capabilities, discovering novel improvements in optimization algorithms and model architecture, and formulating innovative reward functions that target long-term user engagement. The effectiveness of this approach is demonstrated through several successful production launches at YouTube, confirming that autonomous, LLM-driven evolution can surpass traditional engineering workflows in both development velocity and model performance.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-10T19:16:52Z</published>
+    <arxiv:comment>RecSys 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Haochen Wang</name>
+    </author>
+    <author>
+      <name>Yi Wu</name>
+    </author>
+    <author>
+      <name>Daryl Chang</name>
+    </author>
+    <author>
+      <name>Li Wei</name>
+    </author>
+    <author>
+      <name>Lukasz Heldt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.03512v1</id>
+    <title>Behind Recommender Systems: the Geography of the ACM RecSys Community</title>
+    <updated>2023-09-07T06:46:53Z</updated>
+    <link href="https://arxiv.org/abs/2309.03512v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.03512v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The amount and dissemination rate of media content accessible online is nowadays overwhelming. Recommender Systems filter this information into manageable streams or feeds, adapted to our personal needs or preferences. It is of utter importance that algorithms employed to filter information do not distort or cut out important elements from our perspectives of the world. Under this principle, it is essential to involve diverse views and teams from the earliest stages of their design and development. This has been highlighted, for instance, in recent European Union regulations such as the Digital Services Act, via the requirement of risk monitoring, including the risk of discrimination, and the AI Act, through the requirement to involve people with diverse backgrounds in the development of AI systems. We look into the geographic diversity of the recommender systems research community, specifically by analyzing the affiliation countries of the authors who contributed to the ACM Conference on Recommender Systems (RecSys) during the last 15 years. This study has been carried out in the framework of the Diversity in AI - DivinAI project, whose main objective is the long-term monitoring of diversity in AI forums through a set of indexes.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-07T06:46:53Z</published>
+    <arxiv:comment>Presented at the 6th FAccTRec Workshop: Responsible Recommendation (FAccTRec '23), September 18, 2023, Singapore</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Lorenzo Porcaro</name>
+    </author>
+    <author>
+      <name>João Vinagre</name>
+    </author>
+    <author>
+      <name>Pedro Frau</name>
+    </author>
+    <author>
+      <name>Isabelle Hupont</name>
+    </author>
+    <author>
+      <name>Emilia Gómez</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.26975v1</id>
+    <title>Calibrating Reproduced Claims in Recommender Systems</title>
+    <updated>2026-09-22T19:10:29Z</updated>
+    <link href="https://arxiv.org/abs/2609.26975v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.26975v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reproduction studies can produce mixed outcomes. Reported values may differ while the ordering of the compared methods remains the same, a result may hold only under some experimental conditions, or a released implementation may fail to reproduce a result that the model can still reach. The terms repeatability, reproducibility, and replicability describe how a follow-up study relates to the original experiment, but not which parts of the original claim are supported by the new results. We introduce \emph{claim calibration} as a way of stating the strongest claim supported by a follow-up study, together with the conditions under which it holds and the parts that remain untested. We apply this perspective to five original--follow-up paper pairs from recommender-systems research. The cases show that agreement in numerical values, method rankings, statistical results, and overall conclusions does not always coincide, and that follow-up studies often support only part of the original claim. Based on these observations, we propose a Claim Evidence Profile for reporting the original claim, its scope, the reproduction target, the reported results, the calibrated claim, and the parts of the original claim that remain unresolved.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-22T19:10:29Z</published>
+    <arxiv:comment>Accepted to the Workshop Methodology First - Rethinking Research Assessment in RecSys (FRAME) September 28, 2026, Minneapolis, Minnesota, USA</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Alan Said</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.07823v2</id>
+    <title>Reproducibility and Artifact Consistency of the SIGIR 2022 Recommender Systems Papers Based on Message Passing</title>
+    <updated>2026-03-27T12:22:03Z</updated>
+    <link href="https://arxiv.org/abs/2503.07823v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.07823v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Graph-based techniques relying on neural networks and embeddings have gained attention as a way to develop Recommender Systems (RS) with several papers on the topic presented at SIGIR 2022 and 2023. Given the importance of ensuring that published research is methodologically sound and reproducible, in this paper we analyze 10 graph-based RS papers, most of which were published at SIGIR 2022, and assess their impact on subsequent work published in SIGIR 2023. Our analysis reveals several critical points that require attention: (i) the prevalence of bad practices, such as erroneous data splits or information leakage between training and testing data, which call into question the validity of the results; (ii) frequent inconsistencies between the provided artifacts (source code and data) and their descriptions in the paper, causing uncertainty about what is actually being evaluated; and (iii) the preference for new or complex baselines that are weaker compared to simpler ones, creating the impression of continuous improvement even when, particularly for the Amazon-Book dataset, the state-of-the-art has significantly worsened. Due to these issues, we are unable to confirm the claims made in most of the papers that we examined and attempted to reproduce.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-10T20:09:04Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <arxiv:journal_ref>ACM Transactions on Information Systems (2025)</arxiv:journal_ref>
+    <author>
+      <name>Maurizio Ferrari Dacrema</name>
+    </author>
+    <author>
+      <name>Michael Benigni</name>
+    </author>
+    <author>
+      <name>Nicola Ferro</name>
+    </author>
+    <arxiv:doi>10.1145/3772275</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3772275" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.38748v1</id>
+    <title>Guidance List for repOrting Bibliometric AnaLyses (GLOBAL): A Reporting Guideline Informed by a Two-Round Modified Delphi Study</title>
+    <updated>2026-10-28T19:33:23Z</updated>
+    <link href="https://arxiv.org/abs/2610.38748v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.38748v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Background: Despite the growth of bibliometric analyses, few studies offer guidance on how to report them, resulting in a lack of research transparency and completeness. To address this gap, we developed the Guidance List for the repOrting of Bibliometric AnaLyses (GLOBAL). Methods: An initial list of items for the GLOBAL was generated through a scoping review and refined through a modified two-round Delphi, as recommended by the EQUATOR Network. The guideline was finalized through a pilot test, where participants assessed their manuscripts using the checklist and Elaboration and Explanation (E&amp;E) document, which outlines item expectations and provides examples. Results: The scoping review resulted in 32 items. In Round 1, 24 items reached consensus and thematic content analysis resulted in one additional item. This item, along with the eight items that did not reach consensus, were discussed in detail in Round 2. During the in-person meeting, one item was split into two, totalling ten voting items. Eight out of ten items reached consensus, five for inclusion and three for exclusion. Conclusions: The finalized 28-item GLOBAL (and its accompanying E&amp;E document) provides users with a framework to report bibliometric analyses, aimed at promoting high-quality reporting of bibliometric analyses in scholarly literature.</summary>
+    <category term="cs.DL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-28T19:33:23Z</published>
+    <arxiv:primary_category term="cs.DL"/>
+    <author>
+      <name>Jeremy Y. Ng</name>
+    </author>
+    <author>
+      <name>Henry Liu</name>
+    </author>
+    <author>
+      <name>Mehvish Masood</name>
+    </author>
+    <author>
+      <name>Niveen Syed</name>
+    </author>
+    <author>
+      <name>Dalia Zubashev</name>
+    </author>
+    <author>
+      <name>Michel Sabe</name>
+    </author>
+    <author>
+      <name>Marco Solmi</name>
+    </author>
+    <author>
+      <name>Dimity Stephen</name>
+    </author>
+    <author>
+      <name>Jens Peter Andersen</name>
+    </author>
+    <author>
+      <name>Lutz Bornmann</name>
+    </author>
+    <author>
+      <name>Rodrigo Costas</name>
+    </author>
+    <author>
+      <name>Marianne Gauffriau</name>
+    </author>
+    <author>
+      <name>Wolfgang Glänzel</name>
+    </author>
+    <author>
+      <name>Sybille Hinze</name>
+    </author>
+    <author>
+      <name>Cameron Neylon</name>
+    </author>
+    <author>
+      <name>Nicolas Robinson-Garcia</name>
+    </author>
+    <author>
+      <name>Alexander Schniedermann</name>
+    </author>
+    <author>
+      <name>Gunnar Sivertsen</name>
+    </author>
+    <author>
+      <name>Stephan Stahlschmidt</name>
+    </author>
+    <author>
+      <name>Thed van Leeuwen</name>
+    </author>
+    <author>
+      <name>Verena Weimer</name>
+    </author>
+    <author>
+      <name>Simon Willemin</name>
+    </author>
+    <author>
+      <name>Erija Yan</name>
+    </author>
+    <author>
+      <name>Alesia Zuccala</name>
+    </author>
+    <author>
+      <name>David Moher</name>
+    </author>
+    <author>
+      <name>Ludo Waltman</name>
+    </author>
+    <author>
+      <name>Stefanie Haustein</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.05925v1</id>
+    <title>To Err Is Human: Systematic Quantification of Errors in Published AI Papers via LLM Analysis</title>
+    <updated>2025-12-05T18:04:10Z</updated>
+    <link href="https://arxiv.org/abs/2512.05925v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.05925v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>How many mistakes do published AI papers contain? Peer-reviewed publications form the foundation upon which new research and knowledge are built. Errors that persist in the literature can propagate unnoticed, creating confusion in follow-up studies and complicating reproducibility. The accelerating pace of research and the increasing demands on the peer-review system make such mistakes harder to detect and avoid. To address this, we developed a Paper Correctness Checker based on GPT-5 to systematically identify mistakes in papers previously published at top AI conferences and journals. Our analysis focuses on objective mistakes-e.g., errors in formulas, derivations, calculations, figures, and tables-that have a clearly verifiable ground truth. We intentionally exclude subjective considerations such as novelty, importance, or writing quality. We find that published papers contain a non-negligible number of objective mistakes and that the average number of mistakes per paper has increased over time-from 3.8 in NeurIPS 2021 to 5.9 in NeurIPS 2025 (55.3% increase); from 4.1 in ICLR 2018 to 5.2 in ICLR 2025; and from 5.0 in TMLR 2022/23 to 5.5 in TMLR 2025. Human experts reviewed 316 potential mistakes identified by the AI Checker and confirmed that 263 were actual mistakes, corresponding to a precision of 83.2%. While most identified issues are relatively minor, correcting them would reduce confusion in the literature and strengthen reproducibility. The AI Checker also surfaced potentially more substantive mistakes that could affect the interpretation of results. Moreover, we show that the AI Checker can propose correct fixes for 75.8% of the identified mistakes. Overall, this study highlights the potential of frontier LLMs to detect and correct objective mistakes in published papers, helping to establish a firmer foundation of knowledge.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-05T18:04:10Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Federico Bianchi</name>
+    </author>
+    <author>
+      <name>Yongchan Kwon</name>
+    </author>
+    <author>
+      <name>Zachary Izzo</name>
+    </author>
+    <author>
+      <name>Linjun Zhang</name>
+    </author>
+    <author>
+      <name>James Zou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1908.08328v3</id>
+    <title>Measuring the Business Value of Recommender Systems</title>
+    <updated>2019-12-17T17:37:30Z</updated>
+    <link href="https://arxiv.org/abs/1908.08328v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1908.08328v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recommender Systems are nowadays successfully used by all major web sites (from e-commerce to social media) to filter content and make suggestions in a personalized way. Academic research largely focuses on the value of recommenders for consumers, e.g., in terms of reduced information overload. To what extent and in which ways recommender systems create business value is, however, much less clear, and the literature on the topic is scattered. In this research commentary, we review existing publications on field tests of recommender systems and report which business-related performance measures were used in such real-world deployments. We summarize common challenges of measuring the business value in practice and critically discuss the value of algorithmic improvements and offline experiments as commonly done in academic environments. Overall, our review indicates that various open questions remain both regarding the realistic quantification of the business effects of recommenders and the performance assessment of recommendation algorithms in academia.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-08-22T11:52:09Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Dietmar Jannach</name>
+    </author>
+    <author>
+      <name>Michael Jugovac</name>
+    </author>
+    <arxiv:doi>10.1145/3370082</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3370082" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.02730v1</id>
+    <title>CORAL: An LLM-Native Harness for Production Recommender Systems</title>
+    <updated>2026-09-02T15:40:36Z</updated>
+    <link href="https://arxiv.org/abs/2609.02730v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.02730v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Production recommender systems shape what billions of people see, and sustaining their performance requires continual optimization: as content, user behavior, and upstream models shift, the choices governing retrieval, ranking, and serving must be revisited. Traditionally, human engineers test such changes through online experiments--a slow, reactive process limited by engineering effort, leaving parts of the system unrevised as conditions change. Although large language models have been applied to ranking, user modeling, and offline model development, few systems place an agent in a continual closed loop that acts on a live recommender and learns from the measured effects of its decisions. We present CORAL (Constraint-Optimized Recommender via an Agentic Loop), an LLM-native harness that closes this loop: each cycle, the agent observes operating signals, reasons over a memory of past decisions and outcomes, and invokes tools--including a numerical optimizer that keeps changes within a fixed operating budget--to reconfigure the recommender, with measured outcomes informing the next cycle. We formulate this as a partially observed, non-stationary, constrained optimization problem in which the policy improves in context, without parameter updates, from its prior actions. Across two large-scale social platforms, evaluated with A/B experiments, the same harness improves engagement at no additional serving cost on one and reduces serving cost without degrading engagement on the other, spanning the engagement-efficiency frontier. Performance improves as the loop iterates, suggesting that a single agentic loop can automate continual optimization work traditionally performed by human algorithm engineers under explicit guardrails.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-02T15:40:36Z</published>
+    <arxiv:comment>Accepted by RecSys '26 OARS Workshop</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Muhammad Rafay Azhar</name>
+    </author>
+    <author>
+      <name>Yuhang Zhou</name>
+    </author>
+    <author>
+      <name>Gilbert Jiang</name>
+    </author>
+    <author>
+      <name>Yuchen Wang</name>
+    </author>
+    <author>
+      <name>Rahul Sharma</name>
+    </author>
+    <author>
+      <name>Matthew DeSousa</name>
+    </author>
+    <author>
+      <name>Jiayi Liu</name>
+    </author>
+    <author>
+      <name>Xin Guo</name>
+    </author>
+    <author>
+      <name>Lizhu Zhang</name>
+    </author>
+    <author>
+      <name>Xiangjun Fan</name>
+    </author>
+  </entry>
+</feed>
