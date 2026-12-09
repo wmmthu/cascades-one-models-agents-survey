@@ -88,7 +88,7 @@ Options: `--repo <name or user/name>` (default `cascades-one-models-agents-surve
 | `sections/6_agents.tex` | six layers where LLM agents attach to the stack |
 | `sections/7_ecosystem.tex` | venue bibliometrics, awards, five US–China differences |
 | `sections/8_open.tex`, `9_conclusion.tex` | open problems, conclusion |
-| `sections/appendix_audit.tex` | claims-audit ledger: 20 reporting issues and three uncounted open questions |
+| `sections/appendix_audit.tex` | claims-audit ledger: 17 reporting discrepancies, three withdrawals and three uncounted open questions |
 | `sections/appendix_method.tex` | venue-statistics method |
 | `sections/appendix_index.tex` | generated index of the 253 company papers |
 | `data/deep_dive_disclosure.csv` | disclosure coding of the 78 deep-read systems |
